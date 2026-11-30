@@ -43,37 +43,37 @@
   "statistics": {
     "gameCount": 18,
     "companyCount": 21,
-    "totalSteamReviews": 333065,
+    "totalSteamReviews": 333139,
     "mostReviewedGames": [
       {
         "id": "hotline-miami",
         "title": "Hotline Miami",
-        "value": 130381
+        "value": 130427
       },
       {
         "id": "katana-zero",
         "title": "Katana ZERO",
-        "value": 76690
+        "value": 76700
       },
       {
         "id": "loop-hero",
         "title": "Loop Hero",
-        "value": 36699
+        "value": 36702
       },
       {
         "id": "risk-of-rain-2013",
         "title": "Risk of Rain (2013)",
-        "value": 29855
+        "value": 29854
       },
       {
         "id": "the-red-strings-club",
         "title": "The Red Strings Club",
-        "value": 14433
+        "value": 14435
       },
       {
         "id": "downwell",
         "title": "Downwell",
-        "value": 8692
+        "value": 8693
       },
       {
         "id": "sheltered",
@@ -83,12 +83,12 @@
       {
         "id": "deadbolt",
         "title": "DEADBOLT",
-        "value": 5690
+        "value": 5692
       },
       {
         "id": "gato-roboto",
         "title": "Gato Roboto",
-        "value": 5342
+        "value": 5347
       },
       {
         "id": "luftrausers",
@@ -100,52 +100,52 @@
       {
         "id": "hotline-miami",
         "title": "Hotline Miami",
-        "value": 835
+        "value": 482
       },
       {
         "id": "loop-hero",
         "title": "Loop Hero",
-        "value": 337
+        "value": 240
       },
       {
         "id": "katana-zero",
         "title": "Katana ZERO",
-        "value": 192
-      },
-      {
-        "id": "sheltered",
-        "title": "Sheltered",
-        "value": 38
-      },
-      {
-        "id": "risk-of-rain-2013",
-        "title": "Risk of Rain (2013)",
-        "value": 34
+        "value": 114
       },
       {
         "id": "conscript-directors-cut",
         "title": "CONSCRIPT: Director’s Cut",
-        "value": 33
+        "value": 27
       },
       {
-        "id": "gato-roboto",
-        "title": "Gato Roboto",
-        "value": 14
-      },
-      {
-        "id": "the-swords-of-ditto-mormos-curse",
-        "title": "The Swords of Ditto: Mormo's Curse",
-        "value": 14
+        "id": "risk-of-rain-2013",
+        "title": "Risk of Rain (2013)",
+        "value": 24
       },
       {
         "id": "downwell",
         "title": "Downwell",
-        "value": 13
+        "value": 20
+      },
+      {
+        "id": "honey-i-joined-a-cult",
+        "title": "Honey, I Joined a Cult",
+        "value": 18
+      },
+      {
+        "id": "sheltered",
+        "title": "Sheltered",
+        "value": 18
+      },
+      {
+        "id": "gato-roboto",
+        "title": "Gato Roboto",
+        "value": 11
       },
       {
         "id": "minit",
         "title": "Minit",
-        "value": 13
+        "value": 10
       }
     ],
     "gamesByReleaseYear": {
