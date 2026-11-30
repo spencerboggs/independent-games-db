@@ -1,25 +1,25 @@
-# Database update: 2026-11-29
+# Database update: 2026-11-30
 
 Dataset 0.1.0: 529 games, 353 companies, 93 technologies, 1,354 relationships.
 
-## Review counts (242)
+## Review counts (248)
 
-~ Valheim: 593,497 → 595,739 (+2,242)
-~ Slay the Spire 2: 237,031 → 238,983 (+1,952)
-~ Hollow Knight: Silksong: 437,459 → 438,750 (+1,291)
-~ WARDOGS: 219,290 → 220,187 (+897)
-~ Baldur's Gate 3: 874,137 → 875,007 (+870)
-~ R.E.P.O.: 444,820 → 445,554 (+734)
-~ Big Walk: 60,786 → 61,502 (+716)
-~ PEAK: 393,955 → 394,602 (+647)
-~ CONTROL Resonant: 26,695 → 27,045 (+350)
-~ Deep Rock Galactic: 384,906 → 385,180 (+274)
-~ Satisfactory: 285,418 → 285,678 (+260)
-~ Hollow Knight: 570,359 → 570,552 (+193)
-~ Cult of the Lamb: 133,099 → 133,257 (+158)
-~ RV There Yet?: 92,803 → 92,954 (+151)
-~ MOUSE: P.I. For Hire: 18,490 → 18,639 (+149)
-… and 227 more
+~ Valheim: 595,739 → 597,688 (+1,949)
+~ Slay the Spire 2: 238,983 → 240,709 (+1,726)
+~ Hollow Knight: Silksong: 438,750 → 439,731 (+981)
+~ WARDOGS: 220,187 → 221,036 (+849)
+~ Big Walk: 61,502 → 62,304 (+802)
+~ Baldur's Gate 3: 875,007 → 875,714 (+707)
+~ R.E.P.O.: 445,554 → 446,218 (+664)
+~ PEAK: 394,602 → 395,126 (+524)
+~ CONTROL Resonant: 27,045 → 27,353 (+308)
+~ Deep Rock Galactic: 385,180 → 385,396 (+216)
+~ Hollow Knight: 570,552 → 570,746 (+194)
+~ Satisfactory: 285,678 → 285,865 (+187)
+~ MOUSE: P.I. For Hire: 18,639 → 18,799 (+160)
+~ 9 Kings: 27,112 → 27,254 (+142)
+~ Silver Pines: 8,709 → 8,851 (+142)
+… and 233 more
 
 ## Manual review (65)
 
