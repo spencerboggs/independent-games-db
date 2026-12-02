@@ -1360,6 +1360,134 @@
     ]
   },
   {
+    "id": "ant-games:developer:bridge-stress-test",
+    "from": "ant-games",
+    "fromType": "company",
+    "type": "developer",
+    "to": "bridge-stress-test",
+    "toType": "game",
+    "confidence": "verified",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/bridge-stress-test/",
+        "retrievedAt": null
+      }
+    ]
+  },
+  {
+    "id": "ant-games:developer:scarecrow-smasher",
+    "from": "ant-games",
+    "fromType": "company",
+    "type": "developer",
+    "to": "scarecrow-smasher",
+    "toType": "game",
+    "confidence": "verified",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/scarecrow-smasher/",
+        "retrievedAt": null
+      }
+    ]
+  },
+  {
+    "id": "ant-games:developer:star-against-the-dark",
+    "from": "ant-games",
+    "fromType": "company",
+    "type": "developer",
+    "to": "star-against-the-dark",
+    "toType": "game",
+    "confidence": "verified",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/star-against-the-dark/",
+        "retrievedAt": null
+      }
+    ]
+  },
+  {
+    "id": "ant-games:developer:warship-workshop",
+    "from": "ant-games",
+    "fromType": "company",
+    "type": "developer",
+    "to": "warship-workshop",
+    "toType": "game",
+    "confidence": "verified",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/warship-workshop/",
+        "retrievedAt": null
+      }
+    ]
+  },
+  {
+    "id": "ant-games:publisher:bridge-stress-test",
+    "from": "ant-games",
+    "fromType": "company",
+    "type": "publisher",
+    "to": "bridge-stress-test",
+    "toType": "game",
+    "confidence": "verified",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/bridge-stress-test/",
+        "retrievedAt": null
+      }
+    ]
+  },
+  {
+    "id": "ant-games:publisher:scarecrow-smasher",
+    "from": "ant-games",
+    "fromType": "company",
+    "type": "publisher",
+    "to": "scarecrow-smasher",
+    "toType": "game",
+    "confidence": "verified",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/scarecrow-smasher/",
+        "retrievedAt": null
+      }
+    ]
+  },
+  {
+    "id": "ant-games:publisher:star-against-the-dark",
+    "from": "ant-games",
+    "fromType": "company",
+    "type": "publisher",
+    "to": "star-against-the-dark",
+    "toType": "game",
+    "confidence": "verified",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/star-against-the-dark/",
+        "retrievedAt": null
+      }
+    ]
+  },
+  {
+    "id": "ant-games:publisher:warship-workshop",
+    "from": "ant-games",
+    "fromType": "company",
+    "type": "publisher",
+    "to": "warship-workshop",
+    "toType": "game",
+    "confidence": "verified",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/warship-workshop/",
+        "retrievedAt": null
+      }
+    ]
+  },
+  {
     "id": "ape-out:uses-engine:unity",
     "from": "ape-out",
     "fromType": "game",
@@ -20988,6 +21116,21 @@
         "type": "steam",
         "url": "https://store.steampowered.com/app/760650/",
         "retrievedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "warship-workshop:uses-language:typescript",
+    "from": "warship-workshop",
+    "fromType": "game",
+    "type": "uses-language",
+    "to": "typescript",
+    "toType": "technology",
+    "confidence": "high",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/warship-workshop/"
       }
     ]
   },

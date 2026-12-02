@@ -1,0 +1,73 @@
+{
+  "id": "bridge-stress-test",
+  "title": "Bridge Stress Test",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "releaseStatus": "released",
+  "developers": [
+    "ant-games"
+  ],
+  "publishers": [
+    "ant-games"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": "Free physics bridge-building simulation featuring timber, rope, iron, and steel materials, stress colour visualization, slow-motion break replays, 60 levels across 5 railway lines, a sandbox, daily levels, and a level editor."
+  },
+  "genres": [
+    "simulation",
+    "puzzle"
+  ],
+  "tags": [
+    "physics",
+    "bridge-building",
+    "sandbox",
+    "level-editor"
+  ],
+  "features": [
+    "single-player"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "supportedLanguages": [
+    "English"
+  ],
+  "externalIds": {},
+  "links": {
+    "official": "https://antgames.ai/play/bridge-stress-test/"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "official",
+      "url": "https://antgames.ai/play/bridge-stress-test/"
+    }
+  ],
+  "lastUpdated": "2026-12-02T18:39:59.797Z"
+}

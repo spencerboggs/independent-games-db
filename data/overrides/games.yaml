@@ -19,4 +19,83 @@
 #     source: { type: official, url: https://www.teamcherry.com.au/ }
 #     note: Custom description written for the database.
 
-games: []
+games:
+  - id: warship-workshop
+    create: true
+    set:
+      title: Warship Workshop
+      type: game
+      releaseStatus: released
+      developers: [ant-games]
+      publishers: [ant-games]
+      descriptions:
+        custom: Free 3D browser warship builder and space auto-battler with 289 parts in 41 kinds, 30 hulls across 6 classes, an AUTO DESIGN helper, and a 1,000-place ladder.
+      genres: [strategy, simulation]
+      tags: [auto-battler, ship-builder, sci-fi, 3d, webgl2]
+      features: [single-player]
+      platforms: [web]
+      supportedLanguages: [English]
+      links:
+        official: https://antgames.ai/play/warship-workshop/
+    source: { type: official, url: https://antgames.ai/play/warship-workshop/ }
+    note: Browser-only independent game by Ant Games (no Steam or Wikidata entry).
+
+  - id: bridge-stress-test
+    create: true
+    set:
+      title: Bridge Stress Test
+      type: game
+      releaseStatus: released
+      developers: [ant-games]
+      publishers: [ant-games]
+      descriptions:
+        custom: Free physics bridge-building simulation featuring timber, rope, iron, and steel materials, stress colour visualization, slow-motion break replays, 60 levels across 5 railway lines, a sandbox, daily levels, and a level editor.
+      genres: [simulation, puzzle]
+      tags: [physics, bridge-building, sandbox, level-editor]
+      features: [single-player]
+      platforms: [web]
+      supportedLanguages: [English]
+      links:
+        official: https://antgames.ai/play/bridge-stress-test/
+    source: { type: official, url: https://antgames.ai/play/bridge-stress-test/ }
+    note: Browser-only independent game by Ant Games (no Steam or Wikidata entry).
+
+  - id: scarecrow-smasher
+    create: true
+    set:
+      title: Scarecrow Smasher
+      type: game
+      releaseStatus: released
+      developers: [ant-games]
+      publishers: [ant-games]
+      descriptions:
+        custom: Free browser arena brawler controlled purely by movement, where a chained iron ball swings by momentum across 10 nights, 8 waves plus the Scarecrow King, and 26 upgrade cards.
+      genres: [action, roguelite]
+      tags: [arena-brawler, physics, wave-survival]
+      features: [single-player]
+      platforms: [web]
+      supportedLanguages: [English]
+      links:
+        official: https://antgames.ai/play/scarecrow-smasher/
+    source: { type: official, url: https://antgames.ai/play/scarecrow-smasher/ }
+    note: Browser-only independent game by Ant Games (no Steam or Wikidata entry).
+
+  - id: star-against-the-dark
+    create: true
+    set:
+      title: Star Against the Dark
+      type: game
+      releaseStatus: released
+      developers: [ant-games]
+      publishers: [ant-games]
+      descriptions:
+        custom: Free space survivor-like roguelite in which orbiting worlds whip around as weapons with alignment beams across 5 epochs and 5 bosses, plus daily runs and endless mode.
+      genres: [action, roguelite]
+      tags: [survivor-like, space, orbital-combat, endless]
+      features: [single-player]
+      platforms: [web]
+      supportedLanguages: [English]
+      links:
+        official: https://antgames.ai/play/star-against-the-dark/
+    source: { type: official, url: https://antgames.ai/play/star-against-the-dark/ }
+    note: Browser-only independent game by Ant Games (no Steam or Wikidata entry).

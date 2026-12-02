@@ -1,0 +1,83 @@
+{
+  "id": "warship-workshop",
+  "title": "Warship Workshop",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "releaseStatus": "released",
+  "developers": [
+    "ant-games"
+  ],
+  "publishers": [
+    "ant-games"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": "Free 3D browser warship builder and space auto-battler with 289 parts in 41 kinds, 30 hulls across 6 classes, an AUTO DESIGN helper, and a 1,000-place ladder."
+  },
+  "genres": [
+    "strategy",
+    "simulation"
+  ],
+  "tags": [
+    "auto-battler",
+    "ship-builder",
+    "sci-fi",
+    "3d",
+    "webgl2"
+  ],
+  "features": [
+    "single-player"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "supportedLanguages": [
+    "English"
+  ],
+  "externalIds": {},
+  "links": {
+    "official": "https://antgames.ai/play/warship-workshop/"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [
+      {
+        "id": "typescript",
+        "confidence": "high",
+        "source": {
+          "type": "official",
+          "url": "https://antgames.ai/play/warship-workshop/"
+        }
+      }
+    ],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "official",
+      "url": "https://antgames.ai/play/warship-workshop/"
+    }
+  ],
+  "lastUpdated": "2026-12-02T18:39:59.797Z"
+}

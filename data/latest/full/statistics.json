@@ -1,8 +1,8 @@
 {
   "totals": {
-    "games": 529,
-    "companies": 353,
-    "includedCompanies": 26,
+    "games": 533,
+    "companies": 354,
+    "includedCompanies": 27,
     "technologies": 93,
     "people": 0,
     "gamesWithSteamStatistics": 397,
@@ -1224,6 +1224,20 @@
         "unity",
         "unreal-engine"
       ]
+    },
+    "ant-games": {
+      "gameCount": 4,
+      "developedCount": 4,
+      "publishedCount": 4,
+      "totalSteamReviews": 0,
+      "averagePositivePercentage": null,
+      "weightedPositivePercentage": null,
+      "mostReviewedGame": null,
+      "mostRecentRelease": null,
+      "firstRelease": null,
+      "technologyCount": 1,
+      "engineCount": 0,
+      "engines": []
     },
     "arnaud-de-bock": {
       "gameCount": 1,
@@ -6527,6 +6541,20 @@
         ],
         "unknown": [
           "we-kill-monsters"
+        ]
+      }
+    },
+    "ant-games": {
+      "gamesPublished": 4,
+      "totalReviews": 0,
+      "mostReviewedGames": [],
+      "developersWorkedWith": [],
+      "releaseTimeline": {
+        "unknown": [
+          "bridge-stress-test",
+          "scarecrow-smasher",
+          "star-against-the-dark",
+          "warship-workshop"
         ]
       }
     },

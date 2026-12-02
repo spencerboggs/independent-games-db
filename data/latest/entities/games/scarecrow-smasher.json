@@ -1,0 +1,72 @@
+{
+  "id": "scarecrow-smasher",
+  "title": "Scarecrow Smasher",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "releaseStatus": "released",
+  "developers": [
+    "ant-games"
+  ],
+  "publishers": [
+    "ant-games"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": "Free browser arena brawler controlled purely by movement, where a chained iron ball swings by momentum across 10 nights, 8 waves plus the Scarecrow King, and 26 upgrade cards."
+  },
+  "genres": [
+    "action",
+    "roguelite"
+  ],
+  "tags": [
+    "arena-brawler",
+    "physics",
+    "wave-survival"
+  ],
+  "features": [
+    "single-player"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "supportedLanguages": [
+    "English"
+  ],
+  "externalIds": {},
+  "links": {
+    "official": "https://antgames.ai/play/scarecrow-smasher/"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "official",
+      "url": "https://antgames.ai/play/scarecrow-smasher/"
+    }
+  ],
+  "lastUpdated": "2026-12-02T18:39:59.797Z"
+}
