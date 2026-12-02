@@ -19,7 +19,7 @@
       "source": {
         "type": "steam",
         "url": "https://store.steampowered.com/app/558420/",
-        "retrievedAt": "2026-11-30"
+        "retrievedAt": "2026-12-02"
       }
     },
     "custom": null
@@ -61,21 +61,21 @@
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558420/header.jpg",
       "type": "header",
       "source": "steam",
-      "retrievedAt": "2026-11-30",
+      "retrievedAt": "2026-12-02",
       "rights": "reference-only"
     },
     "capsule": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558420/capsule_231x87.jpg",
       "type": "capsule",
       "source": "steam",
-      "retrievedAt": "2026-11-30",
+      "retrievedAt": "2026-12-02",
       "rights": "reference-only"
     },
     "background": {
       "url": "https://store.akamai.steamstatic.com/images/storepagebackground/app/558420",
       "type": "background",
       "source": "steam",
-      "retrievedAt": "2026-11-30",
+      "retrievedAt": "2026-12-02",
       "rights": "reference-only"
     },
     "screenshots": [
@@ -83,35 +83,35 @@
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558420/ss_9daaa1ace9bb321c3bce70403ef524825cde128e.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-11-30",
+        "retrievedAt": "2026-12-02",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558420/ss_924cd30d76f368bd78cd68b81b85b8ad6d549cc7.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-11-30",
+        "retrievedAt": "2026-12-02",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558420/ss_0fbc97d86f6d2bd3a0c981a7dc557573ffa81a77.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-11-30",
+        "retrievedAt": "2026-12-02",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558420/ss_40beee743e8a7eade66cadb3ec01ee94b5c654f4.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-11-30",
+        "retrievedAt": "2026-12-02",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558420/ss_ac4195725ed0a72e03223055303b912d36ed364c.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-11-30",
+        "retrievedAt": "2026-12-02",
         "rights": "reference-only"
       }
     ]
@@ -124,7 +124,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q30748129",
-          "retrievedAt": "2026-11-30"
+          "retrievedAt": "2026-12-02"
         }
       }
     ],
@@ -142,39 +142,39 @@
   },
   "statistics": {
     "steam": {
-      "reviewCount": 5611,
-      "positiveCount": 4852,
+      "reviewCount": 5610,
+      "positiveCount": 4851,
       "negativeCount": 759,
       "positivePercentage": 86.5,
       "negativePercentage": 13.5,
       "reviewScoreDescription": "Very Positive",
       "currentPlayers": 1,
-      "retrievedAt": "2026-11-30"
+      "retrievedAt": "2026-12-02"
     },
     "reviewVelocity": {
       "method": "history",
-      "reviewsPerDay": 1.07,
-      "reviewsPerMonth": 32.5,
+      "reviewsPerDay": 0.83,
+      "reviewsPerMonth": 25.4,
       "windowDays": 30,
       "recentReviewGrowth": {
-        "reviews": 32,
-        "percent": 0.57,
+        "reviews": 25,
+        "percent": 0.45,
         "windowDays": 30
       },
-      "observations": 51
+      "observations": 52
     }
   },
   "sources": [
     {
       "type": "steam",
       "url": "https://store.steampowered.com/app/558420/",
-      "retrievedAt": "2026-11-30"
+      "retrievedAt": "2026-12-02"
     },
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q30748129",
-      "retrievedAt": "2026-11-30"
+      "retrievedAt": "2026-12-02"
     }
   ],
-  "lastUpdated": "2026-11-30T22:28:04.110Z"
+  "lastUpdated": "2026-12-02T06:50:45.857Z"
 }
