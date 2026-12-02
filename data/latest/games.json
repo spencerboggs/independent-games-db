@@ -11444,6 +11444,79 @@
     "lastUpdated": "2026-12-02T06:50:45.857Z"
   },
   {
+    "id": "bridge-stress-test",
+    "title": "Bridge Stress Test",
+    "alternateTitles": [],
+    "type": "game",
+    "releaseDate": null,
+    "releaseDatePrecision": null,
+    "releaseStatus": "released",
+    "developers": [
+      "ant-games"
+    ],
+    "publishers": [
+      "ant-games"
+    ],
+    "descriptions": {
+      "source": null,
+      "custom": "Free physics bridge-building simulation featuring timber, rope, iron, and steel materials, stress colour visualization, slow-motion break replays, 60 levels across 5 railway lines, a sandbox, daily levels, and a level editor."
+    },
+    "genres": [
+      "simulation",
+      "puzzle"
+    ],
+    "tags": [
+      "physics",
+      "bridge-building",
+      "sandbox",
+      "level-editor"
+    ],
+    "features": [
+      "single-player"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "supportedLanguages": [
+      "English"
+    ],
+    "externalIds": {},
+    "links": {
+      "official": "https://antgames.ai/play/bridge-stress-test/"
+    },
+    "media": {
+      "header": null,
+      "capsule": null,
+      "background": null,
+      "screenshots": []
+    },
+    "technology": {
+      "engines": [],
+      "middleware": [],
+      "languages": [],
+      "tools": []
+    },
+    "franchise": null,
+    "series": null,
+    "relations": {
+      "parentGame": null,
+      "dlc": [],
+      "remasterOf": null,
+      "portOf": null
+    },
+    "statistics": {
+      "steam": null,
+      "reviewVelocity": null
+    },
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/bridge-stress-test/"
+      }
+    ],
+    "lastUpdated": "2026-12-02T18:39:59.797Z"
+  },
+  {
     "id": "broforce",
     "title": "Broforce",
     "alternateTitles": [],
@@ -67676,6 +67749,78 @@
     "lastUpdated": "2026-12-02T06:50:45.857Z"
   },
   {
+    "id": "scarecrow-smasher",
+    "title": "Scarecrow Smasher",
+    "alternateTitles": [],
+    "type": "game",
+    "releaseDate": null,
+    "releaseDatePrecision": null,
+    "releaseStatus": "released",
+    "developers": [
+      "ant-games"
+    ],
+    "publishers": [
+      "ant-games"
+    ],
+    "descriptions": {
+      "source": null,
+      "custom": "Free browser arena brawler controlled purely by movement, where a chained iron ball swings by momentum across 10 nights, 8 waves plus the Scarecrow King, and 26 upgrade cards."
+    },
+    "genres": [
+      "action",
+      "roguelite"
+    ],
+    "tags": [
+      "arena-brawler",
+      "physics",
+      "wave-survival"
+    ],
+    "features": [
+      "single-player"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "supportedLanguages": [
+      "English"
+    ],
+    "externalIds": {},
+    "links": {
+      "official": "https://antgames.ai/play/scarecrow-smasher/"
+    },
+    "media": {
+      "header": null,
+      "capsule": null,
+      "background": null,
+      "screenshots": []
+    },
+    "technology": {
+      "engines": [],
+      "middleware": [],
+      "languages": [],
+      "tools": []
+    },
+    "franchise": null,
+    "series": null,
+    "relations": {
+      "parentGame": null,
+      "dlc": [],
+      "remasterOf": null,
+      "portOf": null
+    },
+    "statistics": {
+      "steam": null,
+      "reviewVelocity": null
+    },
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/scarecrow-smasher/"
+      }
+    ],
+    "lastUpdated": "2026-12-02T18:39:59.797Z"
+  },
+  {
     "id": "sea-of-sorrow",
     "title": "Sea of Sorrow",
     "alternateTitles": [
@@ -78910,6 +79055,79 @@
       }
     ],
     "lastUpdated": "2026-12-02T06:50:45.857Z"
+  },
+  {
+    "id": "star-against-the-dark",
+    "title": "Star Against the Dark",
+    "alternateTitles": [],
+    "type": "game",
+    "releaseDate": null,
+    "releaseDatePrecision": null,
+    "releaseStatus": "released",
+    "developers": [
+      "ant-games"
+    ],
+    "publishers": [
+      "ant-games"
+    ],
+    "descriptions": {
+      "source": null,
+      "custom": "Free space survivor-like roguelite in which orbiting worlds whip around as weapons with alignment beams across 5 epochs and 5 bosses, plus daily runs and endless mode."
+    },
+    "genres": [
+      "action",
+      "roguelite"
+    ],
+    "tags": [
+      "survivor-like",
+      "space",
+      "orbital-combat",
+      "endless"
+    ],
+    "features": [
+      "single-player"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "supportedLanguages": [
+      "English"
+    ],
+    "externalIds": {},
+    "links": {
+      "official": "https://antgames.ai/play/star-against-the-dark/"
+    },
+    "media": {
+      "header": null,
+      "capsule": null,
+      "background": null,
+      "screenshots": []
+    },
+    "technology": {
+      "engines": [],
+      "middleware": [],
+      "languages": [],
+      "tools": []
+    },
+    "franchise": null,
+    "series": null,
+    "relations": {
+      "parentGame": null,
+      "dlc": [],
+      "remasterOf": null,
+      "portOf": null
+    },
+    "statistics": {
+      "steam": null,
+      "reviewVelocity": null
+    },
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/star-against-the-dark/"
+      }
+    ],
+    "lastUpdated": "2026-12-02T18:39:59.797Z"
   },
   {
     "id": "star-sled",
@@ -97176,6 +97394,89 @@
       }
     ],
     "lastUpdated": "2026-12-02T06:50:45.857Z"
+  },
+  {
+    "id": "warship-workshop",
+    "title": "Warship Workshop",
+    "alternateTitles": [],
+    "type": "game",
+    "releaseDate": null,
+    "releaseDatePrecision": null,
+    "releaseStatus": "released",
+    "developers": [
+      "ant-games"
+    ],
+    "publishers": [
+      "ant-games"
+    ],
+    "descriptions": {
+      "source": null,
+      "custom": "Free 3D browser warship builder and space auto-battler with 289 parts in 41 kinds, 30 hulls across 6 classes, an AUTO DESIGN helper, and a 1,000-place ladder."
+    },
+    "genres": [
+      "strategy",
+      "simulation"
+    ],
+    "tags": [
+      "auto-battler",
+      "ship-builder",
+      "sci-fi",
+      "3d",
+      "webgl2"
+    ],
+    "features": [
+      "single-player"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "supportedLanguages": [
+      "English"
+    ],
+    "externalIds": {},
+    "links": {
+      "official": "https://antgames.ai/play/warship-workshop/"
+    },
+    "media": {
+      "header": null,
+      "capsule": null,
+      "background": null,
+      "screenshots": []
+    },
+    "technology": {
+      "engines": [],
+      "middleware": [],
+      "languages": [
+        {
+          "id": "typescript",
+          "confidence": "high",
+          "source": {
+            "type": "official",
+            "url": "https://antgames.ai/play/warship-workshop/"
+          }
+        }
+      ],
+      "tools": []
+    },
+    "franchise": null,
+    "series": null,
+    "relations": {
+      "parentGame": null,
+      "dlc": [],
+      "remasterOf": null,
+      "portOf": null
+    },
+    "statistics": {
+      "steam": null,
+      "reviewVelocity": null
+    },
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://antgames.ai/play/warship-workshop/"
+      }
+    ],
+    "lastUpdated": "2026-12-02T18:39:59.797Z"
   },
   {
     "id": "wattam",

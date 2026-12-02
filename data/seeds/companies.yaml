@@ -242,3 +242,12 @@ companies:
     # No Wikidata item. Steam app IDs whose store page lists Sidekick Publishing as a publisher.
     games:
       steam: [2440380, 3026450, 2026820, 2780710, 2205850, 2784470, 2290000]
+
+  - id: ant-games
+    name: Ant Games
+    roles: [developer, publisher]
+    website: https://antgames.ai/
+    discover: false
+    classification:
+      category: independent
+      notes: Independent browser game studio based in Singapore publishing free web games (closed-source, built with heavy AI assistance).

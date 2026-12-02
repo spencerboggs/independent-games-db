@@ -11,4 +11,12 @@
 #       location: { headquarters: Montreal, country: CA, countryName: Canada }
 #     source: { type: official, url: https://example.com/about }
 
-companies: []
+companies:
+  - id: ant-games
+    set:
+      location: { headquarters: Singapore, country: SG, countryName: Singapore }
+      ownership: { status: independent }
+      description:
+        custom: Independent browser game studio in Singapore creating free instant-play web games.
+    source: { type: official, url: https://antgames.ai/ }
+    note: Headquarters, ownership status, and custom database description from the official site.

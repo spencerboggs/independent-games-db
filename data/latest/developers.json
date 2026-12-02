@@ -991,6 +991,79 @@
     "lastUpdated": "2026-09-30T09:34:48.857Z"
   },
   {
+    "id": "ant-games",
+    "name": "Ant Games",
+    "aliases": [],
+    "roles": [
+      "developer",
+      "publisher"
+    ],
+    "description": {
+      "source": null,
+      "custom": "Independent browser game studio in Singapore creating free instant-play web games."
+    },
+    "website": "https://antgames.ai/",
+    "socialLinks": {},
+    "location": {
+      "headquarters": "Singapore",
+      "country": "SG",
+      "countryName": "Singapore"
+    },
+    "founded": null,
+    "foundedDate": null,
+    "ownership": {
+      "status": "independent",
+      "parentCompany": null,
+      "parentCompanyName": null,
+      "notes": null
+    },
+    "externalIds": {},
+    "logo": null,
+    "classification": {
+      "include": true,
+      "category": "independent",
+      "notes": "Independent browser game studio based in Singapore publishing free web games (closed-source, built with heavy AI assistance)."
+    },
+    "games": {
+      "developed": [
+        "bridge-stress-test",
+        "scarecrow-smasher",
+        "star-against-the-dark",
+        "warship-workshop"
+      ],
+      "published": [
+        "bridge-stress-test",
+        "scarecrow-smasher",
+        "star-against-the-dark",
+        "warship-workshop"
+      ]
+    },
+    "statistics": {
+      "gameCount": 4,
+      "developedCount": 4,
+      "publishedCount": 4,
+      "totalSteamReviews": 0,
+      "averagePositivePercentage": null,
+      "weightedPositivePercentage": null,
+      "mostReviewedGame": null,
+      "mostRecentRelease": null,
+      "firstRelease": null,
+      "technologyCount": 1,
+      "engineCount": 0,
+      "engines": []
+    },
+    "sources": [
+      {
+        "type": "manual"
+      },
+      {
+        "type": "official",
+        "url": "https://antgames.ai/"
+      }
+    ],
+    "lastUpdated": "2026-12-02T18:39:59.797Z"
+  },
+  {
     "id": "arnaud-de-bock",
     "name": "Arnaud De Bock",
     "aliases": [],

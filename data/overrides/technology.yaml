@@ -18,5 +18,10 @@
 #
 # technologies: overrides for catalog entries (same keys as games.yaml).
 
-claims: []
+claims:
+  - game: warship-workshop
+    technology: typescript
+    confidence: high
+    source: { type: official, url: https://antgames.ai/play/warship-workshop/ }
+    note: Built with TypeScript, Three.js 0.187 (WebGL2), and esbuild.
 technologies: []
