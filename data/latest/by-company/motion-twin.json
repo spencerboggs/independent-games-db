@@ -58,7 +58,7 @@
         "heaps"
       ],
       "steamAppId": "588650",
-      "reviewCount": 185533,
+      "reviewCount": 185558,
       "positivePercentage": 97
     },
     {
@@ -88,6 +88,24 @@
       "steamAppId": "1451460",
       "reviewCount": 564,
       "positivePercentage": 93.6
+    },
+    {
+      "id": "dead-cells-rise-of-the-giant",
+      "title": "Dead Cells: Rise of the Giant",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "motion-twin"
+      ],
+      "publishers": [
+        "motion-twin"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "dead-cells-the-bad-seed",
@@ -155,7 +173,9 @@
       "developers": [
         "motion-twin"
       ],
-      "publishers": [],
+      "publishers": [
+        "motion-twin"
+      ],
       "platforms": [],
       "genres": [
         "survival"
@@ -292,7 +312,7 @@
         "heaps"
       ],
       "steamAppId": "588650",
-      "reviewCount": 185533,
+      "reviewCount": 185558,
       "positivePercentage": 97
     },
     {
@@ -322,6 +342,24 @@
       "steamAppId": "1451460",
       "reviewCount": 564,
       "positivePercentage": 93.6
+    },
+    {
+      "id": "dead-cells-rise-of-the-giant",
+      "title": "Dead Cells: Rise of the Giant",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "motion-twin"
+      ],
+      "publishers": [
+        "motion-twin"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "dead-cells-the-bad-seed",
@@ -380,6 +418,26 @@
       "steamAppId": "1580050",
       "reviewCount": 637,
       "positivePercentage": 89.2
+    },
+    {
+      "id": "die2nite",
+      "title": "Die2Nite",
+      "type": "game",
+      "releaseDate": "2008-07-15",
+      "developers": [
+        "motion-twin"
+      ],
+      "publishers": [
+        "motion-twin"
+      ],
+      "platforms": [],
+      "genres": [
+        "survival"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "windblown",

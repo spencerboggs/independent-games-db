@@ -13,7 +13,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q73801",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -57,6 +57,7 @@
       "minecraft-dungeons",
       "minecraft-dungeons-ii",
       "minecraft-earth",
+      "minecraft-education",
       "minecraft-java-edition",
       "minecraft-legends",
       "quantum-break",
@@ -66,8 +67,8 @@
   "statistics": {
     "gameCount": 11,
     "developedCount": 2,
-    "publishedCount": 10,
-    "totalSteamReviews": 67992,
+    "publishedCount": 11,
+    "totalSteamReviews": 68035,
     "averagePositivePercentage": 74.8,
     "weightedPositivePercentage": 82,
     "mostReviewedGame": "quantum-break",
@@ -84,8 +85,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q73801",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

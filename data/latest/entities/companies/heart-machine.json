@@ -14,7 +14,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q65090107",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -38,7 +38,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q65090107"
+    "wikidata": "Q65090107",
+    "igdb": "heart-machine"
   },
   "logo": null,
   "classification": {
@@ -57,7 +58,7 @@
     "gameCount": 2,
     "developedCount": 2,
     "publishedCount": 0,
-    "totalSteamReviews": 2448,
+    "totalSteamReviews": 2450,
     "averagePositivePercentage": 82.5,
     "weightedPositivePercentage": 84.3,
     "mostReviewedGame": "solar-ash",
@@ -71,8 +72,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q65090107",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

@@ -32,8 +32,8 @@
         "unity"
       ],
       "steamAppId": "1497450",
-      "reviewCount": 545,
-      "positivePercentage": 85.1
+      "reviewCount": 546,
+      "positivePercentage": 85.2
     },
     {
       "id": "ashen",
@@ -62,8 +62,35 @@
         "unreal-engine"
       ],
       "steamAppId": "649950",
-      "reviewCount": 3897,
+      "reviewCount": 3898,
       "positivePercentage": 66.6
+    },
+    {
+      "id": "bounty-star",
+      "title": "Bounty Star",
+      "type": "game",
+      "releaseDate": "2025-10-23",
+      "developers": [
+        "dinogod"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "playstation-5",
+        "windows",
+        "xbox-series"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "mecha-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "1497430",
+      "reviewCount": 226,
+      "positivePercentage": 61.9
     },
     {
       "id": "cocoon",
@@ -88,7 +115,7 @@
       ],
       "engines": [],
       "steamAppId": "1497440",
-      "reviewCount": 9366,
+      "reviewCount": 9374,
       "positivePercentage": 94.8
     },
     {
@@ -178,7 +205,7 @@
         "unity"
       ],
       "steamAppId": "702670",
-      "reviewCount": 12384,
+      "reviewCount": 12385,
       "positivePercentage": 92.2
     },
     {
@@ -204,8 +231,8 @@
       ],
       "engines": [],
       "steamAppId": "2831000",
-      "reviewCount": 33,
-      "positivePercentage": 87.9
+      "reviewCount": 34,
+      "positivePercentage": 88.2
     },
     {
       "id": "flock",
@@ -264,8 +291,34 @@
         "unity"
       ],
       "steamAppId": "1102130",
-      "reviewCount": 16742,
+      "reviewCount": 16750,
       "positivePercentage": 93.2
+    },
+    {
+      "id": "forever-ago",
+      "title": "Forever Ago",
+      "type": "game",
+      "releaseDate": "2026-10-08",
+      "developers": [
+        "third-shift"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "nintendo-switch-2",
+        "playstation-5",
+        "windows",
+        "xbox-series"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "1215940",
+      "reviewCount": 779,
+      "positivePercentage": 95.9
     },
     {
       "id": "gorogoa",
@@ -296,7 +349,7 @@
         "unity"
       ],
       "steamAppId": "557600",
-      "reviewCount": 21223,
+      "reviewCount": 21239,
       "positivePercentage": 97.5
     },
     {
@@ -384,7 +437,7 @@
       ],
       "engines": [],
       "steamAppId": "1041920",
-      "reviewCount": 2403,
+      "reviewCount": 2404,
       "positivePercentage": 90.3
     },
     {
@@ -412,7 +465,7 @@
       ],
       "engines": [],
       "steamAppId": "638230",
-      "reviewCount": 39080,
+      "reviewCount": 39096,
       "positivePercentage": 94.1
     },
     {
@@ -471,7 +524,7 @@
       ],
       "engines": [],
       "steamAppId": "1538550",
-      "reviewCount": 3408,
+      "reviewCount": 3410,
       "positivePercentage": 88.7
     },
     {
@@ -498,7 +551,7 @@
       ],
       "engines": [],
       "steamAppId": "2008920",
-      "reviewCount": 3424,
+      "reviewCount": 3426,
       "positivePercentage": 93.8
     },
     {
@@ -527,8 +580,8 @@
         "unreal-engine"
       ],
       "steamAppId": "1749860",
-      "reviewCount": 1960,
-      "positivePercentage": 91.4
+      "reviewCount": 1965,
+      "positivePercentage": 91.5
     },
     {
       "id": "maquette",
@@ -579,8 +632,35 @@
       ],
       "engines": [],
       "steamAppId": "2582320",
-      "reviewCount": 9744,
+      "reviewCount": 9752,
       "positivePercentage": 88.6
+    },
+    {
+      "id": "morsels",
+      "title": "Morsels",
+      "type": "game",
+      "releaseDate": "2025-11-18",
+      "developers": [
+        "furcula"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "macos",
+        "nintendo-switch",
+        "playstation-5",
+        "windows",
+        "xbox-series"
+      ],
+      "genres": [
+        "action",
+        "action-roguelike"
+      ],
+      "engines": [],
+      "steamAppId": "1719040",
+      "reviewCount": 618,
+      "positivePercentage": 75.7
     },
     {
       "id": "mundaun",
@@ -611,7 +691,7 @@
         "unity"
       ],
       "steamAppId": "720350",
-      "reviewCount": 1543,
+      "reviewCount": 1545,
       "positivePercentage": 93.3
     },
     {
@@ -643,7 +723,7 @@
         "unity"
       ],
       "steamAppId": "1533420",
-      "reviewCount": 21262,
+      "reviewCount": 21271,
       "positivePercentage": 97.8
     },
     {
@@ -704,7 +784,7 @@
         "unity"
       ],
       "steamAppId": "753640",
-      "reviewCount": 111310,
+      "reviewCount": 111379,
       "positivePercentage": 95.6
     },
     {
@@ -733,7 +813,7 @@
         "unity"
       ],
       "steamAppId": "1622100",
-      "reviewCount": 6644,
+      "reviewCount": 6646,
       "positivePercentage": 90.3
     },
     {
@@ -793,7 +873,7 @@
         "unity"
       ],
       "steamAppId": "1122720",
-      "reviewCount": 8984,
+      "reviewCount": 8983,
       "positivePercentage": 96.5
     },
     {
@@ -821,7 +901,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1636440",
-      "reviewCount": 7547,
+      "reviewCount": 7569,
       "positivePercentage": 70.9
     },
     {
@@ -845,7 +925,7 @@
       ],
       "engines": [],
       "steamAppId": "301280",
-      "reviewCount": 1824,
+      "reviewCount": 1825,
       "positivePercentage": 94.3
     },
     {
@@ -898,7 +978,7 @@
       ],
       "engines": [],
       "steamAppId": "1624540",
-      "reviewCount": 9695,
+      "reviewCount": 9699,
       "positivePercentage": 89.3
     },
     {
@@ -935,7 +1015,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1332010",
-      "reviewCount": 181174,
+      "reviewCount": 181240,
       "positivePercentage": 97.2
     },
     {
@@ -997,8 +1077,31 @@
       ],
       "engines": [],
       "steamAppId": "1122680",
-      "reviewCount": 2064,
+      "reviewCount": 2065,
       "positivePercentage": 92
+    },
+    {
+      "id": "the-lost-wild",
+      "title": "The Lost Wild",
+      "type": "game",
+      "releaseDate": "2027",
+      "developers": [
+        "great-ape-games"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "playstation-5",
+        "windows"
+      ],
+      "genres": [
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "1952620",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "the-pathless",
@@ -1031,7 +1134,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1492680",
-      "reviewCount": 2285,
+      "reviewCount": 2287,
       "positivePercentage": 90.3
     },
     {
@@ -1146,7 +1249,7 @@
         "unity"
       ],
       "steamAppId": "1097200",
-      "reviewCount": 8193,
+      "reviewCount": 8194,
       "positivePercentage": 73
     },
     {
@@ -1200,7 +1303,7 @@
       ],
       "engines": [],
       "steamAppId": "1299460",
-      "reviewCount": 3363,
+      "reviewCount": 3366,
       "positivePercentage": 92.7
     },
     {
@@ -1282,7 +1385,7 @@
         "unreal-engine"
       ],
       "steamAppId": "501300",
-      "reviewCount": 53991,
+      "reviewCount": 54013,
       "positivePercentage": 95.6
     },
     {

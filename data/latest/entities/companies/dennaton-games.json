@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q15623283",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -33,7 +33,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q15623283"
+    "wikidata": "Q15623283",
+    "igdb": "dennaton-games"
   },
   "logo": null,
   "classification": {
@@ -52,7 +53,7 @@
     "gameCount": 2,
     "developedCount": 2,
     "publishedCount": 0,
-    "totalSteamReviews": 212246,
+    "totalSteamReviews": 212280,
     "averagePositivePercentage": 95.4,
     "weightedPositivePercentage": 95.8,
     "mostReviewedGame": "hotline-miami",
@@ -68,8 +69,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q15623283",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "mighty-rabbit-studios",
+  "name": "Mighty Rabbit Studios",
+  "developed": [
+    {
+      "id": "breach-and-clear-deadline-rebirth-2016",
+      "title": "Breach & Clear: Deadline Rebirth (2016)",
+      "type": "game",
+      "releaseDate": "2015-07-20",
+      "developers": [
+        "gun-media",
+        "mighty-rabbit-studios"
+      ],
+      "publishers": [
+        "devolver-digital",
+        "good-shepherd-entertainment"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "playstation-4",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-rpg",
+        "post-apocalyptic-video-game",
+        "rpg",
+        "strategy"
+      ],
+      "engines": [
+        "unity"
+      ],
+      "steamAppId": "310890",
+      "reviewCount": 892,
+      "positivePercentage": 54.1
+    }
+  ],
+  "published": []
+}

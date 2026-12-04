@@ -1,0 +1,78 @@
+{
+  "id": "minecraft-nintendo-switch-edition",
+  "title": "Minecraft: Nintendo Switch Edition",
+  "alternateTitles": [
+    "Minecraft: Switch Edition"
+  ],
+  "type": "game",
+  "releaseDate": "2017-05-11",
+  "releaseDatePrecision": "day",
+  "releaseStatus": "released",
+  "developers": [
+    "mojang"
+  ],
+  "publishers": [
+    "mojang"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": null
+  },
+  "genres": [],
+  "tags": [],
+  "features": [],
+  "platforms": [
+    "nintendo-switch",
+    "nintendo-switch-2"
+  ],
+  "supportedLanguages": [],
+  "externalIds": {
+    "wikidata": "Q138152807",
+    "igdb": "minecraft-nintendo-switch-edition"
+  },
+  "links": {
+    "wikidata": "https://www.wikidata.org/wiki/Q138152807"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [
+      {
+        "id": "cpp",
+        "confidence": "medium",
+        "source": {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138152807",
+          "retrievedAt": "2026-12-04"
+        }
+      }
+    ],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q138152807",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

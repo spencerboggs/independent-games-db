@@ -16,7 +16,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q7131061",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -41,7 +41,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q7131061"
+    "wikidata": "Q7131061",
+    "igdb": "panic"
   },
   "logo": null,
   "classification": {
@@ -62,25 +63,37 @@
       "battleship-godios",
       "big-walk",
       "blippo",
+      "boogie-loops",
+      "casual-birder",
       "crankins-time-travel-adventure",
       "crayons",
+      "demonquest-85",
       "despelote",
+      "echoic-memory",
       "executive-golf-dx",
       "firewatch",
       "flipper-lifter",
+      "forrest-byrnes-up-in-smoke",
       "herdling",
       "hyper-meteor",
       "inventory-hero",
       "lost-your-marbles",
       "mars-after-midnight",
       "nour-play-with-your-food",
+      "omaze",
       "oom",
+      "pick-pack-pup",
       "questy-chess",
+      "ratcheteer",
+      "ratcheteer-dx",
       "reel-steal",
       "robot-fishing",
       "sasquatchers",
+      "saturday-edition",
       "snak",
+      "spellcorked",
       "star-sled",
+      "taria-and-como",
       "thank-goodness-youre-here",
       "time-flies",
       "untitled-goose-game",
@@ -90,10 +103,10 @@
     ]
   },
   "statistics": {
-    "gameCount": 30,
+    "gameCount": 42,
     "developedCount": 4,
-    "publishedCount": 30,
-    "totalSteamReviews": 202925,
+    "publishedCount": 42,
+    "totalSteamReviews": 203052,
     "averagePositivePercentage": 91.6,
     "weightedPositivePercentage": 93.1,
     "mostReviewedGame": "firewatch",
@@ -109,11 +122,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q7131061",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

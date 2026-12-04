@@ -148,8 +148,8 @@
         "unity"
       ],
       "steamAppId": "717640",
-      "reviewCount": 1315,
-      "positivePercentage": 82.1
+      "reviewCount": 1317,
+      "positivePercentage": 82
     },
     {
       "id": "reigns-kings-and-queens",
@@ -172,6 +172,33 @@
       "steamAppId": null,
       "reviewCount": null,
       "positivePercentage": null
+    },
+    {
+      "id": "reigns-the-witcher",
+      "title": "Reigns: The Witcher",
+      "type": "game",
+      "releaseDate": "2026-02-25",
+      "developers": [
+        "nerial"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "android",
+        "ios",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game",
+        "casual"
+      ],
+      "engines": [],
+      "steamAppId": "1651600",
+      "reviewCount": 286,
+      "positivePercentage": 85
     },
     {
       "id": "reigns-three-kingdoms",

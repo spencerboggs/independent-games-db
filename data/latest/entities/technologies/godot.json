@@ -19,51 +19,62 @@
     "wikidata": "Q16972633"
   },
   "games": [
+    "megaloot",
     "slay-the-spire-2",
     "the-case-of-the-golden-idol",
     "the-rise-of-the-golden-idol"
   ],
   "statistics": {
-    "gameCount": 3,
-    "companyCount": 2,
-    "totalSteamReviews": 256719,
+    "gameCount": 4,
+    "companyCount": 3,
+    "totalSteamReviews": 260921,
     "mostReviewedGames": [
       {
         "id": "slay-the-spire-2",
         "title": "Slay the Spire 2",
-        "value": 241209
+        "value": 241393
       },
       {
         "id": "the-case-of-the-golden-idol",
         "title": "The Case of the Golden Idol",
-        "value": 11252
+        "value": 11254
       },
       {
         "id": "the-rise-of-the-golden-idol",
         "title": "The Rise of the Golden Idol",
-        "value": 4258
+        "value": 4257
+      },
+      {
+        "id": "megaloot",
+        "title": "Megaloot",
+        "value": 4017
       }
     ],
     "mostPlayedGames": [
       {
         "id": "slay-the-spire-2",
         "title": "Slay the Spire 2",
-        "value": 80166
+        "value": 66570
       },
       {
         "id": "the-rise-of-the-golden-idol",
         "title": "The Rise of the Golden Idol",
-        "value": 43
+        "value": 53
       },
       {
         "id": "the-case-of-the-golden-idol",
         "title": "The Case of the Golden Idol",
-        "value": 33
+        "value": 37
+      },
+      {
+        "id": "megaloot",
+        "title": "Megaloot",
+        "value": 14
       }
     ],
     "gamesByReleaseYear": {
       "2022": 1,
-      "2024": 1,
+      "2024": 2,
       "2026": 1
     }
   },
@@ -72,5 +83,5 @@
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-09-30T10:41:54.255Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

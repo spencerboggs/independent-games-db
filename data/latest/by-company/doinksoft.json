@@ -81,7 +81,7 @@
         "gamemaker"
       ],
       "steamAppId": "916730",
-      "reviewCount": 5352,
+      "reviewCount": 5358,
       "positivePercentage": 94.3
     },
     {
@@ -109,6 +109,29 @@
       "steamAppId": "1580180",
       "reviewCount": 1088,
       "positivePercentage": 85.3
+    },
+    {
+      "id": "volvys-adventure-reslimed",
+      "title": "Volvy’s Adventure: Reslimed",
+      "type": "game",
+      "releaseDate": "2026-11-19",
+      "developers": [
+        "doinksoft"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "4523120",
+      "reviewCount": 353,
+      "positivePercentage": 95.5
     }
   ],
   "published": []

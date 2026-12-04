@@ -14,7 +14,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q29159298",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -37,7 +37,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q29159298"
+    "wikidata": "Q29159298",
+    "igdb": "ghost-town-games"
   },
   "logo": null,
   "classification": {
@@ -57,7 +58,7 @@
     "gameCount": 3,
     "developedCount": 3,
     "publishedCount": 0,
-    "totalSteamReviews": 111160,
+    "totalSteamReviews": 111176,
     "averagePositivePercentage": 84.3,
     "weightedPositivePercentage": 88.9,
     "mostReviewedGame": "overcooked-2",
@@ -73,8 +74,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q29159298",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

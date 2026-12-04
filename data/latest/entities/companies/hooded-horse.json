@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q123181340",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -36,7 +36,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q123181340"
+    "wikidata": "Q123181340",
+    "igdb": "hooded-horse"
   },
   "logo": null,
   "classification": {
@@ -54,7 +55,7 @@
     "gameCount": 1,
     "developedCount": 0,
     "publishedCount": 1,
-    "totalSteamReviews": 27306,
+    "totalSteamReviews": 27325,
     "averagePositivePercentage": 92.8,
     "weightedPositivePercentage": 92.8,
     "mostReviewedGame": "9-kings",
@@ -68,8 +69,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q123181340",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

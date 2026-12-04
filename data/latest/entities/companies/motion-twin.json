@@ -13,7 +13,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q3325177",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -36,7 +36,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q3325177"
+    "wikidata": "Q3325177",
+    "igdb": "motion-twin"
   },
   "logo": null,
   "classification": {
@@ -49,6 +50,7 @@
       "alphabounce",
       "dead-cells",
       "dead-cells-fatal-falls",
+      "dead-cells-rise-of-the-giant",
       "dead-cells-the-bad-seed",
       "dead-cells-the-queen-and-the-sea",
       "die2nite",
@@ -60,16 +62,18 @@
     "published": [
       "dead-cells",
       "dead-cells-fatal-falls",
+      "dead-cells-rise-of-the-giant",
       "dead-cells-the-bad-seed",
       "dead-cells-the-queen-and-the-sea",
+      "die2nite",
       "windblown"
     ]
   },
   "statistics": {
-    "gameCount": 10,
-    "developedCount": 10,
-    "publishedCount": 5,
-    "totalSteamReviews": 198169,
+    "gameCount": 11,
+    "developedCount": 11,
+    "publishedCount": 7,
+    "totalSteamReviews": 198194,
     "averagePositivePercentage": 92.5,
     "weightedPositivePercentage": 96.5,
     "mostReviewedGame": "dead-cells",
@@ -86,11 +90,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q3325177",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

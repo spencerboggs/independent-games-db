@@ -1,0 +1,215 @@
+{
+  "id": "morsels",
+  "title": "Morsels",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": "2025-11-18",
+  "releaseDatePrecision": "day",
+  "releaseStatus": "released",
+  "developers": [
+    "furcula"
+  ],
+  "publishers": [
+    "annapurna-interactive"
+  ],
+  "descriptions": {
+    "source": {
+      "text": "Morsels is a fast-paced creature collecting roguelite with a rotating roster of characters to switch between at will. Overcome a clique of killer cats as you fight your way out of the sewers in this unique, action-packed journey.",
+      "license": "third-party",
+      "source": {
+        "type": "steam",
+        "url": "https://store.steampowered.com/app/1719040/",
+        "retrievedAt": "2026-12-04"
+      }
+    },
+    "custom": null
+  },
+  "genres": [
+    "action",
+    "action-roguelike"
+  ],
+  "tags": [],
+  "features": [
+    "dualsense-controller-support",
+    "dualshock-controller-support",
+    "family-sharing",
+    "full-controller-support",
+    "gamepad-recommended",
+    "single-player",
+    "stats",
+    "steam-achievements",
+    "steam-cloud"
+  ],
+  "platforms": [
+    "macos",
+    "nintendo-switch",
+    "playstation-5",
+    "windows",
+    "xbox-series"
+  ],
+  "supportedLanguages": [
+    "English",
+    "French",
+    "Italian",
+    "German",
+    "Spanish - Spain",
+    "Japanese",
+    "Korean",
+    "Polish",
+    "Portuguese - Brazil",
+    "Simplified Chinese",
+    "Spanish - Latin America",
+    "Traditional Chinese"
+  ],
+  "externalIds": {
+    "wikidata": "Q129941116",
+    "igdb": "morsels",
+    "steam": "1719040"
+  },
+  "links": {
+    "steam": "https://store.steampowered.com/app/1719040/",
+    "wikidata": "https://www.wikidata.org/wiki/Q129941116"
+  },
+  "media": {
+    "header": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/header.jpg",
+      "type": "header",
+      "source": "steam",
+      "retrievedAt": "2026-12-04",
+      "rights": "reference-only"
+    },
+    "capsule": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/a097b3f7c1743a95cdb57e50cbf05cac6e733182/capsule_231x87.jpg",
+      "type": "capsule",
+      "source": "steam",
+      "retrievedAt": "2026-12-04",
+      "rights": "reference-only"
+    },
+    "background": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/page_bg_raw.jpg",
+      "type": "background",
+      "source": "steam",
+      "retrievedAt": "2026-12-04",
+      "rights": "reference-only"
+    },
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/80fb86a5a2607b871d50863f12ec8f0c72ca757e/ss_80fb86a5a2607b871d50863f12ec8f0c72ca757e.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/62e3f45ea7a351508cf6ed2b605aab08e3cfa3ab/ss_62e3f45ea7a351508cf6ed2b605aab08e3cfa3ab.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/2d3adae0c3df3549668f43a551ee45318a700d90/ss_2d3adae0c3df3549668f43a551ee45318a700d90.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/69f60457d6db8042d21da09319e76521bffb376e/ss_69f60457d6db8042d21da09319e76521bffb376e.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/c86050fd62205710ca52504e1866164421a7816e/ss_c86050fd62205710ca52504e1866164421a7816e.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/108238ca61131dc2906ad7319d6c613aacb59792/ss_108238ca61131dc2906ad7319d6c613aacb59792.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/998ab88fa3b329002ae7d0a5da2c75a26933fc35/ss_998ab88fa3b329002ae7d0a5da2c75a26933fc35.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/c73e0f5a9ce8e28f94b5cc3e24a63e53d25ce251/ss_c73e0f5a9ce8e28f94b5cc3e24a63e53d25ce251.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/0159d66641c02fb331f3c926caf1361a4e11829c/ss_0159d66641c02fb331f3c926caf1361a4e11829c.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1719040/5f0401e0cd66c6fc8e18a0f451897df341a9f2d0/ss_5f0401e0cd66c6fc8e18a0f451897df341a9f2d0.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      }
+    ]
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": {
+      "reviewCount": 618,
+      "positiveCount": 468,
+      "negativeCount": 150,
+      "positivePercentage": 75.7,
+      "negativePercentage": 24.3,
+      "reviewScoreDescription": "Mostly Positive",
+      "currentPlayers": 5,
+      "retrievedAt": "2026-12-04"
+    },
+    "reviewVelocity": {
+      "method": "lifetime-average",
+      "reviewsPerDay": 1.62,
+      "reviewsPerMonth": 49.3,
+      "windowDays": 382,
+      "recentReviewGrowth": null,
+      "observations": 1
+    }
+  },
+  "sources": [
+    {
+      "type": "steam",
+      "url": "https://store.steampowered.com/app/1719040/",
+      "retrievedAt": "2026-12-04"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q129941116",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

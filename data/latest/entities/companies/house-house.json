@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q32860618",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -36,7 +36,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q32860618"
+    "wikidata": "Q32860618",
+    "igdb": "house-house"
   },
   "logo": null,
   "classification": {
@@ -55,7 +56,7 @@
     "gameCount": 2,
     "developedCount": 2,
     "publishedCount": 0,
-    "totalSteamReviews": 88113,
+    "totalSteamReviews": 88189,
     "averagePositivePercentage": 95.6,
     "weightedPositivePercentage": 95.5,
     "mostReviewedGame": "big-walk",
@@ -71,8 +72,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q32860618",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

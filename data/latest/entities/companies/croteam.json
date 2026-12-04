@@ -15,7 +15,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q2340010",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -52,6 +52,7 @@
       "i-hate-running-backwards",
       "serious-sam-3-bfe",
       "serious-sam-3-bonus-content-dlc",
+      "serious-sam-3-jewel-of-the-nile",
       "serious-sam-3-vr-bfe",
       "serious-sam-4",
       "serious-sam-classic-the-first-encounter",
@@ -71,8 +72,10 @@
       "serious-sam-vr-the-last-hope",
       "serious-sam-vr-the-second-encounter",
       "serious-sams-bogus-detour",
+      "sigils-of-elohim",
       "the-talos-principle",
       "the-talos-principle-2",
+      "the-talos-principle-2-road-to-elysium",
       "the-talos-principle-3",
       "the-talos-principle-reawakened",
       "the-talos-principle-road-to-gehenna",
@@ -87,11 +90,11 @@
     ]
   },
   "statistics": {
-    "gameCount": 28,
-    "developedCount": 28,
+    "gameCount": 31,
+    "developedCount": 31,
     "publishedCount": 5,
-    "totalSteamReviews": 146692,
-    "averagePositivePercentage": 86.2,
+    "totalSteamReviews": 148779,
+    "averagePositivePercentage": 86.7,
     "weightedPositivePercentage": 90.5,
     "mostReviewedGame": "the-talos-principle",
     "mostRecentRelease": "the-talos-principle-reawakened",
@@ -109,8 +112,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q2340010",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

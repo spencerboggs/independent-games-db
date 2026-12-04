@@ -30,6 +30,11 @@
     "name": "A Story About My Uncle"
   },
   {
+    "id": "abiotic-factor",
+    "type": "game",
+    "name": "Abiotic Factor"
+  },
+  {
     "id": "about-fishing",
     "type": "game",
     "name": "About Fishing"
@@ -43,6 +48,16 @@
     "id": "ageless",
     "type": "game",
     "name": "Ageless"
+  },
+  {
+    "id": "agents-of-storm",
+    "type": "game",
+    "name": "Agents of Storm"
+  },
+  {
+    "id": "ak-xolotl-together",
+    "type": "game",
+    "name": "AK-xolotl: Together"
   },
   {
     "id": "alan-wake",
@@ -68,6 +83,16 @@
     "id": "alan-wake-remastered",
     "type": "game",
     "name": "Alan Wake Remastered"
+  },
+  {
+    "id": "alan-wake-the-signal",
+    "type": "game",
+    "name": "Alan Wake: The Signal"
+  },
+  {
+    "id": "alan-wake-the-writer",
+    "type": "game",
+    "name": "Alan Wake: The Writer"
   },
   {
     "id": "alan-wakes-american-nightmare",
@@ -290,6 +315,11 @@
     "name": "Bleak Sword DX"
   },
   {
+    "id": "blightbound",
+    "type": "game",
+    "name": "Blightbound"
+  },
+  {
     "id": "blippo",
     "type": "game",
     "name": "Blippo+"
@@ -298,6 +328,11 @@
     "id": "blockhood",
     "type": "game",
     "name": "Block'hood"
+  },
+  {
+    "id": "blokkan-secret-of-the-walking-city",
+    "type": "game",
+    "name": "Blokkan: Secret of the Walking City"
   },
   {
     "id": "body-blows",
@@ -310,14 +345,34 @@
     "name": "Body Blows Galactic"
   },
   {
+    "id": "boogie-loops",
+    "type": "game",
+    "name": "Boogie Loops"
+  },
+  {
     "id": "boomerang-x",
     "type": "game",
     "name": "Boomerang X"
   },
   {
+    "id": "botsu",
+    "type": "game",
+    "name": "BOTSU"
+  },
+  {
+    "id": "bounty-star",
+    "type": "game",
+    "name": "Bounty Star"
+  },
+  {
     "id": "bravery-and-greed",
     "type": "game",
     "name": "Bravery and Greed"
+  },
+  {
+    "id": "breach-and-clear-deadline-rebirth-2016",
+    "type": "game",
+    "name": "Breach & Clear: Deadline Rebirth (2016)"
   },
   {
     "id": "broforce",
@@ -348,6 +403,11 @@
     "id": "castlevania-belmonts-curse",
     "type": "game",
     "name": "Castlevania: Belmont's Curse"
+  },
+  {
+    "id": "casual-birder",
+    "type": "game",
+    "name": "Casual Birder"
   },
   {
     "id": "catacomb-snatch",
@@ -505,6 +565,11 @@
     "name": "Dead Cells: Fatal Falls"
   },
   {
+    "id": "dead-cells-rise-of-the-giant",
+    "type": "game",
+    "name": "Dead Cells: Rise of the Giant"
+  },
+  {
     "id": "dead-cells-the-bad-seed",
     "type": "game",
     "name": "Dead Cells: The Bad Seed"
@@ -580,6 +645,11 @@
     "name": "Demi and the Fractured Dream"
   },
   {
+    "id": "demonquest-85",
+    "type": "game",
+    "name": "DemonQuest 85"
+  },
+  {
     "id": "despelote",
     "type": "game",
     "name": "despelote"
@@ -593,6 +663,11 @@
     "id": "devolver-bootleg",
     "type": "game",
     "name": "Devolver Bootleg"
+  },
+  {
+    "id": "devolverland-expo",
+    "type": "game",
+    "name": "Devolverland Expo"
   },
   {
     "id": "devotion",
@@ -640,9 +715,19 @@
     "name": "Divinity: Dragon Commander"
   },
   {
+    "id": "divinity-fallen-heroes",
+    "type": "game",
+    "name": "Divinity: Fallen Heroes"
+  },
+  {
     "id": "divinity-ii-developers-cut",
     "type": "game",
     "name": "Divinity II: Developer's Cut"
+  },
+  {
+    "id": "divinity-ii-flames-of-vengeance",
+    "type": "game",
+    "name": "Divinity II: Flames of Vengeance"
   },
   {
     "id": "divinity-original-sin-2-definitive-edition",
@@ -710,6 +795,16 @@
     "name": "Dwarves: Glory, Death and Loot"
   },
   {
+    "id": "echoic-memory",
+    "type": "game",
+    "name": "Echoic Memory"
+  },
+  {
+    "id": "eitr",
+    "type": "game",
+    "name": "Eitr"
+  },
+  {
     "id": "enter-the-gungeon",
     "type": "game",
     "name": "Enter the Gungeon"
@@ -733,6 +828,11 @@
     "id": "executive-golf-dx",
     "type": "game",
     "name": "Executive Golf DX"
+  },
+  {
+    "id": "exit-the-gungeon",
+    "type": "game",
+    "name": "Exit the Gungeon"
   },
   {
     "id": "f17-challenge",
@@ -783,6 +883,21 @@
     "id": "forestrike",
     "type": "game",
     "name": "Forestrike"
+  },
+  {
+    "id": "forever-ago",
+    "type": "game",
+    "name": "Forever Ago"
+  },
+  {
+    "id": "fork-parkers-holiday-profit-hike",
+    "type": "game",
+    "name": "Fork Parker's Holiday Profit Hike"
+  },
+  {
+    "id": "forrest-byrnes-up-in-smoke",
+    "type": "game",
+    "name": "Forrest Byrnes: Up in Smoke"
   },
   {
     "id": "galaxi-taxi",
@@ -843,6 +958,11 @@
     "id": "going-under",
     "type": "game",
     "name": "Going Under"
+  },
+  {
+    "id": "golf-for-workgroups",
+    "type": "game",
+    "name": "Golf for Workgroups"
   },
   {
     "id": "golf-with-your-friends",
@@ -918,6 +1038,11 @@
     "id": "heave-ho",
     "type": "game",
     "name": "Heave Ho"
+  },
+  {
+    "id": "heave-ho-2",
+    "type": "game",
+    "name": "Heave Ho 2"
   },
   {
     "id": "heavy-bullets",
@@ -1150,6 +1275,11 @@
     "name": "Lorelei and the Laser Eyes"
   },
   {
+    "id": "lorn-vale",
+    "type": "game",
+    "name": "Lorn Vale"
+  },
+  {
     "id": "lost-your-marbles",
     "type": "game",
     "name": "Lost Your Marbles"
@@ -1215,9 +1345,19 @@
     "name": "Megaloot"
   },
   {
+    "id": "metal-wolf-chaos-xd",
+    "type": "game",
+    "name": "Metal Wolf Chaos XD"
+  },
+  {
     "id": "midnight-ghost-hunt",
     "type": "game",
     "name": "Midnight Ghost Hunt"
+  },
+  {
+    "id": "mighty-cuphead-adventure",
+    "type": "game",
+    "name": "Mighty Cuphead Adventure"
   },
   {
     "id": "mina-the-hollower",
@@ -1280,6 +1420,16 @@
     "name": "Minecraft: New Nintendo 3DS Edition"
   },
   {
+    "id": "minecraft-nintendo-switch-edition",
+    "type": "game",
+    "name": "Minecraft: Nintendo Switch Edition"
+  },
+  {
+    "id": "minecraft-pi-edition",
+    "type": "game",
+    "name": "Minecraft: Pi Edition"
+  },
+  {
     "id": "minit",
     "type": "game",
     "name": "Minit"
@@ -1310,6 +1460,11 @@
     "name": "Monster Sanctuary"
   },
   {
+    "id": "morsels",
+    "type": "game",
+    "name": "Morsels"
+  },
+  {
     "id": "mortal-shell",
     "type": "game",
     "name": "Mortal Shell"
@@ -1323,6 +1478,11 @@
     "id": "mortal-shell-ii",
     "type": "game",
     "name": "Mortal Shell II"
+  },
+  {
+    "id": "mortal-shell-the-virtuous-cycle",
+    "type": "game",
+    "name": "Mortal Shell: The Virtuous Cycle"
   },
   {
     "id": "mother-russia-bleeds",
@@ -1370,6 +1530,11 @@
     "name": "My Friend Pedro"
   },
   {
+    "id": "my-friend-pedro-ripe-for-revenge",
+    "type": "game",
+    "name": "My Friend Pedro: Ripe for Revenge"
+  },
+  {
     "id": "mycopunk",
     "type": "game",
     "name": "Mycopunk"
@@ -1393,6 +1558,11 @@
     "id": "neva",
     "type": "game",
     "name": "Neva"
+  },
+  {
+    "id": "neva-prologue",
+    "type": "game",
+    "name": "Neva: Prologue"
   },
   {
     "id": "nice-day-for-fishing",
@@ -1448,6 +1618,11 @@
     "id": "olliolli2-welcome-to-olliwood",
     "type": "game",
     "name": "OlliOlli2: Welcome to Olliwood"
+  },
+  {
+    "id": "omaze",
+    "type": "game",
+    "name": "Omaze"
   },
   {
     "id": "omnibus",
@@ -1545,6 +1720,11 @@
     "name": "Phoenix"
   },
   {
+    "id": "pick-pack-pup",
+    "type": "game",
+    "name": "Pick Pack Pup"
+  },
+  {
     "id": "pikuniku",
     "type": "game",
     "name": "Pikuniku"
@@ -1558,6 +1738,11 @@
     "id": "planet-alpha",
     "type": "game",
     "name": "PLANET ALPHA"
+  },
+  {
+    "id": "poinpy",
+    "type": "game",
+    "name": "Poinpy"
   },
   {
     "id": "possessor-s",
@@ -1605,6 +1790,11 @@
     "name": "RACCOIN: Coin Pusher Roguelike"
   },
   {
+    "id": "radio-rain",
+    "type": "game",
+    "name": "Radio Rain"
+  },
+  {
     "id": "raging-justice",
     "type": "game",
     "name": "Raging Justice"
@@ -1613,6 +1803,16 @@
     "id": "ragnorium",
     "type": "game",
     "name": "Ragnorium"
+  },
+  {
+    "id": "ratcheteer",
+    "type": "game",
+    "name": "Ratcheteer"
+  },
+  {
+    "id": "ratcheteer-dx",
+    "type": "game",
+    "name": "Ratcheteer DX"
   },
   {
     "id": "reel-steal",
@@ -1645,6 +1845,11 @@
     "name": "Reigns: Kings & Queens"
   },
   {
+    "id": "reigns-the-witcher",
+    "type": "game",
+    "name": "Reigns: The Witcher"
+  },
+  {
     "id": "reigns-three-kingdoms",
     "type": "game",
     "name": "Reigns: Three Kingdoms"
@@ -1663,6 +1868,11 @@
     "id": "risk-of-rain-2",
     "type": "game",
     "name": "Risk of Rain 2"
+  },
+  {
+    "id": "risk-of-rain-2-survivors-of-the-void",
+    "type": "game",
+    "name": "Risk of Rain 2: Survivors of the Void"
   },
   {
     "id": "risk-of-rain-2013",
@@ -1725,6 +1935,11 @@
     "name": "Satisfactory"
   },
   {
+    "id": "saturday-edition",
+    "type": "game",
+    "name": "Saturday Edition"
+  },
+  {
     "id": "sayonara-wild-hearts",
     "type": "game",
     "name": "Sayonara Wild Hearts"
@@ -1743,6 +1958,11 @@
     "id": "serious-sam-3-bonus-content-dlc",
     "type": "game",
     "name": "Serious Sam 3 Bonus Content DLC"
+  },
+  {
+    "id": "serious-sam-3-jewel-of-the-nile",
+    "type": "game",
+    "name": "Serious Sam 3: Jewel of the Nile"
   },
   {
     "id": "serious-sam-3-vr-bfe",
@@ -1865,6 +2085,11 @@
     "name": "Shadow Warrior 3: Definitive Edition"
   },
   {
+    "id": "shadow-warrior-classic-redux",
+    "type": "game",
+    "name": "Shadow Warrior Classic Redux"
+  },
+  {
     "id": "sheltered",
     "type": "game",
     "name": "Sheltered"
@@ -1895,6 +2120,11 @@
     "name": "Shovel Knight: King of Cards"
   },
   {
+    "id": "shovel-knight-plague-of-shadows",
+    "type": "game",
+    "name": "Shovel Knight: Plague of Shadows"
+  },
+  {
     "id": "shovel-knight-pocket-dungeon",
     "type": "game",
     "name": "Shovel Knight Pocket Dungeon"
@@ -1903,6 +2133,11 @@
     "id": "shovel-knight-shovel-of-hope",
     "type": "game",
     "name": "Shovel Knight: Shovel of Hope"
+  },
+  {
+    "id": "shovel-knight-shovel-of-hope-dx",
+    "type": "game",
+    "name": "Shovel Knight: Shovel of Hope DX"
   },
   {
     "id": "shovel-knight-showdown",
@@ -1918,6 +2153,16 @@
     "id": "shovel-knight-treasure-trove",
     "type": "game",
     "name": "Shovel Knight: Treasure Trove"
+  },
+  {
+    "id": "shroom-and-gloom",
+    "type": "game",
+    "name": "Shroom and Gloom"
+  },
+  {
+    "id": "sigils-of-elohim",
+    "type": "game",
+    "name": "Sigils of Elohim"
   },
   {
     "id": "silent-hill-townfall",
@@ -1965,6 +2210,16 @@
     "name": "SLUDGE LIFE"
   },
   {
+    "id": "sludge-life-2",
+    "type": "game",
+    "name": "SLUDGE LIFE 2"
+  },
+  {
+    "id": "sludge-life-the-big-mud-sessions",
+    "type": "game",
+    "name": "SLUDGE LIFE: The BIG MUD Sessions"
+  },
+  {
     "id": "snak",
     "type": "game",
     "name": "Snak"
@@ -1983,6 +2238,11 @@
     "id": "spaceplan",
     "type": "game",
     "name": "SPACEPLAN"
+  },
+  {
+    "id": "spellcorked",
+    "type": "game",
+    "name": "Spellcorked!"
   },
   {
     "id": "star-sled",
@@ -2090,6 +2350,11 @@
     "name": "SWORN"
   },
   {
+    "id": "taria-and-como",
+    "type": "game",
+    "name": "Taria & Como"
+  },
+  {
     "id": "telling-lies",
     "type": "game",
     "name": "Telling Lies"
@@ -2128,6 +2393,11 @@
     "id": "the-artful-escape",
     "type": "game",
     "name": "The Artful Escape"
+  },
+  {
+    "id": "the-botanist-and-the-translator",
+    "type": "game",
+    "name": "The Botanist and the Translator"
   },
   {
     "id": "the-case-of-the-golden-idol",
@@ -2200,6 +2470,11 @@
     "name": "The Last Faith"
   },
   {
+    "id": "the-lost-wild",
+    "type": "game",
+    "name": "The Lost Wild"
+  },
+  {
     "id": "the-messenger",
     "type": "game",
     "name": "The Messenger"
@@ -2263,6 +2538,11 @@
     "id": "the-talos-principle-2",
     "type": "game",
     "name": "The Talos Principle 2"
+  },
+  {
+    "id": "the-talos-principle-2-road-to-elysium",
+    "type": "game",
+    "name": "The Talos Principle 2 - Road to Elysium"
   },
   {
     "id": "the-talos-principle-3",
@@ -2408,6 +2688,11 @@
     "id": "voidigo",
     "type": "game",
     "name": "Voidigo"
+  },
+  {
+    "id": "volvys-adventure-reslimed",
+    "type": "game",
+    "name": "Volvy’s Adventure: Reslimed"
   },
   {
     "id": "wanderstop",
@@ -2650,6 +2935,11 @@
     "name": "1000 Orks"
   },
   {
+    "id": "2awesome-studio",
+    "type": "company",
+    "name": "2Awesome Studio"
+  },
+  {
     "id": "2k",
     "type": "company",
     "name": "2K"
@@ -2768,6 +3058,11 @@
     "id": "astral-pixel",
     "type": "company",
     "name": "Astral Pixel"
+  },
+  {
+    "id": "atari-inc",
+    "type": "company",
+    "name": "Atari, Inc."
   },
   {
     "id": "atico",
@@ -3110,6 +3405,11 @@
     "name": "Deconstructeam"
   },
   {
+    "id": "deep-field-games",
+    "type": "company",
+    "name": "Deep Field Games"
+  },
+  {
     "id": "deep-silver-fishlabs",
     "type": "company",
     "name": "Deep Silver Fishlabs"
@@ -3143,6 +3443,11 @@
     "id": "digital-extremes",
     "type": "company",
     "name": "Digital Extremes"
+  },
+  {
+    "id": "dinogod",
+    "type": "company",
+    "name": "DINOGOD"
   },
   {
     "id": "dlala-studios",
@@ -3280,6 +3585,11 @@
     "name": "Free Lives"
   },
   {
+    "id": "fromsoftware-inc",
+    "type": "company",
+    "name": "FromSoftware"
+  },
+  {
     "id": "fumi-games",
     "type": "company",
     "name": "Fumi Games"
@@ -3288,6 +3598,11 @@
     "id": "funomena",
     "type": "company",
     "name": "Funomena"
+  },
+  {
+    "id": "furcula",
+    "type": "company",
+    "name": "Furcula"
   },
   {
     "id": "furious-bee-limited",
@@ -3370,9 +3685,29 @@
     "name": "Gone North Games"
   },
   {
+    "id": "good-shepherd-entertainment",
+    "type": "company",
+    "name": "Good Shepherd Entertainment"
+  },
+  {
     "id": "graceful-decay",
     "type": "company",
     "name": "Graceful Decay"
+  },
+  {
+    "id": "great-ape-games",
+    "type": "company",
+    "name": "Great Ape Games"
+  },
+  {
+    "id": "gritty-games",
+    "type": "company",
+    "name": "Gritty Games"
+  },
+  {
+    "id": "gun-media",
+    "type": "company",
+    "name": "Gun Media"
   },
   {
     "id": "gungrounds",
@@ -3595,6 +3930,11 @@
     "name": "MakinGames Ltd"
   },
   {
+    "id": "makoto-koji",
+    "type": "company",
+    "name": "Makoto Koji"
+  },
+  {
     "id": "markus-persson",
     "type": "company",
     "name": "Markus Persson"
@@ -3643,6 +3983,11 @@
     "id": "microprose",
     "type": "company",
     "name": "MicroProse"
+  },
+  {
+    "id": "mighty-rabbit-studios",
+    "type": "company",
+    "name": "Mighty Rabbit Studios"
   },
   {
     "id": "mobius-digital",
@@ -3738,6 +4083,11 @@
     "id": "next-studios",
     "type": "company",
     "name": "NExT Studios"
+  },
+  {
+    "id": "nitro-games",
+    "type": "company",
+    "name": "Nitro Games"
   },
   {
     "id": "nitrome",
@@ -3950,9 +4300,19 @@
     "name": "Rockstar Games"
   },
   {
+    "id": "rohan-fraser",
+    "type": "company",
+    "name": "Rohan Fraser"
+  },
+  {
     "id": "roll7",
     "type": "company",
     "name": "Roll7"
+  },
+  {
+    "id": "ronimo-games",
+    "type": "company",
+    "name": "Ronimo Games"
   },
   {
     "id": "runestorm",
@@ -4030,6 +4390,11 @@
     "name": "Serenity Forge"
   },
   {
+    "id": "shaun-inman",
+    "type": "company",
+    "name": "Shaun Inman"
+  },
+  {
     "id": "she-was-such-a-good-horse",
     "type": "company",
     "name": "She Was Such A Good Horse"
@@ -4048,6 +4413,11 @@
     "id": "simon-boxer",
     "type": "company",
     "name": "Simon Boxer"
+  },
+  {
+    "id": "singlecore",
+    "type": "company",
+    "name": "Singlecore"
   },
   {
     "id": "sismo-games",
@@ -4140,6 +4510,11 @@
     "name": "Studio MDHR"
   },
   {
+    "id": "studio-stobie",
+    "type": "company",
+    "name": "Studio Stobie"
+  },
+  {
     "id": "super-mega-team",
     "type": "company",
     "name": "Super Mega Team"
@@ -4178,6 +4553,11 @@
     "id": "team-jolly-roger",
     "type": "company",
     "name": "Team Jolly Roger"
+  },
+  {
+    "id": "team-lazerbeam",
+    "type": "company",
+    "name": "Team Lazerbeam"
   },
   {
     "id": "team-peak",
@@ -4248,6 +4628,11 @@
     "id": "the-water-museum",
     "type": "company",
     "name": "The Water Museum"
+  },
+  {
+    "id": "third-shift",
+    "type": "company",
+    "name": "Third Shift"
   },
   {
     "id": "thomas-olsson",

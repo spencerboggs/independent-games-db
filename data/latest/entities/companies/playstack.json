@@ -16,7 +16,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q116904012",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -40,7 +40,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q116904012"
+    "wikidata": "Q116904012",
+    "igdb": "playstack"
   },
   "logo": null,
   "classification": {
@@ -51,14 +52,18 @@
   "games": {
     "developed": [],
     "published": [
+      "abiotic-factor",
       "about-fishing",
+      "ak-xolotl-together",
       "balatro",
       "dick-wilde",
       "dick-wilde-2",
       "doctor-who-the-edge-of-time",
+      "lorn-vale",
       "mortal-shell",
       "mortal-shell-enhanced-edition",
       "mortal-shell-ii",
+      "mortal-shell-the-virtuous-cycle",
       "one-move-away",
       "raccoin-coin-pusher-roguelike",
       "rise-of-the-slime",
@@ -73,12 +78,12 @@
     ]
   },
   "statistics": {
-    "gameCount": 19,
+    "gameCount": 23,
     "developedCount": 0,
-    "publishedCount": 19,
-    "totalSteamReviews": 285175,
-    "averagePositivePercentage": 81,
-    "weightedPositivePercentage": 93.9,
+    "publishedCount": 23,
+    "totalSteamReviews": 349276,
+    "averagePositivePercentage": 80.1,
+    "weightedPositivePercentage": 94.1,
     "mostReviewedGame": "balatro",
     "mostRecentRelease": "void-breaker",
     "firstRelease": "dick-wilde",
@@ -95,11 +100,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q116904012",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

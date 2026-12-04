@@ -1,0 +1,77 @@
+{
+  "id": "atari-inc",
+  "name": "Atari, Inc.",
+  "aliases": [
+    "Atari",
+    "Atari Inc.",
+    "WCI Games Inc."
+  ],
+  "roles": [
+    "publisher"
+  ],
+  "description": {
+    "source": {
+      "text": "defunct American video game and home computer company (1972–1984)",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q13409231",
+        "retrievedAt": "2026-12-04"
+      }
+    },
+    "custom": null
+  },
+  "website": null,
+  "socialLinks": {},
+  "location": {
+    "headquarters": "Sunnyvale",
+    "country": "US",
+    "countryName": "United States"
+  },
+  "founded": 1972,
+  "foundedDate": "1972-06-09",
+  "ownership": {
+    "status": "subsidiary",
+    "parentCompany": null,
+    "parentCompanyName": "Warner Communications",
+    "notes": null
+  },
+  "externalIds": {
+    "wikidata": "Q13409231",
+    "igdb": "atari-inc"
+  },
+  "logo": null,
+  "classification": {
+    "include": false,
+    "category": "unclassified",
+    "notes": ""
+  },
+  "games": {
+    "developed": [],
+    "published": [
+      "i-love-strawberries"
+    ]
+  },
+  "statistics": {
+    "gameCount": 1,
+    "developedCount": 0,
+    "publishedCount": 1,
+    "totalSteamReviews": 0,
+    "averagePositivePercentage": null,
+    "weightedPositivePercentage": null,
+    "mostReviewedGame": null,
+    "mostRecentRelease": "i-love-strawberries",
+    "firstRelease": "i-love-strawberries",
+    "technologyCount": 0,
+    "engineCount": 0,
+    "engines": []
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q13409231",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "third-shift",
+  "name": "Third Shift",
+  "developed": [
+    {
+      "id": "forever-ago",
+      "title": "Forever Ago",
+      "type": "game",
+      "releaseDate": "2026-10-08",
+      "developers": [
+        "third-shift"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "nintendo-switch-2",
+        "playstation-5",
+        "windows",
+        "xbox-series"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "1215940",
+      "reviewCount": 779,
+      "positivePercentage": 95.9
+    }
+  ],
+  "published": []
+}

@@ -1,0 +1,68 @@
+{
+  "id": "dead-cells-rise-of-the-giant",
+  "title": "Dead Cells: Rise of the Giant",
+  "alternateTitles": [
+    "Rise of the Giant"
+  ],
+  "type": "dlc",
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "releaseStatus": "unknown",
+  "developers": [
+    "motion-twin"
+  ],
+  "publishers": [
+    "motion-twin"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": null
+  },
+  "genres": [],
+  "tags": [],
+  "features": [],
+  "platforms": [],
+  "supportedLanguages": [],
+  "externalIds": {
+    "wikidata": "Q96239094",
+    "igdb": "dead-cells-rise-of-the-giant"
+  },
+  "links": {
+    "wikidata": "https://www.wikidata.org/wiki/Q96239094"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": {
+    "id": "dead-cells",
+    "name": "Dead Cells"
+  },
+  "relations": {
+    "parentGame": "dead-cells",
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q96239094",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

@@ -1,0 +1,190 @@
+{
+  "id": "bounty-star",
+  "title": "Bounty Star",
+  "alternateTitles": [
+    "Bounty Star: The Morose Tale of Graveyard Clem"
+  ],
+  "type": "game",
+  "releaseDate": "2025-10-23",
+  "releaseDatePrecision": "day",
+  "releaseStatus": "released",
+  "developers": [
+    "dinogod"
+  ],
+  "publishers": [
+    "annapurna-interactive"
+  ],
+  "descriptions": {
+    "source": {
+      "text": "Bounty Star is an over-the-shoulder 3D action game that marries mech combat and customization with farming and base building. The player takes on the role of a broken but powerful ex-soldier named Clem, a war veteran, talented fighter and expert mech pilot.",
+      "license": "third-party",
+      "source": {
+        "type": "steam",
+        "url": "https://store.steampowered.com/app/1497430/",
+        "retrievedAt": "2026-12-04"
+      }
+    },
+    "custom": null
+  },
+  "genres": [
+    "action",
+    "action-adventure",
+    "adventure",
+    "mecha-video-game"
+  ],
+  "tags": [],
+  "features": [
+    "dualsense-controller-support",
+    "dualshock-controller-support",
+    "family-sharing",
+    "full-controller-support",
+    "gamepad-recommended",
+    "single-player",
+    "steam-achievements",
+    "steam-cloud"
+  ],
+  "platforms": [
+    "playstation-5",
+    "windows",
+    "xbox-series"
+  ],
+  "supportedLanguages": [
+    "English",
+    "French",
+    "Italian",
+    "German",
+    "Spanish - Spain",
+    "Japanese",
+    "Korean",
+    "Polish",
+    "Portuguese - Portugal",
+    "Portuguese - Brazil",
+    "Simplified Chinese",
+    "Spanish - Latin America",
+    "Traditional Chinese"
+  ],
+  "externalIds": {
+    "wikidata": "Q134990750",
+    "igdb": "bounty-star",
+    "steam": "1497430"
+  },
+  "links": {
+    "official": "https://dinogod.com/",
+    "steam": "https://store.steampowered.com/app/1497430/",
+    "wikidata": "https://www.wikidata.org/wiki/Q134990750"
+  },
+  "media": {
+    "header": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/50b4bc68b43619de7d3e76fdae4081805def4ae1/header.jpg",
+      "type": "header",
+      "source": "steam",
+      "retrievedAt": "2026-12-04",
+      "rights": "reference-only"
+    },
+    "capsule": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/a61d73f03294e4667afbc729a41fa82320465825/capsule_231x87.jpg",
+      "type": "capsule",
+      "source": "steam",
+      "retrievedAt": "2026-12-04",
+      "rights": "reference-only"
+    },
+    "background": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/75bc8838ea4096544368299747366285bcaa6013/page_bg_raw.jpg",
+      "type": "background",
+      "source": "steam",
+      "retrievedAt": "2026-12-04",
+      "rights": "reference-only"
+    },
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/1762288c3097966e13b83a6b6b19b4dbe2ee4ccf/ss_1762288c3097966e13b83a6b6b19b4dbe2ee4ccf.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/0e30865bdab3f41f7195e2db4251f19017d7b66f/ss_0e30865bdab3f41f7195e2db4251f19017d7b66f.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/00d9c02adb25a3114f7558ffa2334b40ae47a261/ss_00d9c02adb25a3114f7558ffa2334b40ae47a261.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/f8c3d4d598cd637e66e364c0d0ff7737272ffc17/ss_f8c3d4d598cd637e66e364c0d0ff7737272ffc17.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/0338dc4005dadde7455776f21be726ae501daeda/ss_0338dc4005dadde7455776f21be726ae501daeda.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/bc2454f14f82f5f4a0746157a81c61800dc020c8/ss_bc2454f14f82f5f4a0746157a81c61800dc020c8.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      }
+    ]
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": {
+      "reviewCount": 226,
+      "positiveCount": 140,
+      "negativeCount": 86,
+      "positivePercentage": 61.9,
+      "negativePercentage": 38.1,
+      "reviewScoreDescription": "Mixed",
+      "currentPlayers": 5,
+      "retrievedAt": "2026-12-04"
+    },
+    "reviewVelocity": {
+      "method": "lifetime-average",
+      "reviewsPerDay": 0.55,
+      "reviewsPerMonth": 16.9,
+      "windowDays": 408,
+      "recentReviewGrowth": null,
+      "observations": 1
+    }
+  },
+  "sources": [
+    {
+      "type": "steam",
+      "url": "https://store.steampowered.com/app/1497430/",
+      "retrievedAt": "2026-12-04"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q134990750",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

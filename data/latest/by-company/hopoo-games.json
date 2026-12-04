@@ -28,7 +28,7 @@
         "gamemaker"
       ],
       "steamAppId": "394970",
-      "reviewCount": 5694,
+      "reviewCount": 5695,
       "positivePercentage": 95.8
     },
     {
@@ -61,8 +61,31 @@
         "unity-2018"
       ],
       "steamAppId": "632360",
-      "reviewCount": 357985,
+      "reviewCount": 358041,
       "positivePercentage": 93.9
+    },
+    {
+      "id": "risk-of-rain-2-survivors-of-the-void",
+      "title": "Risk of Rain 2: Survivors of the Void",
+      "type": "dlc",
+      "releaseDate": "2022-03-01",
+      "developers": [
+        "hopoo-games"
+      ],
+      "publishers": [
+        "2k",
+        "gearbox-publishing"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action"
+      ],
+      "engines": [],
+      "steamAppId": "1607890",
+      "reviewCount": 6201,
+      "positivePercentage": 88.3
     },
     {
       "id": "risk-of-rain-2013",
@@ -95,7 +118,7 @@
         "gamemaker"
       ],
       "steamAppId": "248820",
-      "reviewCount": 29856,
+      "reviewCount": 29857,
       "positivePercentage": 93
     },
     {
@@ -121,7 +144,7 @@
       ],
       "engines": [],
       "steamAppId": "1337520",
-      "reviewCount": 28842,
+      "reviewCount": 28844,
       "positivePercentage": 90
     }
   ],
@@ -152,7 +175,7 @@
         "gamemaker"
       ],
       "steamAppId": "394970",
-      "reviewCount": 5694,
+      "reviewCount": 5695,
       "positivePercentage": 95.8
     }
   ]

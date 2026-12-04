@@ -30,6 +30,29 @@
       "positivePercentage": 89.1
     },
     {
+      "id": "metal-wolf-chaos-xd",
+      "title": "Metal Wolf Chaos XD",
+      "type": "game",
+      "releaseDate": "2019-08-06",
+      "developers": [
+        "fromsoftware-inc",
+        "general-arcade"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action"
+      ],
+      "engines": [],
+      "steamAppId": "820630",
+      "reviewCount": 929,
+      "positivePercentage": 83.9
+    },
+    {
       "id": "olliolli",
       "title": "OlliOlli",
       "type": "game",
@@ -58,6 +81,32 @@
       "steamAppId": "274250",
       "reviewCount": 866,
       "positivePercentage": 78.3
+    },
+    {
+      "id": "shadow-warrior-classic-redux",
+      "title": "Shadow Warrior Classic Redux",
+      "type": "game",
+      "releaseDate": "2013-07-08",
+      "developers": [
+        "general-arcade"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "first-person-shooter",
+        "shooter-game"
+      ],
+      "engines": [],
+      "steamAppId": "225160",
+      "reviewCount": 3673,
+      "positivePercentage": 89.4
     }
   ],
   "published": []

@@ -5,7 +5,8 @@
     "Coffee Stain Studios AB"
   ],
   "roles": [
-    "developer"
+    "developer",
+    "publisher"
   ],
   "description": {
     "source": {
@@ -14,7 +15,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q3178586",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -57,13 +58,15 @@
       "satisfactory",
       "super-sanctum-td"
     ],
-    "published": []
+    "published": [
+      "i-love-strawberries"
+    ]
   },
   "statistics": {
     "gameCount": 7,
     "developedCount": 7,
-    "publishedCount": 0,
-    "totalSteamReviews": 377164,
+    "publishedCount": 1,
+    "totalSteamReviews": 377221,
     "averagePositivePercentage": 90.5,
     "weightedPositivePercentage": 95.7,
     "mostReviewedGame": "satisfactory",
@@ -79,11 +82,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q3178586",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

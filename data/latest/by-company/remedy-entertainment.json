@@ -3,6 +3,26 @@
   "name": "Remedy Entertainment",
   "developed": [
     {
+      "id": "agents-of-storm",
+      "title": "Agents of Storm",
+      "type": "game",
+      "releaseDate": "2014",
+      "developers": [
+        "remedy-entertainment"
+      ],
+      "publishers": [],
+      "platforms": [
+        "ios"
+      ],
+      "genres": [
+        "strategy"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "alan-wake",
       "title": "Alan Wake",
       "type": "game",
@@ -26,7 +46,7 @@
         "havok"
       ],
       "steamAppId": "108710",
-      "reviewCount": 61270,
+      "reviewCount": 61275,
       "positivePercentage": 89.9
     },
     {
@@ -133,6 +153,39 @@
       "positivePercentage": null
     },
     {
+      "id": "alan-wake-the-signal",
+      "title": "Alan Wake: The Signal",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "nitro-games",
+        "remedy-entertainment"
+      ],
+      "publishers": [],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "alan-wake-the-writer",
+      "title": "Alan Wake: The Writer",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "remedy-entertainment"
+      ],
+      "publishers": [],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "alan-wakes-american-nightmare",
       "title": "Alan Wake's American Nightmare",
       "type": "game",
@@ -156,7 +209,7 @@
       ],
       "engines": [],
       "steamAppId": "202750",
-      "reviewCount": 11120,
+      "reviewCount": 11124,
       "positivePercentage": 74.7
     },
     {
@@ -213,7 +266,7 @@
         "northlight-engine"
       ],
       "steamAppId": "3669870",
-      "reviewCount": 27513,
+      "reviewCount": 27572,
       "positivePercentage": 92.6
     },
     {
@@ -274,7 +327,7 @@
         "northlight-engine"
       ],
       "steamAppId": "870780",
-      "reviewCount": 67648,
+      "reviewCount": 67673,
       "positivePercentage": 86.1
     },
     {
@@ -384,7 +437,7 @@
         "northlight-engine"
       ],
       "steamAppId": "2272540",
-      "reviewCount": 2393,
+      "reviewCount": 2394,
       "positivePercentage": 64.2
     },
     {
@@ -404,6 +457,7 @@
         "ios",
         "macos",
         "playstation-2",
+        "playstation-4",
         "windows",
         "xbox"
       ],
@@ -414,7 +468,7 @@
       ],
       "engines": [],
       "steamAppId": "12140",
-      "reviewCount": 16055,
+      "reviewCount": 16066,
       "positivePercentage": 88.7
     },
     {
@@ -440,7 +494,7 @@
       ],
       "engines": [],
       "steamAppId": "12150",
-      "reviewCount": 15161,
+      "reviewCount": 15173,
       "positivePercentage": 94.3
     },
     {
@@ -468,7 +522,7 @@
         "northlight-engine"
       ],
       "steamAppId": "474960",
-      "reviewCount": 31499,
+      "reviewCount": 31506,
       "positivePercentage": 85.7
     }
   ],
@@ -497,7 +551,7 @@
         "havok"
       ],
       "steamAppId": "108710",
-      "reviewCount": 61270,
+      "reviewCount": 61275,
       "positivePercentage": 89.9
     },
     {
@@ -524,7 +578,7 @@
       ],
       "engines": [],
       "steamAppId": "202750",
-      "reviewCount": 11120,
+      "reviewCount": 11124,
       "positivePercentage": 74.7
     },
     {
@@ -554,7 +608,7 @@
         "northlight-engine"
       ],
       "steamAppId": "3669870",
-      "reviewCount": 27513,
+      "reviewCount": 27572,
       "positivePercentage": 92.6
     },
     {
@@ -588,7 +642,7 @@
         "northlight-engine"
       ],
       "steamAppId": "870780",
-      "reviewCount": 67648,
+      "reviewCount": 67673,
       "positivePercentage": 86.1
     },
     {
@@ -643,7 +697,7 @@
         "northlight-engine"
       ],
       "steamAppId": "2272540",
-      "reviewCount": 2393,
+      "reviewCount": 2394,
       "positivePercentage": 64.2
     }
   ]

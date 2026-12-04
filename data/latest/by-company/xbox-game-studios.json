@@ -46,7 +46,9 @@
         "mojang",
         "xbox-game-studios"
       ],
-      "publishers": [],
+      "publishers": [
+        "xbox-game-studios"
+      ],
       "platforms": [
         "chromeos",
         "ios",
@@ -175,7 +177,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1672970",
-      "reviewCount": 20740,
+      "reviewCount": 20744,
       "positivePercentage": 90.2
     },
     {
@@ -206,8 +208,8 @@
       ],
       "engines": [],
       "steamAppId": "1912410",
-      "reviewCount": 12868,
-      "positivePercentage": 65.4
+      "reviewCount": 12901,
+      "positivePercentage": 65.2
     },
     {
       "id": "minecraft-earth",
@@ -230,6 +232,30 @@
         "location-based-game",
         "sandbox"
       ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "minecraft-education",
+      "title": "Minecraft Education",
+      "type": "game",
+      "releaseDate": "2016-11-01",
+      "developers": [
+        "mojang",
+        "xbox-game-studios"
+      ],
+      "publishers": [
+        "xbox-game-studios"
+      ],
+      "platforms": [
+        "chromeos",
+        "ios",
+        "macos",
+        "windows"
+      ],
+      "genres": [],
       "engines": [],
       "steamAppId": null,
       "reviewCount": null,
@@ -289,7 +315,7 @@
       ],
       "engines": [],
       "steamAppId": "1928870",
-      "reviewCount": 2885,
+      "reviewCount": 2884,
       "positivePercentage": 57.9
     },
     {
@@ -317,7 +343,7 @@
         "northlight-engine"
       ],
       "steamAppId": "474960",
-      "reviewCount": 31499,
+      "reviewCount": 31506,
       "positivePercentage": 85.7
     },
     {

@@ -1,0 +1,77 @@
+{
+  "id": "2awesome-studio",
+  "name": "2Awesome Studio",
+  "aliases": [
+    "2Awesome Partners"
+  ],
+  "roles": [
+    "developer"
+  ],
+  "description": {
+    "source": {
+      "text": "video game developer",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q110645087",
+        "retrievedAt": "2026-12-04"
+      }
+    },
+    "custom": null
+  },
+  "website": "https://www.2awesomestudio.com",
+  "socialLinks": {
+    "x": "https://x.com/2AwesomeStudio"
+  },
+  "location": {
+    "headquarters": null,
+    "country": null,
+    "countryName": "Netherlands"
+  },
+  "founded": 2014,
+  "foundedDate": "2014",
+  "ownership": {
+    "status": "unknown",
+    "parentCompany": null,
+    "parentCompanyName": null,
+    "notes": null
+  },
+  "externalIds": {
+    "wikidata": "Q110645087",
+    "igdb": "2awesome-studio"
+  },
+  "logo": null,
+  "classification": {
+    "include": false,
+    "category": "unclassified",
+    "notes": ""
+  },
+  "games": {
+    "developed": [
+      "ak-xolotl-together"
+    ],
+    "published": []
+  },
+  "statistics": {
+    "gameCount": 1,
+    "developedCount": 1,
+    "publishedCount": 0,
+    "totalSteamReviews": 1545,
+    "averagePositivePercentage": 74.9,
+    "weightedPositivePercentage": 74.9,
+    "mostReviewedGame": "ak-xolotl-together",
+    "mostRecentRelease": "ak-xolotl-together",
+    "firstRelease": "ak-xolotl-together",
+    "technologyCount": 0,
+    "engineCount": 0,
+    "engines": []
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q110645087",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

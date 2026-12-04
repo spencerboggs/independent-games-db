@@ -14,7 +14,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q106610773",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -35,7 +35,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q106610773"
+    "wikidata": "Q106610773",
+    "igdb": "light-brick-studio"
   },
   "logo": null,
   "classification": {
@@ -53,7 +54,7 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 3408,
+    "totalSteamReviews": 3410,
     "averagePositivePercentage": 88.7,
     "weightedPositivePercentage": 88.7,
     "mostReviewedGame": "lego-voyagers",
@@ -67,8 +68,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q106610773",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }
