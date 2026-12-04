@@ -11,7 +11,9 @@
         "markus-persson",
         "mojang"
       ],
-      "publishers": [],
+      "publishers": [
+        "mojang"
+      ],
       "platforms": [
         "java-virtual-machine",
         "linux",
@@ -207,7 +209,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1672970",
-      "reviewCount": 20740,
+      "reviewCount": 20744,
       "positivePercentage": 90.2
     },
     {
@@ -238,8 +240,8 @@
       ],
       "engines": [],
       "steamAppId": "1912410",
-      "reviewCount": 12868,
-      "positivePercentage": 65.4
+      "reviewCount": 12901,
+      "positivePercentage": 65.2
     },
     {
       "id": "minecraft-earth",
@@ -276,7 +278,9 @@
         "mojang",
         "xbox-game-studios"
       ],
-      "publishers": [],
+      "publishers": [
+        "xbox-game-studios"
+      ],
       "platforms": [
         "chromeos",
         "ios",
@@ -368,7 +372,7 @@
       ],
       "engines": [],
       "steamAppId": "1928870",
-      "reviewCount": 2885,
+      "reviewCount": 2884,
       "positivePercentage": 57.9
     },
     {
@@ -395,9 +399,76 @@
       "steamAppId": null,
       "reviewCount": null,
       "positivePercentage": null
+    },
+    {
+      "id": "minecraft-nintendo-switch-edition",
+      "title": "Minecraft: Nintendo Switch Edition",
+      "type": "game",
+      "releaseDate": "2017-05-11",
+      "developers": [
+        "mojang"
+      ],
+      "publishers": [
+        "mojang"
+      ],
+      "platforms": [
+        "nintendo-switch",
+        "nintendo-switch-2"
+      ],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "minecraft-pi-edition",
+      "title": "Minecraft: Pi Edition",
+      "type": "game",
+      "releaseDate": "2013-02-11",
+      "developers": [
+        "markus-persson",
+        "mojang"
+      ],
+      "publishers": [
+        "mojang"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     }
   ],
   "published": [
+    {
+      "id": "0x10c",
+      "title": "0x10c",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "markus-persson",
+        "mojang"
+      ],
+      "publishers": [
+        "mojang"
+      ],
+      "platforms": [
+        "java-virtual-machine",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "science-fiction-video-game",
+        "space-flight-simulation-game"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
     {
       "id": "callers-bane",
       "title": "Caller's Bane",
@@ -607,6 +678,46 @@
         "sandbox",
         "survival"
       ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "minecraft-nintendo-switch-edition",
+      "title": "Minecraft: Nintendo Switch Edition",
+      "type": "game",
+      "releaseDate": "2017-05-11",
+      "developers": [
+        "mojang"
+      ],
+      "publishers": [
+        "mojang"
+      ],
+      "platforms": [
+        "nintendo-switch",
+        "nintendo-switch-2"
+      ],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "minecraft-pi-edition",
+      "title": "Minecraft: Pi Edition",
+      "type": "game",
+      "releaseDate": "2013-02-11",
+      "developers": [
+        "markus-persson",
+        "mojang"
+      ],
+      "publishers": [
+        "mojang"
+      ],
+      "platforms": [],
+      "genres": [],
       "engines": [],
       "steamAppId": null,
       "reviewCount": null,

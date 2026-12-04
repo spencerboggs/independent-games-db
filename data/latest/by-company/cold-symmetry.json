@@ -28,7 +28,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1110910",
-      "reviewCount": 12198,
+      "reviewCount": 12199,
       "positivePercentage": 67.2
     },
     {
@@ -81,8 +81,31 @@
       ],
       "engines": [],
       "steamAppId": "2584270",
-      "reviewCount": 24724,
+      "reviewCount": 24745,
       "positivePercentage": 80.5
+    },
+    {
+      "id": "mortal-shell-the-virtuous-cycle",
+      "title": "Mortal Shell: The Virtuous Cycle",
+      "type": "dlc",
+      "releaseDate": "2021-08-18",
+      "developers": [
+        "cold-symmetry"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "engines": [],
+      "steamAppId": "1672210",
+      "reviewCount": 189,
+      "positivePercentage": 55.6
     }
   ],
   "published": []

@@ -1,0 +1,34 @@
+{
+  "id": "deep-field-games",
+  "name": "Deep Field Games",
+  "developed": [
+    {
+      "id": "abiotic-factor",
+      "title": "Abiotic Factor",
+      "type": "game",
+      "releaseDate": "2025-07-22",
+      "developers": [
+        "deep-field-games"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure",
+        "first-person-shooter",
+        "rpg",
+        "simulation",
+        "survival"
+      ],
+      "engines": [],
+      "steamAppId": "427410",
+      "reviewCount": 62251,
+      "positivePercentage": 95.8
+    }
+  ],
+  "published": []
+}

@@ -1,0 +1,34 @@
+{
+  "id": "singlecore",
+  "name": "Singlecore",
+  "developed": [
+    {
+      "id": "exit-the-gungeon",
+      "title": "Exit the Gungeon",
+      "type": "game",
+      "releaseDate": "2020-03-17",
+      "developers": [
+        "dodge-roll",
+        "singlecore"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "nintendo-switch",
+        "playstation-4",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure",
+        "platformer"
+      ],
+      "engines": [],
+      "steamAppId": "1209490",
+      "reviewCount": 3792,
+      "positivePercentage": 73.8
+    }
+  ],
+  "published": []
+}

@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q64222333",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -35,7 +35,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q64222333"
+    "wikidata": "Q64222333",
+    "igdb": "doinksoft"
   },
   "logo": null,
   "classification": {
@@ -48,19 +49,20 @@
       "dark-scrolls",
       "devolver-bootleg",
       "gato-roboto",
-      "gunbrella"
+      "gunbrella",
+      "volvys-adventure-reslimed"
     ],
     "published": []
   },
   "statistics": {
-    "gameCount": 4,
-    "developedCount": 4,
+    "gameCount": 5,
+    "developedCount": 5,
     "publishedCount": 0,
-    "totalSteamReviews": 7783,
-    "averagePositivePercentage": 82.3,
-    "weightedPositivePercentage": 91.4,
+    "totalSteamReviews": 8142,
+    "averagePositivePercentage": 84.9,
+    "weightedPositivePercentage": 91.6,
     "mostReviewedGame": "gato-roboto",
-    "mostRecentRelease": "dark-scrolls",
+    "mostRecentRelease": "volvys-adventure-reslimed",
     "firstRelease": "gato-roboto",
     "technologyCount": 1,
     "engineCount": 1,
@@ -72,8 +74,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q64222333",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

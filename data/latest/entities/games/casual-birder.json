@@ -1,0 +1,69 @@
+{
+  "id": "casual-birder",
+  "title": "Casual Birder",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": "2021-09-15",
+  "releaseDatePrecision": "day",
+  "releaseStatus": "released",
+  "developers": [],
+  "publishers": [
+    "panic"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": null
+  },
+  "genres": [
+    "action"
+  ],
+  "tags": [],
+  "features": [],
+  "platforms": [
+    "playdate"
+  ],
+  "supportedLanguages": [],
+  "externalIds": {
+    "wikidata": "Q107317047",
+    "igdb": "casual-birder"
+  },
+  "links": {
+    "official": "https://play.date/games/casual-birder/",
+    "wikidata": "https://www.wikidata.org/wiki/Q107317047"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": {
+    "id": "playdate-season-1",
+    "name": "Playdate, Season 1"
+  },
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q107317047",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

@@ -68,7 +68,7 @@
         "unity"
       ],
       "steamAppId": "367520",
-      "reviewCount": 571011,
+      "reviewCount": 571155,
       "positivePercentage": 96.9
     },
     {
@@ -105,7 +105,7 @@
         "unity"
       ],
       "steamAppId": "1030300",
-      "reviewCount": 440234,
+      "reviewCount": 440476,
       "positivePercentage": 89.9
     },
     {
@@ -159,6 +159,33 @@
   ],
   "published": [
     {
+      "id": "blokkan-secret-of-the-walking-city",
+      "title": "Blokkan: Secret of the Walking City",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "rohan-fraser"
+      ],
+      "publishers": [
+        "team-cherry"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game",
+        "casual",
+        "puzzle"
+      ],
+      "engines": [],
+      "steamAppId": "5571470",
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "hollow-knight",
       "title": "Hollow Knight",
       "type": "game",
@@ -192,7 +219,7 @@
         "unity"
       ],
       "steamAppId": "367520",
-      "reviewCount": 571011,
+      "reviewCount": 571155,
       "positivePercentage": 96.9
     },
     {
@@ -229,8 +256,60 @@
         "unity"
       ],
       "steamAppId": "1030300",
-      "reviewCount": 440234,
+      "reviewCount": 440476,
       "positivePercentage": 89.9
+    },
+    {
+      "id": "radio-rain",
+      "title": "Radio Rain",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "studio-stobie"
+      ],
+      "publishers": [
+        "team-cherry"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "2d-platform-game",
+        "action",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "4960150",
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "the-botanist-and-the-translator",
+      "title": "The Botanist and the Translator",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "makoto-koji"
+      ],
+      "publishers": [
+        "team-cherry"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game",
+        "casual"
+      ],
+      "engines": [],
+      "steamAppId": "5571450",
+      "reviewCount": null,
+      "positivePercentage": null
     }
   ]
 }

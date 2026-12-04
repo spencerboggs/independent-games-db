@@ -19,7 +19,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q105450826",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -54,18 +54,20 @@
   "games": {
     "developed": [
       "cuphead",
-      "cuphead-the-delicious-last-course"
+      "cuphead-the-delicious-last-course",
+      "mighty-cuphead-adventure"
     ],
     "published": [
       "cuphead",
-      "cuphead-the-delicious-last-course"
+      "cuphead-the-delicious-last-course",
+      "mighty-cuphead-adventure"
     ]
   },
   "statistics": {
-    "gameCount": 2,
-    "developedCount": 2,
-    "publishedCount": 2,
-    "totalSteamReviews": 230185,
+    "gameCount": 3,
+    "developedCount": 3,
+    "publishedCount": 3,
+    "totalSteamReviews": 230272,
     "averagePositivePercentage": 95.4,
     "weightedPositivePercentage": 96.1,
     "mostReviewedGame": "cuphead",
@@ -81,11 +83,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q105450826",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

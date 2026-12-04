@@ -1,0 +1,169 @@
+{
+  "id": "golf-for-workgroups",
+  "title": "Golf for Workgroups",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": "2017-04-06",
+  "releaseDatePrecision": "day",
+  "releaseStatus": "early-access",
+  "developers": [
+    "cryptic-sea"
+  ],
+  "publishers": [
+    "devolver-digital"
+  ],
+  "descriptions": {
+    "source": {
+      "text": "Golf for Workgroups is a competently designed golf course, ball, player and cart simulation with a swing component designed to be satisfying. Up to four players each navigate a biped around a height field texture mapped to look like a golf hole.",
+      "license": "third-party",
+      "source": {
+        "type": "steam",
+        "url": "https://store.steampowered.com/app/572160/",
+        "retrievedAt": "2026-12-04"
+      }
+    },
+    "custom": null
+  },
+  "genres": [
+    "casual",
+    "simulation",
+    "sports",
+    "sports-video-game"
+  ],
+  "tags": [],
+  "features": [
+    "co-op",
+    "cross-platform-multiplayer",
+    "family-sharing",
+    "multi-player",
+    "online-co-op",
+    "online-pvp",
+    "pvp",
+    "single-player"
+  ],
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "supportedLanguages": [
+    "English"
+  ],
+  "externalIds": {
+    "wikidata": "Q124066274",
+    "igdb": "golf-for-workgroups",
+    "steam": "572160"
+  },
+  "links": {
+    "official": "http://www.crypticsea.com/",
+    "steam": "https://store.steampowered.com/app/572160/",
+    "wikidata": "https://www.wikidata.org/wiki/Q124066274"
+  },
+  "media": {
+    "header": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/572160/header.jpg",
+      "type": "header",
+      "source": "steam",
+      "retrievedAt": "2026-12-04",
+      "rights": "reference-only"
+    },
+    "capsule": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/572160/capsule_231x87.jpg",
+      "type": "capsule",
+      "source": "steam",
+      "retrievedAt": "2026-12-04",
+      "rights": "reference-only"
+    },
+    "background": {
+      "url": "https://store.akamai.steamstatic.com/images/storepagebackground/app/572160",
+      "type": "background",
+      "source": "steam",
+      "retrievedAt": "2026-12-04",
+      "rights": "reference-only"
+    },
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/572160/ss_d2c89ac2ac05a7f8e2c3133e81f19cb4b02c1e37.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/572160/ss_6c1577f6038ac821960180125969670234c4daca.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/572160/ss_1a9e11315568a1dfe2e4195e6cc61c2f3844fb80.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/572160/ss_b236fea9d70be4e6e70f9302960eef03053dddd1.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/572160/ss_18e7d9f66a9a19d4afd5fc7da6969bbbd1e979e2.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-04",
+        "rights": "reference-only"
+      }
+    ]
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": {
+      "reviewCount": 90,
+      "positiveCount": 72,
+      "negativeCount": 18,
+      "positivePercentage": 80,
+      "negativePercentage": 20,
+      "reviewScoreDescription": "Very Positive",
+      "currentPlayers": 0,
+      "retrievedAt": "2026-12-04"
+    },
+    "reviewVelocity": {
+      "method": "lifetime-average",
+      "reviewsPerDay": 0.03,
+      "reviewsPerMonth": 0.8,
+      "windowDays": 3530,
+      "recentReviewGrowth": null,
+      "observations": 1
+    }
+  },
+  "sources": [
+    {
+      "type": "steam",
+      "url": "https://store.steampowered.com/app/572160/",
+      "retrievedAt": "2026-12-04"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q124066274",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

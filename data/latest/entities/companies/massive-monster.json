@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q114787057",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -33,7 +33,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q114787057"
+    "wikidata": "Q114787057",
+    "igdb": "massive-monster"
   },
   "logo": null,
   "classification": {
@@ -52,7 +53,7 @@
     "gameCount": 2,
     "developedCount": 2,
     "publishedCount": 0,
-    "totalSteamReviews": 134833,
+    "totalSteamReviews": 134865,
     "averagePositivePercentage": 94.6,
     "weightedPositivePercentage": 95.9,
     "mostReviewedGame": "cult-of-the-lamb",
@@ -68,8 +69,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q114787057",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

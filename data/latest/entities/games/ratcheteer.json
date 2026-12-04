@@ -1,0 +1,67 @@
+{
+  "id": "ratcheteer",
+  "title": "Ratcheteer",
+  "alternateTitles": [
+    "The Ratcheteer"
+  ],
+  "type": "game",
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "releaseStatus": "unknown",
+  "developers": [],
+  "publishers": [
+    "panic"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": null
+  },
+  "genres": [
+    "action"
+  ],
+  "tags": [],
+  "features": [],
+  "platforms": [
+    "playdate"
+  ],
+  "supportedLanguages": [],
+  "externalIds": {
+    "wikidata": "Q107317070",
+    "igdb": "ratcheteer"
+  },
+  "links": {
+    "wikidata": "https://www.wikidata.org/wiki/Q107317070"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q107317070",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

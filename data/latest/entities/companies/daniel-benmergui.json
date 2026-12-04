@@ -6,11 +6,21 @@
     "developer"
   ],
   "description": {
-    "source": null,
+    "source": {
+      "text": "independent video game designer",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5216537",
+        "retrievedAt": "2026-12-04"
+      }
+    },
     "custom": null
   },
-  "website": null,
-  "socialLinks": {},
+  "website": "http://ludomancy.com/",
+  "socialLinks": {
+    "x": "https://x.com/danielben"
+  },
   "location": {
     "headquarters": null,
     "country": null,
@@ -24,7 +34,10 @@
     "parentCompanyName": null,
     "notes": null
   },
-  "externalIds": {},
+  "externalIds": {
+    "wikidata": "Q5216537",
+    "igdb": "daniel-benmergui"
+  },
   "logo": null,
   "classification": {
     "include": false,
@@ -41,7 +54,7 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 9695,
+    "totalSteamReviews": 9699,
     "averagePositivePercentage": 89.3,
     "weightedPositivePercentage": 89.3,
     "mostReviewedGame": "storyteller",
@@ -51,6 +64,12 @@
     "engineCount": 0,
     "engines": []
   },
-  "sources": [],
-  "lastUpdated": "2026-09-30T09:34:48.857Z"
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5216537",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

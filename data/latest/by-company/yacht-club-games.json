@@ -29,7 +29,7 @@
       ],
       "engines": [],
       "steamAppId": "1875580",
-      "reviewCount": 10475,
+      "reviewCount": 10484,
       "positivePercentage": 89.3
     },
     {
@@ -91,8 +91,26 @@
       ],
       "engines": [],
       "steamAppId": "1116780",
-      "reviewCount": 405,
-      "positivePercentage": 93.1
+      "reviewCount": 413,
+      "positivePercentage": 93.2
+    },
+    {
+      "id": "shovel-knight-plague-of-shadows",
+      "title": "Shovel Knight: Plague of Shadows",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "shovel-knight-pocket-dungeon",
@@ -161,6 +179,33 @@
       "steamAppId": "589500",
       "reviewCount": 1022,
       "positivePercentage": 93.9
+    },
+    {
+      "id": "shovel-knight-shovel-of-hope-dx",
+      "title": "Shovel Knight: Shovel of Hope DX",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "2661310",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "shovel-knight-showdown",
@@ -253,7 +298,7 @@
       ],
       "engines": [],
       "steamAppId": "250760",
-      "reviewCount": 16998,
+      "reviewCount": 16999,
       "positivePercentage": 95.5
     }
   ],
@@ -317,7 +362,7 @@
       ],
       "engines": [],
       "steamAppId": "1875580",
-      "reviewCount": 10475,
+      "reviewCount": 10484,
       "positivePercentage": 89.3
     },
     {
@@ -379,8 +424,26 @@
       ],
       "engines": [],
       "steamAppId": "1116780",
-      "reviewCount": 405,
-      "positivePercentage": 93.1
+      "reviewCount": 413,
+      "positivePercentage": 93.2
+    },
+    {
+      "id": "shovel-knight-plague-of-shadows",
+      "title": "Shovel Knight: Plague of Shadows",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "shovel-knight-pocket-dungeon",
@@ -449,6 +512,33 @@
       "steamAppId": "589500",
       "reviewCount": 1022,
       "positivePercentage": 93.9
+    },
+    {
+      "id": "shovel-knight-shovel-of-hope-dx",
+      "title": "Shovel Knight: Shovel of Hope DX",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "2661310",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "shovel-knight-showdown",
@@ -541,7 +631,7 @@
       ],
       "engines": [],
       "steamAppId": "250760",
-      "reviewCount": 16998,
+      "reviewCount": 16999,
       "positivePercentage": 95.5
     }
   ]

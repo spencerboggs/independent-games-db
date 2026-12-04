@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q124300214",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -46,17 +46,18 @@
     "developed": [
       "mortal-shell",
       "mortal-shell-enhanced-edition",
-      "mortal-shell-ii"
+      "mortal-shell-ii",
+      "mortal-shell-the-virtuous-cycle"
     ],
     "published": []
   },
   "statistics": {
-    "gameCount": 3,
-    "developedCount": 3,
+    "gameCount": 4,
+    "developedCount": 4,
     "publishedCount": 0,
-    "totalSteamReviews": 36922,
-    "averagePositivePercentage": 73.9,
-    "weightedPositivePercentage": 76.1,
+    "totalSteamReviews": 37133,
+    "averagePositivePercentage": 67.8,
+    "weightedPositivePercentage": 76,
     "mostReviewedGame": "mortal-shell-ii",
     "mostRecentRelease": "mortal-shell-ii",
     "firstRelease": "mortal-shell-enhanced-edition",
@@ -70,8 +71,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q124300214",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

@@ -13,7 +13,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q4042609",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -53,7 +53,9 @@
       "divine-divinity",
       "divinity",
       "divinity-dragon-commander",
+      "divinity-fallen-heroes",
       "divinity-ii-developers-cut",
+      "divinity-ii-flames-of-vengeance",
       "divinity-original-sin-2-definitive-edition",
       "divinity-original-sin-classic",
       "divinity-original-sin-enhanced-edition",
@@ -70,14 +72,16 @@
       "divinity-ii-developers-cut",
       "divinity-original-sin-2-definitive-edition",
       "divinity-original-sin-classic",
-      "divinity-original-sin-enhanced-edition"
+      "divinity-original-sin-enhanced-edition",
+      "monkey-tales-the-abbey-of-aviath",
+      "the-l-e-d-wars"
     ]
   },
   "statistics": {
-    "gameCount": 12,
-    "developedCount": 12,
-    "publishedCount": 9,
-    "totalSteamReviews": 1142483,
+    "gameCount": 14,
+    "developedCount": 14,
+    "publishedCount": 11,
+    "totalSteamReviews": 1142647,
     "averagePositivePercentage": 83.6,
     "weightedPositivePercentage": 96.1,
     "mostReviewedGame": "baldurs-gate-3",
@@ -91,11 +95,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q4042609",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

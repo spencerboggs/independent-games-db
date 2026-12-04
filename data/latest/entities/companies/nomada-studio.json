@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q59780340",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -47,19 +47,20 @@
   "games": {
     "developed": [
       "gris",
-      "neva"
+      "neva",
+      "neva-prologue"
     ],
     "published": []
   },
   "statistics": {
-    "gameCount": 2,
-    "developedCount": 2,
+    "gameCount": 3,
+    "developedCount": 3,
     "publishedCount": 0,
-    "totalSteamReviews": 108404,
-    "averagePositivePercentage": 94.8,
-    "weightedPositivePercentage": 95.8,
+    "totalSteamReviews": 108749,
+    "averagePositivePercentage": 93.6,
+    "weightedPositivePercentage": 95.7,
     "mostReviewedGame": "gris",
-    "mostRecentRelease": "neva",
+    "mostRecentRelease": "neva-prologue",
     "firstRelease": "gris",
     "technologyCount": 1,
     "engineCount": 1,
@@ -71,8 +72,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q59780340",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

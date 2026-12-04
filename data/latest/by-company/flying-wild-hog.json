@@ -3,6 +3,31 @@
   "name": "Flying Wild Hog",
   "developed": [
     {
+      "id": "devolverland-expo",
+      "title": "Devolverland Expo",
+      "type": "game",
+      "releaseDate": "2020-07-11",
+      "developers": [
+        "flying-wild-hog"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "1283220",
+      "reviewCount": 5731,
+      "positivePercentage": 89.3
+    },
+    {
       "id": "shadow-warrior-2",
       "title": "Shadow Warrior 2",
       "type": "game",
@@ -27,7 +52,7 @@
       ],
       "engines": [],
       "steamAppId": "324800",
-      "reviewCount": 28326,
+      "reviewCount": 28323,
       "positivePercentage": 87
     },
     {
@@ -86,7 +111,7 @@
       ],
       "engines": [],
       "steamAppId": "1370050",
-      "reviewCount": 3141,
+      "reviewCount": 3145,
       "positivePercentage": 71.3
     }
   ],

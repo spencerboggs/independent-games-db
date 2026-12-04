@@ -1,0 +1,33 @@
+{
+  "id": "2awesome-studio",
+  "name": "2Awesome Studio",
+  "developed": [
+    {
+      "id": "ak-xolotl-together",
+      "title": "AK-xolotl: Together",
+      "type": "game",
+      "releaseDate": "2023-09-14",
+      "developers": [
+        "2awesome-studio"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "macos",
+        "playstation-4",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "bullet-hell",
+        "roguelike"
+      ],
+      "engines": [],
+      "steamAppId": "1479140",
+      "reviewCount": 1545,
+      "positivePercentage": 74.9
+    }
+  ],
+  "published": []
+}

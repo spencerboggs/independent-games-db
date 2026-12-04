@@ -1,0 +1,79 @@
+{
+  "id": "fromsoftware-inc",
+  "name": "FromSoftware",
+  "aliases": [
+    "From Software",
+    "FromSoftware, Inc",
+    "FromSoftware, Inc."
+  ],
+  "roles": [
+    "developer"
+  ],
+  "description": {
+    "source": {
+      "text": "Japanese video game developer",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2414469",
+        "retrievedAt": "2026-12-04"
+      }
+    },
+    "custom": null
+  },
+  "website": "https://www.fromsoftware.jp/jp/",
+  "socialLinks": {
+    "x": "https://x.com/fromsoftware_pr"
+  },
+  "location": {
+    "headquarters": "Shinjuku",
+    "country": "JP",
+    "countryName": "Japan"
+  },
+  "founded": 1986,
+  "foundedDate": "1986-11-01",
+  "ownership": {
+    "status": "subsidiary",
+    "parentCompany": null,
+    "parentCompanyName": "Kadokawa Corporation",
+    "notes": null
+  },
+  "externalIds": {
+    "wikidata": "Q2414469",
+    "igdb": "fromsoftware"
+  },
+  "logo": null,
+  "classification": {
+    "include": false,
+    "category": "unclassified",
+    "notes": ""
+  },
+  "games": {
+    "developed": [
+      "metal-wolf-chaos-xd"
+    ],
+    "published": []
+  },
+  "statistics": {
+    "gameCount": 1,
+    "developedCount": 1,
+    "publishedCount": 0,
+    "totalSteamReviews": 929,
+    "averagePositivePercentage": 83.9,
+    "weightedPositivePercentage": 83.9,
+    "mostReviewedGame": "metal-wolf-chaos-xd",
+    "mostRecentRelease": "metal-wolf-chaos-xd",
+    "firstRelease": "metal-wolf-chaos-xd",
+    "technologyCount": 0,
+    "engineCount": 0,
+    "engines": []
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2414469",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

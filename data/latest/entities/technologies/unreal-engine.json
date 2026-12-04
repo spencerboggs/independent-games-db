@@ -59,52 +59,52 @@
   "statistics": {
     "gameCount": 31,
     "companyCount": 28,
-    "totalSteamReviews": 1292773,
+    "totalSteamReviews": 1293109,
     "mostReviewedGames": [
       {
         "id": "deep-rock-galactic",
         "title": "Deep Rock Galactic",
-        "value": 385492
+        "value": 385628
       },
       {
         "id": "satisfactory",
         "title": "Satisfactory",
-        "value": 286018
+        "value": 286076
       },
       {
         "id": "stray",
         "title": "Stray",
-        "value": 181174
+        "value": 181240
       },
       {
         "id": "hell-let-loose",
         "title": "Hell Let Loose",
-        "value": 150668
+        "value": 150683
       },
       {
         "id": "goat-simulator",
         "title": "Goat Simulator",
-        "value": 70490
+        "value": 70489
       },
       {
         "id": "what-remains-of-edith-finch",
         "title": "What Remains of Edith Finch",
-        "value": 53991
+        "value": 54013
       },
       {
         "id": "a-story-about-my-uncle",
         "title": "A Story About My Uncle",
-        "value": 29259
+        "value": 29258
       },
       {
         "id": "minecraft-dungeons",
         "title": "Minecraft Dungeons",
-        "value": 20740
+        "value": 20744
       },
       {
         "id": "absolver",
         "title": "Absolver",
-        "value": 14858
+        "value": 14857
       },
       {
         "id": "sanctum-2",
@@ -114,54 +114,54 @@
     ],
     "mostPlayedGames": [
       {
-        "id": "satisfactory",
-        "title": "Satisfactory",
-        "value": 9405
-      },
-      {
         "id": "deep-rock-galactic",
         "title": "Deep Rock Galactic",
-        "value": 4933
+        "value": 17631
+      },
+      {
+        "id": "satisfactory",
+        "title": "Satisfactory",
+        "value": 16898
       },
       {
         "id": "hell-let-loose",
         "title": "Hell Let Loose",
-        "value": 1426
+        "value": 2620
       },
       {
         "id": "stray",
         "title": "Stray",
-        "value": 469
+        "value": 924
       },
       {
         "id": "minecraft-dungeons",
         "title": "Minecraft Dungeons",
-        "value": 274
-      },
-      {
-        "id": "silent-hill-townfall",
-        "title": "SILENT HILL: Townfall",
-        "value": 137
-      },
-      {
-        "id": "what-remains-of-edith-finch",
-        "title": "What Remains of Edith Finch",
-        "value": 130
+        "value": 364
       },
       {
         "id": "the-talos-principle-2",
         "title": "The Talos Principle 2",
-        "value": 126
+        "value": 264
+      },
+      {
+        "id": "silent-hill-townfall",
+        "title": "SILENT HILL: Townfall",
+        "value": 263
       },
       {
         "id": "goat-simulator",
         "title": "Goat Simulator",
-        "value": 50
+        "value": 92
       },
       {
-        "id": "lushfoil-photography-sim",
-        "title": "Lushfoil Photography Sim",
-        "value": 37
+        "id": "what-remains-of-edith-finch",
+        "title": "What Remains of Edith Finch",
+        "value": 78
+      },
+      {
+        "id": "mortal-shell",
+        "title": "Mortal Shell",
+        "value": 38
       }
     ],
     "gamesByReleaseYear": {

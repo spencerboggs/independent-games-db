@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q38805988",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -36,7 +36,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q38805988"
+    "wikidata": "Q38805988",
+    "igdb": "annapurna-interactive"
   },
   "logo": null,
   "classification": {
@@ -49,6 +50,7 @@
     "published": [
       "a-memoir-blue",
       "ashen",
+      "bounty-star",
       "cocoon",
       "d-topia",
       "demi-and-the-fractured-dream",
@@ -56,6 +58,7 @@
       "faraway",
       "flock",
       "florence",
+      "forever-ago",
       "gorogoa",
       "hindsight",
       "i-am-dead",
@@ -67,6 +70,7 @@
       "lushfoil-photography-sim",
       "maquette",
       "mixtape",
+      "morsels",
       "mundaun",
       "neon-white",
       "open-roads",
@@ -81,6 +85,7 @@
       "stray",
       "telling-lies",
       "the-artful-escape",
+      "the-lost-wild",
       "the-pathless",
       "the-unfinished-swan",
       "thirsty-suitors",
@@ -95,12 +100,12 @@
     ]
   },
   "statistics": {
-    "gameCount": 45,
+    "gameCount": 49,
     "developedCount": 0,
-    "publishedCount": 45,
-    "totalSteamReviews": 554123,
-    "averagePositivePercentage": 87.9,
-    "weightedPositivePercentage": 94.5,
+    "publishedCount": 49,
+    "totalSteamReviews": 556019,
+    "averagePositivePercentage": 87.2,
+    "weightedPositivePercentage": 94.4,
     "mostReviewedGame": "stray",
     "mostRecentRelease": "faraway",
     "firstRelease": "what-remains-of-edith-finch",
@@ -115,11 +120,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q38805988",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

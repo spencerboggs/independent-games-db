@@ -18,7 +18,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q266224",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -53,20 +53,21 @@
   },
   "games": {
     "developed": [
-      "0x10c"
+      "0x10c",
+      "minecraft-pi-edition"
     ],
     "published": []
   },
   "statistics": {
-    "gameCount": 1,
-    "developedCount": 1,
+    "gameCount": 2,
+    "developedCount": 2,
     "publishedCount": 0,
     "totalSteamReviews": 0,
     "averagePositivePercentage": null,
     "weightedPositivePercentage": null,
     "mostReviewedGame": null,
-    "mostRecentRelease": null,
-    "firstRelease": null,
+    "mostRecentRelease": "minecraft-pi-edition",
+    "firstRelease": "minecraft-pi-edition",
     "technologyCount": 0,
     "engineCount": 0,
     "engines": []
@@ -75,8 +76,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q266224",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

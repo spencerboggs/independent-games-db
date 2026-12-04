@@ -17,7 +17,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q830947",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -52,11 +52,14 @@
   },
   "games": {
     "developed": [
+      "agents-of-storm",
       "alan-wake",
       "alan-wake-2",
       "alan-wake-ii-night-springs",
       "alan-wake-ii-the-lake-house",
       "alan-wake-remastered",
+      "alan-wake-the-signal",
+      "alan-wake-the-writer",
       "alan-wakes-american-nightmare",
       "control-awe",
       "control-resonant",
@@ -80,10 +83,10 @@
     ]
   },
   "statistics": {
-    "gameCount": 17,
-    "developedCount": 17,
+    "gameCount": 20,
+    "developedCount": 20,
     "publishedCount": 6,
-    "totalSteamReviews": 234462,
+    "totalSteamReviews": 234586,
     "averagePositivePercentage": 83.8,
     "weightedPositivePercentage": 87.7,
     "mostReviewedGame": "control-ultimate-edition",
@@ -101,11 +104,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q830947",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

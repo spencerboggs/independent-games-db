@@ -1,0 +1,75 @@
+{
+  "id": "mighty-rabbit-studios",
+  "name": "Mighty Rabbit Studios",
+  "aliases": [],
+  "roles": [
+    "developer"
+  ],
+  "description": {
+    "source": {
+      "text": "American independent video game developer",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q18154650",
+        "retrievedAt": "2026-12-04"
+      }
+    },
+    "custom": null
+  },
+  "website": "http://www.mightyrabbitstudios.com",
+  "socialLinks": {},
+  "location": {
+    "headquarters": "Cary",
+    "country": "US",
+    "countryName": "United States"
+  },
+  "founded": 2010,
+  "foundedDate": "2010",
+  "ownership": {
+    "status": "unknown",
+    "parentCompany": null,
+    "parentCompanyName": null,
+    "notes": null
+  },
+  "externalIds": {
+    "wikidata": "Q18154650",
+    "igdb": "mighty-rabbit-studios"
+  },
+  "logo": null,
+  "classification": {
+    "include": false,
+    "category": "unclassified",
+    "notes": ""
+  },
+  "games": {
+    "developed": [
+      "breach-and-clear-deadline-rebirth-2016"
+    ],
+    "published": []
+  },
+  "statistics": {
+    "gameCount": 1,
+    "developedCount": 1,
+    "publishedCount": 0,
+    "totalSteamReviews": 892,
+    "averagePositivePercentage": 54.1,
+    "weightedPositivePercentage": 54.1,
+    "mostReviewedGame": "breach-and-clear-deadline-rebirth-2016",
+    "mostRecentRelease": "breach-and-clear-deadline-rebirth-2016",
+    "firstRelease": "breach-and-clear-deadline-rebirth-2016",
+    "technologyCount": 1,
+    "engineCount": 1,
+    "engines": [
+      "unity"
+    ]
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18154650",
+      "retrievedAt": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
+}

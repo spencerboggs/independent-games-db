@@ -29,7 +29,7 @@
         "unity"
       ],
       "steamAppId": "268910",
-      "reviewCount": 225163,
+      "reviewCount": 225250,
       "positivePercentage": 96.1
     },
     {
@@ -58,6 +58,26 @@
       "steamAppId": "1117850",
       "reviewCount": 5022,
       "positivePercentage": 94.8
+    },
+    {
+      "id": "mighty-cuphead-adventure",
+      "title": "Mighty Cuphead Adventure",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "studio-mdhr"
+      ],
+      "publishers": [
+        "studio-mdhr"
+      ],
+      "platforms": [
+        "sega-master-system"
+      ],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     }
   ],
   "published": [
@@ -88,7 +108,7 @@
         "unity"
       ],
       "steamAppId": "268910",
-      "reviewCount": 225163,
+      "reviewCount": 225250,
       "positivePercentage": 96.1
     },
     {
@@ -117,6 +137,26 @@
       "steamAppId": "1117850",
       "reviewCount": 5022,
       "positivePercentage": 94.8
+    },
+    {
+      "id": "mighty-cuphead-adventure",
+      "title": "Mighty Cuphead Adventure",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "studio-mdhr"
+      ],
+      "publishers": [
+        "studio-mdhr"
+      ],
+      "platforms": [
+        "sega-master-system"
+      ],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     }
   ]
 }

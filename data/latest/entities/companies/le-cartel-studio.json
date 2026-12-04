@@ -14,7 +14,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q66956879",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -37,7 +37,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q66956879"
+    "wikidata": "Q66956879",
+    "igdb": "le-cartel-studio"
   },
   "logo": null,
   "classification": {
@@ -48,19 +49,20 @@
   "games": {
     "developed": [
       "heave-ho",
+      "heave-ho-2",
       "mother-russia-bleeds"
     ],
     "published": []
   },
   "statistics": {
-    "gameCount": 2,
-    "developedCount": 2,
+    "gameCount": 3,
+    "developedCount": 3,
     "publishedCount": 0,
-    "totalSteamReviews": 8063,
-    "averagePositivePercentage": 88.9,
-    "weightedPositivePercentage": 88.1,
+    "totalSteamReviews": 8257,
+    "averagePositivePercentage": 90.2,
+    "weightedPositivePercentage": 88.2,
     "mostReviewedGame": "mother-russia-bleeds",
-    "mostRecentRelease": "heave-ho",
+    "mostRecentRelease": "heave-ho-2",
     "firstRelease": "mother-russia-bleeds",
     "technologyCount": 1,
     "engineCount": 1,
@@ -72,8 +74,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q66956879",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }

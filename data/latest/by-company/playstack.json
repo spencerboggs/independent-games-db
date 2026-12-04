@@ -4,6 +4,33 @@
   "developed": [],
   "published": [
     {
+      "id": "abiotic-factor",
+      "title": "Abiotic Factor",
+      "type": "game",
+      "releaseDate": "2025-07-22",
+      "developers": [
+        "deep-field-games"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure",
+        "first-person-shooter",
+        "rpg",
+        "simulation",
+        "survival"
+      ],
+      "engines": [],
+      "steamAppId": "427410",
+      "reviewCount": 62251,
+      "positivePercentage": 95.8
+    },
+    {
       "id": "about-fishing",
       "title": "About Fishing",
       "type": "game",
@@ -28,6 +55,32 @@
       "steamAppId": "3856530",
       "reviewCount": null,
       "positivePercentage": null
+    },
+    {
+      "id": "ak-xolotl-together",
+      "title": "AK-xolotl: Together",
+      "type": "game",
+      "releaseDate": "2023-09-14",
+      "developers": [
+        "2awesome-studio"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "macos",
+        "playstation-4",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "bullet-hell",
+        "roguelike"
+      ],
+      "engines": [],
+      "steamAppId": "1479140",
+      "reviewCount": 1545,
+      "positivePercentage": 74.9
     },
     {
       "id": "balatro",
@@ -62,7 +115,7 @@
         "love2d"
       ],
       "steamAppId": "2379780",
-      "reviewCount": 202358,
+      "reviewCount": 202414,
       "positivePercentage": 97.8
     },
     {
@@ -136,6 +189,29 @@
       "positivePercentage": 63.6
     },
     {
+      "id": "lorn-vale",
+      "title": "Lorn Vale",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "gritty-games"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "engines": [],
+      "steamAppId": "2869850",
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "mortal-shell",
       "title": "Mortal Shell",
       "type": "game",
@@ -161,7 +237,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1110910",
-      "reviewCount": 12198,
+      "reviewCount": 12199,
       "positivePercentage": 67.2
     },
     {
@@ -214,8 +290,31 @@
       ],
       "engines": [],
       "steamAppId": "2584270",
-      "reviewCount": 24724,
+      "reviewCount": 24745,
       "positivePercentage": 80.5
+    },
+    {
+      "id": "mortal-shell-the-virtuous-cycle",
+      "title": "Mortal Shell: The Virtuous Cycle",
+      "type": "dlc",
+      "releaseDate": "2021-08-18",
+      "developers": [
+        "cold-symmetry"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "engines": [],
+      "steamAppId": "1672210",
+      "reviewCount": 189,
+      "positivePercentage": 55.6
     },
     {
       "id": "one-move-away",
@@ -269,8 +368,8 @@
         "unity"
       ],
       "steamAppId": "3784030",
-      "reviewCount": 5936,
-      "positivePercentage": 85.3
+      "reviewCount": 5955,
+      "positivePercentage": 85.2
     },
     {
       "id": "rise-of-the-slime",
@@ -381,7 +480,7 @@
         "godot"
       ],
       "steamAppId": "1677770",
-      "reviewCount": 11252,
+      "reviewCount": 11254,
       "positivePercentage": 97.7
     },
     {
@@ -410,8 +509,8 @@
       ],
       "engines": [],
       "steamAppId": "1730590",
-      "reviewCount": 4556,
-      "positivePercentage": 88.8
+      "reviewCount": 4557,
+      "positivePercentage": 88.9
     },
     {
       "id": "the-last-faith",
@@ -441,7 +540,7 @@
         "unity"
       ],
       "steamAppId": "1274600",
-      "reviewCount": 5829,
+      "reviewCount": 5831,
       "positivePercentage": 84.7
     },
     {
@@ -474,7 +573,7 @@
         "godot"
       ],
       "steamAppId": "2716400",
-      "reviewCount": 4258,
+      "reviewCount": 4257,
       "positivePercentage": 92.3
     },
     {
@@ -499,7 +598,7 @@
       ],
       "engines": [],
       "steamAppId": "2240620",
-      "reviewCount": 9340,
+      "reviewCount": 9347,
       "positivePercentage": 93.4
     },
     {
@@ -525,7 +624,7 @@
       ],
       "engines": [],
       "steamAppId": "2615540",
-      "reviewCount": 3800,
+      "reviewCount": 3808,
       "positivePercentage": 91
     }
   ]

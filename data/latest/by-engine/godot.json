@@ -3,6 +3,34 @@
   "name": "Godot",
   "games": [
     {
+      "id": "megaloot",
+      "title": "Megaloot",
+      "type": "game",
+      "releaseDate": "2024-08-30",
+      "developers": [
+        "axilirate"
+      ],
+      "publishers": [
+        "ravenage-games",
+        "sidekick-publishing"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "casual",
+        "casual-game",
+        "rpg",
+        "strategy"
+      ],
+      "engines": [
+        "godot"
+      ],
+      "steamAppId": "2440380",
+      "reviewCount": 4017,
+      "positivePercentage": 71.7
+    },
+    {
       "id": "slay-the-spire-2",
       "title": "Slay the Spire 2",
       "type": "game",
@@ -26,8 +54,8 @@
         "godot"
       ],
       "steamAppId": "2868840",
-      "reviewCount": 241209,
-      "positivePercentage": 65.8
+      "reviewCount": 241393,
+      "positivePercentage": 65.9
     },
     {
       "id": "the-case-of-the-golden-idol",
@@ -59,7 +87,7 @@
         "godot"
       ],
       "steamAppId": "1677770",
-      "reviewCount": 11252,
+      "reviewCount": 11254,
       "positivePercentage": 97.7
     },
     {
@@ -92,7 +120,7 @@
         "godot"
       ],
       "steamAppId": "2716400",
-      "reviewCount": 4258,
+      "reviewCount": 4257,
       "positivePercentage": 92.3
     }
   ]

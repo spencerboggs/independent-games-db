@@ -17,7 +17,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q1129295",
-        "retrievedAt": "2026-12-03"
+        "retrievedAt": "2026-12-04"
       }
     },
     "custom": null
@@ -65,9 +65,12 @@
       "minecraft-java-edition",
       "minecraft-legacy-console-edition",
       "minecraft-legends",
-      "minecraft-new-nintendo-3ds-edition"
+      "minecraft-new-nintendo-3ds-edition",
+      "minecraft-nintendo-switch-edition",
+      "minecraft-pi-edition"
     ],
     "published": [
+      "0x10c",
       "callers-bane",
       "cobalt",
       "cobalt-wasd",
@@ -75,14 +78,16 @@
       "minecraft-bedrock-edition",
       "minecraft-earth",
       "minecraft-java-edition",
-      "minecraft-new-nintendo-3ds-edition"
+      "minecraft-new-nintendo-3ds-edition",
+      "minecraft-nintendo-switch-edition",
+      "minecraft-pi-edition"
     ]
   },
   "statistics": {
-    "gameCount": 17,
-    "developedCount": 15,
-    "publishedCount": 8,
-    "totalSteamReviews": 38321,
+    "gameCount": 19,
+    "developedCount": 17,
+    "publishedCount": 11,
+    "totalSteamReviews": 38357,
     "averagePositivePercentage": 77,
     "weightedPositivePercentage": 78.9,
     "mostReviewedGame": "minecraft-dungeons",
@@ -99,11 +104,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q1129295",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-03T11:27:18.227Z"
+  "lastUpdated": "2026-12-04T17:54:39.257Z"
 }
