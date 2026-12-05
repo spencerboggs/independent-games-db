@@ -26,49 +26,49 @@
   "statistics": {
     "gameCount": 7,
     "companyCount": 1,
-    "totalSteamReviews": 129145,
+    "totalSteamReviews": 129237,
     "mostReviewedGames": [
       {
         "id": "control-ultimate-edition",
         "title": "CONTROL Ultimate Edition",
-        "value": 67673
+        "value": 67695
       },
       {
         "id": "quantum-break",
         "title": "Quantum Break",
-        "value": 31506
+        "value": 31512
       },
       {
         "id": "control-resonant",
         "title": "CONTROL Resonant",
-        "value": 27572
+        "value": 27634
       },
       {
         "id": "fbc-firebreak",
         "title": "FBC: Firebreak",
-        "value": 2394
+        "value": 2396
       }
     ],
     "mostPlayedGames": [
       {
         "id": "control-resonant",
         "title": "CONTROL Resonant",
-        "value": 1707
+        "value": 2248
       },
       {
         "id": "control-ultimate-edition",
         "title": "CONTROL Ultimate Edition",
-        "value": 775
+        "value": 1088
       },
       {
         "id": "quantum-break",
         "title": "Quantum Break",
-        "value": 93
+        "value": 116
       },
       {
         "id": "fbc-firebreak",
         "title": "FBC: Firebreak",
-        "value": 16
+        "value": 18
       }
     ],
     "gamesByReleaseYear": {
