@@ -52,11 +52,17 @@ jobs:
           retention-days: 14
 
       - name: Open PR if the published data changed
+        id: pr
         uses: peter-evans/create-pull-request@v8
         with:
           branch: automated/rebuild
           delete-branch: true
           commit-message: "Rebuild data/latest"
+          # Pin the git author and committer to the Actions bot. The action's
+          # default author is the account whose run triggered the workflow, so
+          # the commit was attributed to that person's contribution graph.
+          author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+          committer: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
           title: "Rebuild data/latest"
           body: |
             `data/latest` on `main` did not match a fresh build of the committed sources.
@@ -64,3 +70,28 @@ jobs:
           labels: automated
           add-paths: |
             data/latest
+
+      - name: Merge pull request
+        # The merge uses GITHUB_TOKEN, so GitHub records it as a merge by
+        # github-actions[bot]. Nothing here is attributed to a person.
+        if: steps.pr.outputs.pull-request-operation == 'created' || steps.pr.outputs.pull-request-operation == 'updated'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.pr.outputs.pull-request-number }}
+        run: |
+          for attempt in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            mergeable=$(gh pr view "$PR" --json mergeable --jq .mergeable)
+            case "$mergeable" in
+              MERGEABLE)
+                gh pr merge "$PR" --merge
+                exit 0
+                ;;
+              CONFLICTING)
+                echo "Pull request has merge conflicts. Leaving it open."
+                exit 0
+                ;;
+            esac
+            sleep 10
+          done
+          echo "GitHub did not report a merge status in time. Leaving the pull request open."
+          exit 1

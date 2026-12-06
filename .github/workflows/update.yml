@@ -80,6 +80,12 @@ jobs:
           branch: automated/data-update
           delete-branch: true
           commit-message: "Automated data update"
+          # Pin the git author and committer to the Actions bot. The action's
+          # default author is the account whose run triggered the workflow,
+          # which for a scheduled run is the repository owner, so the daily
+          # commit was attributed to that person's contribution graph.
+          author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+          committer: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
           title: "Automated data update"
           body: ${{ steps.summary.outputs.body }}
           labels: |
@@ -94,6 +100,8 @@ jobs:
             reports
 
       - name: Merge pull request
+        # The merge uses GITHUB_TOKEN, so GitHub records it as a merge by
+        # github-actions[bot]. Nothing here is attributed to a person.
         if: steps.pr.outputs.pull-request-operation == 'created' || steps.pr.outputs.pull-request-operation == 'updated'
         env:
           GH_TOKEN: ${{ github.token }}

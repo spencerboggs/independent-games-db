@@ -74,7 +74,7 @@ If you added a seed company, `npm run update` discovers its games. You can run i
 
 ### Reviewing automated updates (maintainers)
 
-The scheduled workflow commits only when the dataset changed. It opens an "Automated data update" pull request and merges it when there are no conflicts. The commit and the merge use the default Actions bot. If the pull request has conflicts, it stays open.
+The scheduled workflow commits only when the dataset changed. It opens an "Automated data update" pull request and merges it when there are no conflicts. The rebuild workflow merges its "Rebuild data/latest" pull request the same way. The commit author, the committer and the merge are all `github-actions[bot]`.
 
 Opening that pull request needs a repository setting. In GitHub: Settings, Actions, General, Workflow permissions, then enable "Allow GitHub Actions to create and approve pull requests". Leave the default workflow permissions as they are.
 

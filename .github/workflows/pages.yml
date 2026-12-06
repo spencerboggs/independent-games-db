@@ -2,8 +2,8 @@ name: Pages
 
 # Builds the static site in web/ and deploys it to GitHub Pages. The site ships a
 # copy of data/latest, so it is rebuilt when either the site or the dataset
-# changes. The Update workflow merges with GITHUB_TOKEN, which does not produce a
-# push event, so its completion is an explicit trigger.
+# changes. The Update and Build workflows merge with GITHUB_TOKEN, which does not
+# produce a push event, so their completion is an explicit trigger.
 
 on:
   push:
@@ -13,7 +13,7 @@ on:
       - "data/latest/**"
       - ".github/workflows/pages.yml"
   workflow_run:
-    workflows: [Update]
+    workflows: [Update, Build]
     types: [completed]
   workflow_dispatch:
 
