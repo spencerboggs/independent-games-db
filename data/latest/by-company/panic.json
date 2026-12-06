@@ -112,8 +112,8 @@
         "unity"
       ],
       "steamAppId": "2366970",
-      "reviewCount": 2352,
-      "positivePercentage": 95.8
+      "reviewCount": 2383,
+      "positivePercentage": 95.7
     },
     {
       "id": "b360",
@@ -181,8 +181,8 @@
       ],
       "engines": [],
       "steamAppId": "1478500",
-      "reviewCount": 45473,
-      "positivePercentage": 95.9
+      "reviewCount": 62730,
+      "positivePercentage": 95.4
     },
     {
       "id": "blippo",
@@ -209,8 +209,48 @@
       ],
       "engines": [],
       "steamAppId": "3323850",
-      "reviewCount": 440,
+      "reviewCount": 455,
       "positivePercentage": 95.2
+    },
+    {
+      "id": "boogie-loops",
+      "title": "Boogie Loops",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "action"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "casual-birder",
+      "title": "Casual Birder",
+      "type": "game",
+      "releaseDate": "2021-09-15",
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "action"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "crankins-time-travel-adventure",
@@ -255,6 +295,27 @@
       "positivePercentage": null
     },
     {
+      "id": "demonquest-85",
+      "title": "DemonQuest 85",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "despelote",
       "title": "despelote",
       "type": "game",
@@ -281,8 +342,29 @@
       ],
       "engines": [],
       "steamAppId": "2367820",
-      "reviewCount": 1204,
-      "positivePercentage": 94.4
+      "reviewCount": 1229,
+      "positivePercentage": 94.2
+    },
+    {
+      "id": "echoic-memory",
+      "title": "Echoic Memory",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "adventure-video-game",
+        "puzzle"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "executive-golf-dx",
@@ -337,7 +419,7 @@
         "unity"
       ],
       "steamAppId": "383870",
-      "reviewCount": 100109,
+      "reviewCount": 100429,
       "positivePercentage": 90.6
     },
     {
@@ -364,6 +446,26 @@
       "positivePercentage": null
     },
     {
+      "id": "forrest-byrnes-up-in-smoke",
+      "title": "Forrest Byrnes: Up in Smoke",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "action"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "herdling",
       "title": "Herdling",
       "type": "game",
@@ -375,6 +477,7 @@
         "panic"
       ],
       "platforms": [
+        "nintendo-switch",
         "nintendo-switch-2",
         "playstation-5",
         "windows",
@@ -387,8 +490,8 @@
       ],
       "engines": [],
       "steamAppId": "3047750",
-      "reviewCount": 1064,
-      "positivePercentage": 93.7
+      "reviewCount": 1095,
+      "positivePercentage": 93.6
     },
     {
       "id": "hyper-meteor",
@@ -501,8 +604,28 @@
       ],
       "engines": [],
       "steamAppId": "1141050",
-      "reviewCount": 105,
-      "positivePercentage": 61.9
+      "reviewCount": 106,
+      "positivePercentage": 62.3
+    },
+    {
+      "id": "omaze",
+      "title": "Omaze",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "action"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "oom",
@@ -518,6 +641,27 @@
       ],
       "genres": [
         "dungeon-crawl"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "pick-pack-pup",
+      "title": "Pick Pack Pup",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "action",
+        "match-three-video-game"
       ],
       "engines": [],
       "steamAppId": null,
@@ -546,6 +690,52 @@
       "steamAppId": null,
       "reviewCount": null,
       "positivePercentage": null
+    },
+    {
+      "id": "ratcheteer",
+      "title": "Ratcheteer",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "action"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "ratcheteer-dx",
+      "title": "Ratcheteer DX",
+      "type": "game",
+      "releaseDate": "2026-03-05",
+      "developers": [
+        "shaun-inman"
+      ],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "macos",
+        "nintendo-switch",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "3166150",
+      "reviewCount": 40,
+      "positivePercentage": 92.5
     },
     {
       "id": "reel-steal",
@@ -615,6 +805,26 @@
       "positivePercentage": null
     },
     {
+      "id": "saturday-edition",
+      "title": "Saturday Edition",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "snak",
       "title": "Snak",
       "type": "game",
@@ -637,6 +847,26 @@
       "positivePercentage": null
     },
     {
+      "id": "spellcorked",
+      "title": "Spellcorked!",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [
+        "action"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "star-sled",
       "title": "Star Sled",
       "type": "game",
@@ -644,6 +874,24 @@
       "developers": [
         "panic"
       ],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "playdate"
+      ],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "taria-and-como",
+      "title": "Taria & Como",
+      "type": "game",
+      "releaseDate": "2025-04-29",
+      "developers": [],
       "publishers": [
         "panic"
       ],
@@ -682,7 +930,7 @@
       ],
       "engines": [],
       "steamAppId": "2366980",
-      "reviewCount": 8625,
+      "reviewCount": 8747,
       "positivePercentage": 96.2
     },
     {
@@ -708,7 +956,7 @@
       ],
       "engines": [],
       "steamAppId": "2000120",
-      "reviewCount": 414,
+      "reviewCount": 423,
       "positivePercentage": 96.9
     },
     {
@@ -739,7 +987,7 @@
         "unity"
       ],
       "steamAppId": "837470",
-      "reviewCount": 25467,
+      "reviewCount": 25632,
       "positivePercentage": 95.8
     },
     {

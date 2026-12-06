@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q119742902",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -33,7 +33,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q119742902"
+    "wikidata": "Q119742902",
+    "igdb": "mopeful-games"
   },
   "logo": null,
   "classification": {
@@ -51,9 +52,9 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 105,
-    "averagePositivePercentage": 86.7,
-    "weightedPositivePercentage": 86.7,
+    "totalSteamReviews": 109,
+    "averagePositivePercentage": 86.2,
+    "weightedPositivePercentage": 86.2,
     "mostReviewedGame": "wardrum",
     "mostRecentRelease": "wardrum",
     "firstRelease": "wardrum",
@@ -65,8 +66,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q119742902",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

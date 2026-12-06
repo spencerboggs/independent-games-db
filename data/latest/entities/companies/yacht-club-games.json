@@ -13,7 +13,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q8046428",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -36,7 +36,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q8046428"
+    "wikidata": "Q8046428",
+    "igdb": "yacht-club-games"
   },
   "logo": null,
   "classification": {
@@ -49,8 +50,10 @@
       "mina-the-hollower",
       "shovel-knight-dig",
       "shovel-knight-king-of-cards",
+      "shovel-knight-plague-of-shadows",
       "shovel-knight-pocket-dungeon",
       "shovel-knight-shovel-of-hope",
+      "shovel-knight-shovel-of-hope-dx",
       "shovel-knight-showdown",
       "shovel-knight-specter-of-torment",
       "shovel-knight-treasure-trove"
@@ -60,20 +63,22 @@
       "mina-the-hollower",
       "shovel-knight-dig",
       "shovel-knight-king-of-cards",
+      "shovel-knight-plague-of-shadows",
       "shovel-knight-pocket-dungeon",
       "shovel-knight-shovel-of-hope",
+      "shovel-knight-shovel-of-hope-dx",
       "shovel-knight-showdown",
       "shovel-knight-specter-of-torment",
       "shovel-knight-treasure-trove"
     ]
   },
   "statistics": {
-    "gameCount": 9,
-    "developedCount": 8,
-    "publishedCount": 9,
-    "totalSteamReviews": 30818,
-    "averagePositivePercentage": 89.1,
-    "weightedPositivePercentage": 91.9,
+    "gameCount": 11,
+    "developedCount": 10,
+    "publishedCount": 11,
+    "totalSteamReviews": 32661,
+    "averagePositivePercentage": 89.6,
+    "weightedPositivePercentage": 92.1,
     "mostReviewedGame": "shovel-knight-treasure-trove",
     "mostRecentRelease": "mina-the-hollower",
     "firstRelease": "shovel-knight-treasure-trove",
@@ -88,11 +93,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q8046428",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

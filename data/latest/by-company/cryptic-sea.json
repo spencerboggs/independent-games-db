@@ -3,6 +3,33 @@
   "name": "Cryptic Sea",
   "developed": [
     {
+      "id": "golf-for-workgroups",
+      "title": "Golf for Workgroups",
+      "type": "game",
+      "releaseDate": "2017-04-06",
+      "developers": [
+        "cryptic-sea"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "casual",
+        "simulation",
+        "sports",
+        "sports-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "572160",
+      "reviewCount": 90,
+      "positivePercentage": 80
+    },
+    {
       "id": "sub-rosa",
       "title": "Sub Rosa",
       "type": "game",
@@ -24,8 +51,8 @@
       ],
       "engines": [],
       "steamAppId": "272230",
-      "reviewCount": 3396,
-      "positivePercentage": 69
+      "reviewCount": 3399,
+      "positivePercentage": 68.9
     }
   ],
   "published": []

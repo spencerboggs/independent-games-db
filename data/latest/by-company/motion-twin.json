@@ -58,7 +58,7 @@
         "heaps"
       ],
       "steamAppId": "588650",
-      "reviewCount": 184767,
+      "reviewCount": 185616,
       "positivePercentage": 97
     },
     {
@@ -86,8 +86,26 @@
       ],
       "engines": [],
       "steamAppId": "1451460",
-      "reviewCount": 561,
+      "reviewCount": 564,
       "positivePercentage": 93.6
+    },
+    {
+      "id": "dead-cells-rise-of-the-giant",
+      "title": "Dead Cells: Rise of the Giant",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "motion-twin"
+      ],
+      "publishers": [
+        "motion-twin"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "dead-cells-the-bad-seed",
@@ -114,8 +132,8 @@
       ],
       "engines": [],
       "steamAppId": "1204130",
-      "reviewCount": 818,
-      "positivePercentage": 93.6
+      "reviewCount": 822,
+      "positivePercentage": 93.7
     },
     {
       "id": "dead-cells-the-queen-and-the-sea",
@@ -144,8 +162,8 @@
       ],
       "engines": [],
       "steamAppId": "1580050",
-      "reviewCount": 633,
-      "positivePercentage": 89.3
+      "reviewCount": 637,
+      "positivePercentage": 89.2
     },
     {
       "id": "die2nite",
@@ -155,7 +173,9 @@
       "developers": [
         "motion-twin"
       ],
-      "publishers": [],
+      "publishers": [
+        "motion-twin"
+      ],
       "platforms": [],
       "genres": [
         "survival"
@@ -253,8 +273,8 @@
       ],
       "engines": [],
       "steamAppId": "1911610",
-      "reviewCount": 10480,
-      "positivePercentage": 88.7
+      "reviewCount": 10619,
+      "positivePercentage": 88.9
     }
   ],
   "published": [
@@ -292,7 +312,7 @@
         "heaps"
       ],
       "steamAppId": "588650",
-      "reviewCount": 184767,
+      "reviewCount": 185616,
       "positivePercentage": 97
     },
     {
@@ -320,8 +340,26 @@
       ],
       "engines": [],
       "steamAppId": "1451460",
-      "reviewCount": 561,
+      "reviewCount": 564,
       "positivePercentage": 93.6
+    },
+    {
+      "id": "dead-cells-rise-of-the-giant",
+      "title": "Dead Cells: Rise of the Giant",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "motion-twin"
+      ],
+      "publishers": [
+        "motion-twin"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "dead-cells-the-bad-seed",
@@ -348,8 +386,8 @@
       ],
       "engines": [],
       "steamAppId": "1204130",
-      "reviewCount": 818,
-      "positivePercentage": 93.6
+      "reviewCount": 822,
+      "positivePercentage": 93.7
     },
     {
       "id": "dead-cells-the-queen-and-the-sea",
@@ -378,8 +416,28 @@
       ],
       "engines": [],
       "steamAppId": "1580050",
-      "reviewCount": 633,
-      "positivePercentage": 89.3
+      "reviewCount": 637,
+      "positivePercentage": 89.2
+    },
+    {
+      "id": "die2nite",
+      "title": "Die2Nite",
+      "type": "game",
+      "releaseDate": "2008-07-15",
+      "developers": [
+        "motion-twin"
+      ],
+      "publishers": [
+        "motion-twin"
+      ],
+      "platforms": [],
+      "genres": [
+        "survival"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "windblown",
@@ -402,8 +460,8 @@
       ],
       "engines": [],
       "steamAppId": "1911610",
-      "reviewCount": 10480,
-      "positivePercentage": 88.7
+      "reviewCount": 10619,
+      "positivePercentage": 88.9
     }
   ]
 }

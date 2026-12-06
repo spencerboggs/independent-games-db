@@ -17,7 +17,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q830947",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -52,11 +52,14 @@
   },
   "games": {
     "developed": [
+      "agents-of-storm",
       "alan-wake",
       "alan-wake-2",
       "alan-wake-ii-night-springs",
       "alan-wake-ii-the-lake-house",
       "alan-wake-remastered",
+      "alan-wake-the-signal",
+      "alan-wake-the-writer",
       "alan-wakes-american-nightmare",
       "control-awe",
       "control-resonant",
@@ -80,12 +83,12 @@
     ]
   },
   "statistics": {
-    "gameCount": 17,
-    "developedCount": 17,
+    "gameCount": 20,
+    "developedCount": 20,
     "publishedCount": 6,
-    "totalSteamReviews": 225525,
-    "averagePositivePercentage": 83.7,
-    "weightedPositivePercentage": 87.5,
+    "totalSteamReviews": 234808,
+    "averagePositivePercentage": 83.8,
+    "weightedPositivePercentage": 87.7,
     "mostReviewedGame": "control-ultimate-edition",
     "mostRecentRelease": "control-resonant",
     "firstRelease": "max-payne-2-the-fall-of-max-payne",
@@ -101,11 +104,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q830947",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

@@ -21,7 +21,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q1384984",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -163,6 +163,7 @@
       "hell-let-loose",
       "hell-let-loose-vietnam",
       "hokko-life",
+      "hokko-spaces",
       "holstin",
       "honey-i-joined-a-cult",
       "interplanetary",
@@ -244,14 +245,14 @@
     ]
   },
   "statistics": {
-    "gameCount": 147,
+    "gameCount": 148,
     "developedCount": 60,
-    "publishedCount": 123,
-    "totalSteamReviews": 971759,
+    "publishedCount": 124,
+    "totalSteamReviews": 1053036,
     "averagePositivePercentage": 76,
-    "weightedPositivePercentage": 82.3,
+    "weightedPositivePercentage": 82.2,
     "mostReviewedGame": "wardogs",
-    "mostRecentRelease": "silver-pines",
+    "mostRecentRelease": "hokko-spaces",
     "firstRelease": "alien-breed",
     "technologyCount": 5,
     "engineCount": 5,
@@ -267,11 +268,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q1384984",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

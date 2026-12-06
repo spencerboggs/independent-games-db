@@ -27,7 +27,7 @@
         "unity"
       ],
       "steamAppId": "297120",
-      "reviewCount": 1568,
+      "reviewCount": 1573,
       "positivePercentage": 81.8
     },
     {
@@ -52,7 +52,7 @@
       ],
       "engines": [],
       "steamAppId": "673000",
-      "reviewCount": 1561,
+      "reviewCount": 1564,
       "positivePercentage": 86.3
     },
     {
@@ -79,8 +79,56 @@
         "unity"
       ],
       "steamAppId": "1144770",
-      "reviewCount": 5588,
+      "reviewCount": 5615,
       "positivePercentage": 91.1
+    },
+    {
+      "id": "sludge-life-2",
+      "title": "SLUDGE LIFE 2",
+      "type": "game",
+      "releaseDate": "2023-06-27",
+      "developers": [
+        "doseone",
+        "terri-vellmann"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "2275150",
+      "reviewCount": 1439,
+      "positivePercentage": 96.7
+    },
+    {
+      "id": "sludge-life-the-big-mud-sessions",
+      "title": "SLUDGE LIFE: The BIG MUD Sessions",
+      "type": "game",
+      "releaseDate": "2023-08-02",
+      "developers": [
+        "doseone",
+        "terri-vellmann"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "2494930",
+      "reviewCount": 458,
+      "positivePercentage": 96.9
     }
   ],
   "published": []

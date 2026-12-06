@@ -14,7 +14,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q105612281",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -38,7 +38,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q105612281"
+    "wikidata": "Q105612281",
+    "igdb": "smg-studio"
   },
   "logo": null,
   "classification": {
@@ -57,9 +58,9 @@
     "gameCount": 2,
     "developedCount": 2,
     "publishedCount": 0,
-    "totalSteamReviews": 3028,
+    "totalSteamReviews": 3054,
     "averagePositivePercentage": 76.9,
-    "weightedPositivePercentage": 78.9,
+    "weightedPositivePercentage": 78.8,
     "mostReviewedGame": "moving-out",
     "mostRecentRelease": "moving-out-2",
     "firstRelease": "moving-out",
@@ -73,8 +74,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q105612281",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

@@ -1,0 +1,67 @@
+{
+  "id": "minecraft-pi-edition",
+  "title": "Minecraft: Pi Edition",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": "2013-02-11",
+  "releaseDatePrecision": "day",
+  "releaseStatus": "released",
+  "developers": [
+    "markus-persson",
+    "mojang"
+  ],
+  "publishers": [
+    "mojang"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": null
+  },
+  "genres": [],
+  "tags": [],
+  "features": [],
+  "platforms": [],
+  "supportedLanguages": [],
+  "externalIds": {
+    "wikidata": "Q21004151",
+    "igdb": "minecraft-pi-edition"
+  },
+  "links": {
+    "wikidata": "https://www.wikidata.org/wiki/Q21004151"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": {
+    "id": "minecraft",
+    "name": "Minecraft"
+  },
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q21004151",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
+}

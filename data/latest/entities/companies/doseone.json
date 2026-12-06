@@ -14,7 +14,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q3037323",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -49,19 +49,21 @@
     "developed": [
       "heavy-bullets",
       "high-hell",
-      "sludge-life"
+      "sludge-life",
+      "sludge-life-2",
+      "sludge-life-the-big-mud-sessions"
     ],
     "published": []
   },
   "statistics": {
-    "gameCount": 3,
-    "developedCount": 3,
+    "gameCount": 5,
+    "developedCount": 5,
     "publishedCount": 0,
-    "totalSteamReviews": 8717,
-    "averagePositivePercentage": 86.4,
-    "weightedPositivePercentage": 88.5,
+    "totalSteamReviews": 10649,
+    "averagePositivePercentage": 90.6,
+    "weightedPositivePercentage": 90,
     "mostReviewedGame": "sludge-life",
-    "mostRecentRelease": "sludge-life",
+    "mostRecentRelease": "sludge-life-the-big-mud-sessions",
     "firstRelease": "heavy-bullets",
     "technologyCount": 1,
     "engineCount": 1,
@@ -73,8 +75,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q3037323",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

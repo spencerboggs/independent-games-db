@@ -13,7 +13,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q94937",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -50,16 +50,17 @@
       "developed": [],
       "published": [
         "risk-of-rain-2",
+        "risk-of-rain-2-survivors-of-the-void",
         "risk-of-rain-2013",
         "risk-of-rain-returns"
       ]
     },
     "statistics": {
-      "gameCount": 3,
+      "gameCount": 4,
       "developedCount": 0,
-      "publishedCount": 3,
-      "totalSteamReviews": 415105,
-      "averagePositivePercentage": 92.3,
+      "publishedCount": 4,
+      "totalSteamReviews": 423060,
+      "averagePositivePercentage": 91.3,
       "weightedPositivePercentage": 93.5,
       "mostReviewedGame": "risk-of-rain-2",
       "mostRecentRelease": "risk-of-rain-returns",
@@ -75,10 +76,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q94937",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "2k-play",
@@ -94,7 +95,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q28225",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -147,10 +148,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q28225",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "3d-realms-apogee-software",
@@ -195,7 +196,7 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 879,
+      "totalSteamReviews": 886,
       "averagePositivePercentage": 91.2,
       "weightedPositivePercentage": 91.2,
       "mostReviewedGame": "death-rally-classic",
@@ -225,7 +226,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q2068658",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -285,10 +286,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q2068658",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "aggro-crab",
@@ -307,7 +308,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q111968498",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -357,9 +358,9 @@
       "gameCount": 5,
       "developedCount": 3,
       "publishedCount": 4,
-      "totalSteamReviews": 412390,
-      "averagePositivePercentage": 89.5,
-      "weightedPositivePercentage": 94.2,
+      "totalSteamReviews": 425311,
+      "averagePositivePercentage": 89.7,
+      "weightedPositivePercentage": 94.3,
       "mostReviewedGame": "peak",
       "mostRecentRelease": "crashout-crew",
       "firstRelease": "going-under",
@@ -373,13 +374,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q111968498",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "annapurna-interactive",
@@ -395,7 +396,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q38805988",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -419,7 +420,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q38805988"
+      "wikidata": "Q38805988",
+      "igdb": "annapurna-interactive"
     },
     "logo": null,
     "classification": {
@@ -432,6 +434,7 @@
       "published": [
         "a-memoir-blue",
         "ashen",
+        "bounty-star",
         "cocoon",
         "d-topia",
         "demi-and-the-fractured-dream",
@@ -439,6 +442,7 @@
         "faraway",
         "flock",
         "florence",
+        "forever-ago",
         "gorogoa",
         "hindsight",
         "i-am-dead",
@@ -450,6 +454,7 @@
         "lushfoil-photography-sim",
         "maquette",
         "mixtape",
+        "morsels",
         "mundaun",
         "neon-white",
         "open-roads",
@@ -464,6 +469,7 @@
         "stray",
         "telling-lies",
         "the-artful-escape",
+        "the-lost-wild",
         "the-pathless",
         "the-unfinished-swan",
         "thirsty-suitors",
@@ -478,14 +484,14 @@
       ]
     },
     "statistics": {
-      "gameCount": 45,
+      "gameCount": 49,
       "developedCount": 0,
-      "publishedCount": 45,
-      "totalSteamReviews": 547611,
-      "averagePositivePercentage": 87.8,
-      "weightedPositivePercentage": 94.5,
+      "publishedCount": 49,
+      "totalSteamReviews": 556502,
+      "averagePositivePercentage": 87.2,
+      "weightedPositivePercentage": 94.4,
       "mostReviewedGame": "stray",
-      "mostRecentRelease": "silent-hill-townfall",
+      "mostRecentRelease": "faraway",
       "firstRelease": "what-remains-of-edith-finch",
       "technologyCount": 2,
       "engineCount": 2,
@@ -498,13 +504,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q38805988",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "assemble-entertainment",
@@ -549,9 +555,9 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 1552,
-      "averagePositivePercentage": 78.2,
-      "weightedPositivePercentage": 78.2,
+      "totalSteamReviews": 1936,
+      "averagePositivePercentage": 80.4,
+      "weightedPositivePercentage": 80.4,
       "mostReviewedGame": "asgards-fall-viking-survivors",
       "mostRecentRelease": "asgards-fall-viking-survivors",
       "firstRelease": "asgards-fall-viking-survivors",
@@ -561,6 +567,83 @@
     },
     "sources": [],
     "lastUpdated": "2026-09-30T10:41:54.255Z"
+  },
+  {
+    "id": "atari-inc",
+    "name": "Atari, Inc.",
+    "aliases": [
+      "Atari",
+      "Atari Inc.",
+      "WCI Games Inc."
+    ],
+    "roles": [
+      "publisher"
+    ],
+    "description": {
+      "source": {
+        "text": "defunct American video game and home computer company (1972–1984)",
+        "license": "cc0",
+        "source": {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q13409231",
+          "retrievedAt": "2026-12-06"
+        }
+      },
+      "custom": null
+    },
+    "website": null,
+    "socialLinks": {},
+    "location": {
+      "headquarters": "Sunnyvale",
+      "country": "US",
+      "countryName": "United States"
+    },
+    "founded": 1972,
+    "foundedDate": "1972-06-09",
+    "ownership": {
+      "status": "subsidiary",
+      "parentCompany": null,
+      "parentCompanyName": "Warner Communications",
+      "notes": null
+    },
+    "externalIds": {
+      "wikidata": "Q13409231",
+      "igdb": "atari-inc"
+    },
+    "logo": null,
+    "classification": {
+      "include": false,
+      "category": "unclassified",
+      "notes": ""
+    },
+    "games": {
+      "developed": [],
+      "published": [
+        "i-love-strawberries"
+      ]
+    },
+    "statistics": {
+      "gameCount": 1,
+      "developedCount": 0,
+      "publishedCount": 1,
+      "totalSteamReviews": 0,
+      "averagePositivePercentage": null,
+      "weightedPositivePercentage": null,
+      "mostReviewedGame": null,
+      "mostRecentRelease": "i-love-strawberries",
+      "firstRelease": "i-love-strawberries",
+      "technologyCount": 0,
+      "engineCount": 0,
+      "engines": []
+    },
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q13409231",
+        "retrievedAt": "2026-12-06"
+      }
+    ],
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "big-fan-games",
@@ -605,9 +688,9 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 1044,
-      "averagePositivePercentage": 77.8,
-      "weightedPositivePercentage": 77.8,
+      "totalSteamReviews": 1049,
+      "averagePositivePercentage": 77.7,
+      "weightedPositivePercentage": 77.7,
       "mostReviewedGame": "reigns-game-of-thrones",
       "mostRecentRelease": "reigns-game-of-thrones",
       "firstRelease": "reigns-game-of-thrones",
@@ -635,7 +718,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q2927965",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -656,7 +739,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q2927965"
+      "wikidata": "Q2927965",
+      "igdb": "bulkypix"
     },
     "logo": null,
     "classification": {
@@ -692,10 +776,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q2927965",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "campo-santo",
@@ -714,7 +798,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q26822168",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -723,8 +807,8 @@
     "socialLinks": {},
     "location": {
       "headquarters": "Bellevue",
-      "country": null,
-      "countryName": null
+      "country": "US",
+      "countryName": "United States"
     },
     "founded": 2013,
     "foundedDate": "2013-09-18",
@@ -735,7 +819,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q26822168"
+      "wikidata": "Q26822168",
+      "igdb": "campo-santo"
     },
     "logo": null,
     "classification": {
@@ -755,7 +840,7 @@
       "gameCount": 1,
       "developedCount": 1,
       "publishedCount": 1,
-      "totalSteamReviews": 100109,
+      "totalSteamReviews": 100429,
       "averagePositivePercentage": 90.6,
       "weightedPositivePercentage": 90.6,
       "mostReviewedGame": "firewatch",
@@ -771,10 +856,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q26822168",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "codemasters",
@@ -793,7 +878,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q23901",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -852,10 +937,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q23901",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "coffee-stain-publishing",
@@ -873,7 +958,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q116983863",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -934,8 +1019,8 @@
       "gameCount": 23,
       "developedCount": 0,
       "publishedCount": 23,
-      "totalSteamReviews": 1394494,
-      "averagePositivePercentage": 91.7,
+      "totalSteamReviews": 1438679,
+      "averagePositivePercentage": 91.8,
       "weightedPositivePercentage": 94.9,
       "mostReviewedGame": "valheim",
       "mostRecentRelease": "valheim",
@@ -951,13 +1036,105 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q116983863",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
+  },
+  {
+    "id": "coffee-stain-studios",
+    "name": "Coffee Stain Studios",
+    "aliases": [
+      "Coffee Stain Studios AB"
+    ],
+    "roles": [
+      "developer",
+      "publisher"
+    ],
+    "description": {
+      "source": {
+        "text": "Swedish video game developer and publisher",
+        "license": "cc0",
+        "source": {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3178586",
+          "retrievedAt": "2026-12-06"
+        }
+      },
+      "custom": null
+    },
+    "website": "https://www.coffeestainstudios.com/",
+    "socialLinks": {
+      "x": "https://x.com/Coffee_Stain",
+      "youtube": "https://www.youtube.com/channel/UCnXVz_l-_r_sLXNe1ESDhHA"
+    },
+    "location": {
+      "headquarters": "Skövde",
+      "country": "SE",
+      "countryName": "Sweden"
+    },
+    "founded": 2010,
+    "foundedDate": "2010",
+    "ownership": {
+      "status": "subsidiary",
+      "parentCompany": null,
+      "parentCompanyName": "Embracer Group",
+      "notes": null
+    },
+    "externalIds": {
+      "wikidata": "Q3178586",
+      "igdb": "coffee-stain-studios"
+    },
+    "logo": null,
+    "classification": {
+      "include": true,
+      "category": "acquired-independent",
+      "notes": "Acquired by THQ Nordic (later Embracer Group) in 2018. Separate entity from Coffee Stain Publishing."
+    },
+    "games": {
+      "developed": [
+        "goat-simulator",
+        "goat-simulator-remastered",
+        "i-love-strawberries",
+        "sanctum",
+        "sanctum-2",
+        "satisfactory",
+        "super-sanctum-td"
+      ],
+      "published": [
+        "i-love-strawberries"
+      ]
+    },
+    "statistics": {
+      "gameCount": 7,
+      "developedCount": 7,
+      "publishedCount": 1,
+      "totalSteamReviews": 377353,
+      "averagePositivePercentage": 90.5,
+      "weightedPositivePercentage": 95.7,
+      "mostReviewedGame": "satisfactory",
+      "mostRecentRelease": "goat-simulator-remastered",
+      "firstRelease": "i-love-strawberries",
+      "technologyCount": 1,
+      "engineCount": 1,
+      "engines": [
+        "unreal-engine"
+      ]
+    },
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3178586",
+        "retrievedAt": "2026-12-06"
+      },
+      {
+        "type": "manual"
+      }
+    ],
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "croteam",
@@ -976,7 +1153,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q2340010",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -1013,6 +1190,7 @@
         "i-hate-running-backwards",
         "serious-sam-3-bfe",
         "serious-sam-3-bonus-content-dlc",
+        "serious-sam-3-jewel-of-the-nile",
         "serious-sam-3-vr-bfe",
         "serious-sam-4",
         "serious-sam-classic-the-first-encounter",
@@ -1032,8 +1210,10 @@
         "serious-sam-vr-the-last-hope",
         "serious-sam-vr-the-second-encounter",
         "serious-sams-bogus-detour",
+        "sigils-of-elohim",
         "the-talos-principle",
         "the-talos-principle-2",
+        "the-talos-principle-2-road-to-elysium",
         "the-talos-principle-3",
         "the-talos-principle-reawakened",
         "the-talos-principle-road-to-gehenna",
@@ -1048,11 +1228,11 @@
       ]
     },
     "statistics": {
-      "gameCount": 28,
-      "developedCount": 28,
+      "gameCount": 31,
+      "developedCount": 31,
       "publishedCount": 5,
-      "totalSteamReviews": 145774,
-      "averagePositivePercentage": 86.2,
+      "totalSteamReviews": 148839,
+      "averagePositivePercentage": 86.7,
       "weightedPositivePercentage": 90.5,
       "mostReviewedGame": "the-talos-principle",
       "mostRecentRelease": "the-talos-principle-reawakened",
@@ -1070,10 +1250,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q2340010",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "croteam-publishing",
@@ -1119,9 +1299,9 @@
       "gameCount": 2,
       "developedCount": 0,
       "publishedCount": 2,
-      "totalSteamReviews": 1487,
+      "totalSteamReviews": 1490,
       "averagePositivePercentage": 84.5,
-      "weightedPositivePercentage": 84.3,
+      "weightedPositivePercentage": 84.4,
       "mostReviewedGame": "the-talos-principle-vr",
       "mostRecentRelease": "serious-sam-3-vr-bfe",
       "firstRelease": "the-talos-principle-vr",
@@ -1151,7 +1331,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q5267669",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -1176,7 +1356,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q5267669"
+      "wikidata": "Q5267669",
+      "igdb": "devolver-digital"
     },
     "logo": null,
     "classification": {
@@ -1191,13 +1372,17 @@
       "published": [
         "a-fistful-of-gun",
         "absolver",
+        "all-army-attack",
         "anger-foot",
         "ape-out",
         "baby-steps",
         "ball-x-pit",
         "bleak-sword-dx",
+        "blightbound",
         "blockhood",
         "boomerang-x",
+        "botsu",
+        "breach-and-clear-deadline-rebirth-2016",
         "broforce",
         "card-shark",
         "carrion",
@@ -1210,24 +1395,30 @@
         "dark-scrolls",
         "deaths-door",
         "devolver-bootleg",
+        "devolverland-expo",
         "disc-room",
         "downwell",
         "dropsy",
         "dungeon-hearts",
         "dungeon-hearts-blitz",
+        "eitr",
         "enter-the-gungeon",
         "enter-the-gungeon-2",
         "essays-on-empathy",
+        "exit-the-gungeon",
         "forestrike",
+        "fork-parkers-holiday-profit-hike",
         "game-of-thrones-tale-of-crows",
         "gato-roboto",
         "genital-jousting",
         "gods-will-be-watching",
+        "golf-for-workgroups",
         "gorn",
         "gorn-2",
         "gris",
         "gunbrella",
         "heave-ho",
+        "heave-ho-2",
         "heavy-bullets",
         "high-hell",
         "hotline-miami",
@@ -1243,13 +1434,16 @@
         "luftrausers",
         "marc-eckos-getting-up-contents-under-pressure",
         "mcpixel-3",
+        "metal-wolf-chaos-xd",
         "minit",
         "minit-fun-racer",
         "minos",
         "mother-russia-bleeds",
         "my-friend-pedro",
+        "my-friend-pedro-ripe-for-revenge",
         "mycopunk",
         "neva",
+        "neva-prologue",
         "noct",
         "not-a-hero",
         "observation",
@@ -1263,6 +1457,7 @@
         "phantom-abyss",
         "pikuniku",
         "pikuniku-2",
+        "poinpy",
         "possessor-s",
         "quarantine-zone-the-last-check",
         "ragnorium",
@@ -1271,11 +1466,13 @@
         "reigns-game-of-thrones",
         "reigns-her-majesty",
         "reigns-kings-and-queens",
+        "reigns-the-witcher",
         "reigns-three-kingdoms",
         "return-to-monkey-island",
         "ruiner",
         "serious-sam-3-bfe",
         "serious-sam-3-bonus-content-dlc",
+        "serious-sam-3-jewel-of-the-nile",
         "serious-sam-3-vr-bfe",
         "serious-sam-4",
         "serious-sam-classic-the-first-encounter",
@@ -1300,9 +1497,14 @@
         "serious-sams-bogus-detour",
         "shadow-warrior-2",
         "shadow-warrior-3-definitive-edition",
+        "shadow-warrior-classic-redux",
         "shotgun-cop-man",
+        "shroom-and-gloom",
+        "sigils-of-elohim",
         "skate-story",
         "sludge-life",
+        "sludge-life-2",
+        "sludge-life-the-big-mud-sessions",
         "spaceplan",
         "starseeker-astroneer-expeditions",
         "stick-it-to-the-stickman",
@@ -1324,6 +1526,7 @@
         "the-swords-of-ditto-mormos-curse",
         "the-talos-principle",
         "the-talos-principle-2",
+        "the-talos-principle-2-road-to-elysium",
         "the-talos-principle-3",
         "the-talos-principle-reawakened",
         "the-talos-principle-road-to-gehenna",
@@ -1335,20 +1538,21 @@
         "umiro",
         "virtue-and-a-sledgehammer",
         "viscera-cleanup-detail-shadow-warrior",
+        "volvys-adventure-reslimed",
         "weird-west-definitive-edition",
         "witcheye",
         "wizard-with-a-gun"
       ]
     },
     "statistics": {
-      "gameCount": 149,
+      "gameCount": 172,
       "developedCount": 1,
-      "publishedCount": 149,
-      "totalSteamReviews": 1502962,
+      "publishedCount": 172,
+      "totalSteamReviews": 1543223,
       "averagePositivePercentage": 85.6,
-      "weightedPositivePercentage": 93.2,
+      "weightedPositivePercentage": 93.1,
       "mostReviewedGame": "inscryption",
-      "mostRecentRelease": "virtue-and-a-sledgehammer",
+      "mostRecentRelease": "volvys-adventure-reslimed",
       "firstRelease": "serious-sam-hd-the-first-encounter",
       "technologyCount": 6,
       "engineCount": 6,
@@ -1365,13 +1569,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q5267669",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "eon-digital-entertainment",
@@ -1387,7 +1591,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q5381814",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -1440,10 +1644,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q5381814",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "epic-games",
@@ -1459,7 +1663,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q739711",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -1520,10 +1724,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q739711",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "evil-landfall",
@@ -1569,8 +1773,8 @@
       "gameCount": 2,
       "developedCount": 0,
       "publishedCount": 2,
-      "totalSteamReviews": 397975,
-      "averagePositivePercentage": 93.3,
+      "totalSteamReviews": 410745,
+      "averagePositivePercentage": 93.4,
       "weightedPositivePercentage": 94.4,
       "mostReviewedGame": "peak",
       "mostRecentRelease": "peak",
@@ -1627,9 +1831,9 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 5371,
-      "averagePositivePercentage": 84.8,
-      "weightedPositivePercentage": 84.8,
+      "totalSteamReviews": 5402,
+      "averagePositivePercentage": 84.9,
+      "weightedPositivePercentage": 84.9,
       "mostReviewedGame": "divinity-ii-developers-cut",
       "mostRecentRelease": "divinity-ii-developers-cut",
       "firstRelease": "divinity-ii-developers-cut",
@@ -1687,9 +1891,9 @@
       "gameCount": 2,
       "developedCount": 2,
       "publishedCount": 1,
-      "totalSteamReviews": 16258,
-      "averagePositivePercentage": 93.8,
-      "weightedPositivePercentage": 93.8,
+      "totalSteamReviews": 18882,
+      "averagePositivePercentage": 94.4,
+      "weightedPositivePercentage": 94.4,
       "mostReviewedGame": "mouse-p-i-for-hire",
       "mostRecentRelease": "mouse-p-i-for-hire",
       "firstRelease": "mouse-p-i-for-hire",
@@ -1749,7 +1953,7 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 2730,
+      "totalSteamReviews": 2830,
       "averagePositivePercentage": 82.2,
       "weightedPositivePercentage": 82.2,
       "mostReviewedGame": "dwarves-glory-death-and-loot",
@@ -1799,16 +2003,17 @@
       "developed": [],
       "published": [
         "risk-of-rain-2",
+        "risk-of-rain-2-survivors-of-the-void",
         "risk-of-rain-2013",
         "risk-of-rain-returns"
       ]
     },
     "statistics": {
-      "gameCount": 3,
+      "gameCount": 4,
       "developedCount": 0,
-      "publishedCount": 3,
-      "totalSteamReviews": 415105,
-      "averagePositivePercentage": 92.3,
+      "publishedCount": 4,
+      "totalSteamReviews": 423060,
+      "averagePositivePercentage": 91.3,
       "weightedPositivePercentage": 93.5,
       "mostReviewedGame": "risk-of-rain-2",
       "mostRecentRelease": "risk-of-rain-returns",
@@ -1821,7 +2026,88 @@
       ]
     },
     "sources": [],
-    "lastUpdated": "2026-09-30T10:41:54.255Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
+  },
+  {
+    "id": "good-shepherd-entertainment",
+    "name": "Good Shepherd Entertainment",
+    "aliases": [
+      "Gambitious BV",
+      "Gambitious Digital Entertainment"
+    ],
+    "roles": [
+      "publisher"
+    ],
+    "description": {
+      "source": {
+        "text": "Dutch video game publisher",
+        "license": "cc0",
+        "source": {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5519649",
+          "retrievedAt": "2026-12-06"
+        }
+      },
+      "custom": null
+    },
+    "website": "https://goodshepherd.games/en/",
+    "socialLinks": {
+      "x": "https://x.com/goodshepherdent",
+      "youtube": "https://www.youtube.com/channel/UCiGN1qxWu3rTmQltBbWMesw"
+    },
+    "location": {
+      "headquarters": "Amsterdam",
+      "country": null,
+      "countryName": "Netherlands"
+    },
+    "founded": 2011,
+    "foundedDate": "2011",
+    "ownership": {
+      "status": "unknown",
+      "parentCompany": null,
+      "parentCompanyName": null,
+      "notes": null
+    },
+    "externalIds": {
+      "wikidata": "Q5519649",
+      "igdb": "good-shepherd-entertainment"
+    },
+    "logo": null,
+    "classification": {
+      "include": false,
+      "category": "unclassified",
+      "notes": ""
+    },
+    "games": {
+      "developed": [],
+      "published": [
+        "breach-and-clear-deadline-rebirth-2016"
+      ]
+    },
+    "statistics": {
+      "gameCount": 1,
+      "developedCount": 0,
+      "publishedCount": 1,
+      "totalSteamReviews": 892,
+      "averagePositivePercentage": 54.1,
+      "weightedPositivePercentage": 54.1,
+      "mostReviewedGame": "breach-and-clear-deadline-rebirth-2016",
+      "mostRecentRelease": "breach-and-clear-deadline-rebirth-2016",
+      "firstRelease": "breach-and-clear-deadline-rebirth-2016",
+      "technologyCount": 1,
+      "engineCount": 1,
+      "engines": [
+        "unity"
+      ]
+    },
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5519649",
+        "retrievedAt": "2026-12-06"
+      }
+    ],
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "hasbro-interactive",
@@ -1840,7 +2126,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q579796",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -1894,10 +2180,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q579796",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "hooded-horse",
@@ -1913,7 +2199,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q123181340",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -1937,7 +2223,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q123181340"
+      "wikidata": "Q123181340",
+      "igdb": "hooded-horse"
     },
     "logo": null,
     "classification": {
@@ -1955,9 +2242,9 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 23740,
-      "averagePositivePercentage": 92.3,
-      "weightedPositivePercentage": 92.3,
+      "totalSteamReviews": 27373,
+      "averagePositivePercentage": 92.8,
+      "weightedPositivePercentage": 92.8,
       "mostReviewedGame": "9-kings",
       "mostRecentRelease": "9-kings",
       "firstRelease": "9-kings",
@@ -1969,10 +2256,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q123181340",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "hopoo-games",
@@ -1991,7 +2278,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q33111933",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2014,7 +2301,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q33111933"
+      "wikidata": "Q33111933",
+      "igdb": "hopoo-games"
     },
     "logo": null,
     "classification": {
@@ -2026,6 +2314,7 @@
       "developed": [
         "deadbolt",
         "risk-of-rain-2",
+        "risk-of-rain-2-survivors-of-the-void",
         "risk-of-rain-2013",
         "risk-of-rain-returns"
       ],
@@ -2034,12 +2323,12 @@
       ]
     },
     "statistics": {
-      "gameCount": 4,
-      "developedCount": 4,
+      "gameCount": 5,
+      "developedCount": 5,
       "publishedCount": 1,
-      "totalSteamReviews": 420781,
-      "averagePositivePercentage": 93.2,
-      "weightedPositivePercentage": 93.6,
+      "totalSteamReviews": 428756,
+      "averagePositivePercentage": 92.2,
+      "weightedPositivePercentage": 93.5,
       "mostReviewedGame": "risk-of-rain-2",
       "mostRecentRelease": "risk-of-rain-returns",
       "firstRelease": "risk-of-rain-2013",
@@ -2054,13 +2343,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q33111933",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "hotgen",
@@ -2080,7 +2369,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q5909605",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2103,7 +2392,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q5909605"
+      "wikidata": "Q5909605",
+      "igdb": "hotgen"
     },
     "logo": null,
     "classification": {
@@ -2139,10 +2429,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q5909605",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "hypetrain-digital",
@@ -2187,9 +2477,9 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 3660,
-      "averagePositivePercentage": 92.1,
-      "weightedPositivePercentage": 92.1,
+      "totalSteamReviews": 3908,
+      "averagePositivePercentage": 92.3,
+      "weightedPositivePercentage": 92.3,
       "mostReviewedGame": "die-in-the-dungeon",
       "mostRecentRelease": "die-in-the-dungeon",
       "firstRelease": "die-in-the-dungeon",
@@ -2243,9 +2533,9 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 10480,
-      "averagePositivePercentage": 88.7,
-      "weightedPositivePercentage": 88.7,
+      "totalSteamReviews": 10619,
+      "averagePositivePercentage": 88.9,
+      "weightedPositivePercentage": 88.9,
       "mostReviewedGame": "windblown",
       "mostRecentRelease": "windblown",
       "firstRelease": "windblown",
@@ -2275,7 +2565,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q45700",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2320,9 +2610,9 @@
       "gameCount": 2,
       "developedCount": 1,
       "publishedCount": 2,
-      "totalSteamReviews": 17682,
-      "averagePositivePercentage": 73.7,
-      "weightedPositivePercentage": 74.6,
+      "totalSteamReviews": 22088,
+      "averagePositivePercentage": 75.6,
+      "weightedPositivePercentage": 77,
       "mostReviewedGame": "castlevania-belmonts-curse",
       "mostRecentRelease": "castlevania-belmonts-curse",
       "firstRelease": "silent-hill-townfall",
@@ -2337,10 +2627,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q45700",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "landfall",
@@ -2360,7 +2650,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q27961665",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2410,7 +2700,7 @@
       "gameCount": 5,
       "developedCount": 4,
       "publishedCount": 3,
-      "totalSteamReviews": 401888,
+      "totalSteamReviews": 403225,
       "averagePositivePercentage": 93.1,
       "weightedPositivePercentage": 94,
       "mostReviewedGame": "totally-accurate-battle-simulator",
@@ -2426,13 +2716,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q27961665",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "larian-studios",
@@ -2449,7 +2739,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q4042609",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2489,7 +2779,9 @@
         "divine-divinity",
         "divinity",
         "divinity-dragon-commander",
+        "divinity-fallen-heroes",
         "divinity-ii-developers-cut",
+        "divinity-ii-flames-of-vengeance",
         "divinity-original-sin-2-definitive-edition",
         "divinity-original-sin-classic",
         "divinity-original-sin-enhanced-edition",
@@ -2506,14 +2798,16 @@
         "divinity-ii-developers-cut",
         "divinity-original-sin-2-definitive-edition",
         "divinity-original-sin-classic",
-        "divinity-original-sin-enhanced-edition"
+        "divinity-original-sin-enhanced-edition",
+        "monkey-tales-the-abbey-of-aviath",
+        "the-l-e-d-wars"
       ]
     },
     "statistics": {
-      "gameCount": 12,
-      "developedCount": 12,
-      "publishedCount": 9,
-      "totalSteamReviews": 1129274,
+      "gameCount": 14,
+      "developedCount": 14,
+      "publishedCount": 11,
+      "totalSteamReviews": 1143013,
       "averagePositivePercentage": 83.6,
       "weightedPositivePercentage": 96.1,
       "mostReviewedGame": "baldurs-gate-3",
@@ -2527,13 +2821,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q4042609",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "mad-monkey-studio",
@@ -2551,7 +2845,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q3275153",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2604,10 +2898,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q3275153",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "mega-crit",
@@ -2627,7 +2921,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q87419925",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2673,10 +2967,10 @@
       "gameCount": 2,
       "developedCount": 2,
       "publishedCount": 2,
-      "totalSteamReviews": 426977,
-      "averagePositivePercentage": 79.5,
-      "weightedPositivePercentage": 80,
-      "mostReviewedGame": "slay-the-spire",
+      "totalSteamReviews": 462669,
+      "averagePositivePercentage": 81.7,
+      "weightedPositivePercentage": 81,
+      "mostReviewedGame": "slay-the-spire-2",
       "mostRecentRelease": "slay-the-spire-2",
       "firstRelease": "slay-the-spire",
       "technologyCount": 2,
@@ -2690,13 +2984,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q87419925",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "microprose",
@@ -2714,7 +3008,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q652421",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2771,10 +3065,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q652421",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "mojang",
@@ -2795,7 +3089,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q1129295",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2843,9 +3137,12 @@
         "minecraft-java-edition",
         "minecraft-legacy-console-edition",
         "minecraft-legends",
-        "minecraft-new-nintendo-3ds-edition"
+        "minecraft-new-nintendo-3ds-edition",
+        "minecraft-nintendo-switch-edition",
+        "minecraft-pi-edition"
       ],
       "published": [
+        "0x10c",
         "callers-bane",
         "cobalt",
         "cobalt-wasd",
@@ -2853,16 +3150,18 @@
         "minecraft-bedrock-edition",
         "minecraft-earth",
         "minecraft-java-edition",
-        "minecraft-new-nintendo-3ds-edition"
+        "minecraft-new-nintendo-3ds-edition",
+        "minecraft-nintendo-switch-edition",
+        "minecraft-pi-edition"
       ]
     },
     "statistics": {
-      "gameCount": 17,
-      "developedCount": 15,
-      "publishedCount": 8,
-      "totalSteamReviews": 36321,
-      "averagePositivePercentage": 76.6,
-      "weightedPositivePercentage": 78.9,
+      "gameCount": 19,
+      "developedCount": 17,
+      "publishedCount": 11,
+      "totalSteamReviews": 38435,
+      "averagePositivePercentage": 76.9,
+      "weightedPositivePercentage": 78.8,
       "mostReviewedGame": "minecraft-dungeons",
       "mostRecentRelease": "minecraft-dungeons-ii",
       "firstRelease": "minecraft-java-edition",
@@ -2877,13 +3176,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q1129295",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "motion-twin",
@@ -2900,7 +3199,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q3325177",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -2923,7 +3222,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q3325177"
+      "wikidata": "Q3325177",
+      "igdb": "motion-twin"
     },
     "logo": null,
     "classification": {
@@ -2936,6 +3236,7 @@
         "alphabounce",
         "dead-cells",
         "dead-cells-fatal-falls",
+        "dead-cells-rise-of-the-giant",
         "dead-cells-the-bad-seed",
         "dead-cells-the-queen-and-the-sea",
         "die2nite",
@@ -2947,17 +3248,19 @@
       "published": [
         "dead-cells",
         "dead-cells-fatal-falls",
+        "dead-cells-rise-of-the-giant",
         "dead-cells-the-bad-seed",
         "dead-cells-the-queen-and-the-sea",
+        "die2nite",
         "windblown"
       ]
     },
     "statistics": {
-      "gameCount": 10,
-      "developedCount": 10,
-      "publishedCount": 5,
-      "totalSteamReviews": 197259,
-      "averagePositivePercentage": 92.4,
+      "gameCount": 11,
+      "developedCount": 11,
+      "publishedCount": 7,
+      "totalSteamReviews": 198258,
+      "averagePositivePercentage": 92.5,
       "weightedPositivePercentage": 96.5,
       "mostReviewedGame": "dead-cells",
       "mostRecentRelease": "windblown",
@@ -2973,13 +3276,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q3325177",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "netease",
@@ -3000,7 +3303,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q196259",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -3055,10 +3358,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q196259",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "next-studios",
@@ -3113,7 +3416,7 @@
       "gameCount": 1,
       "developedCount": 1,
       "publishedCount": 1,
-      "totalSteamReviews": 5399,
+      "totalSteamReviews": 5401,
       "averagePositivePercentage": 85.2,
       "weightedPositivePercentage": 85.2,
       "mostReviewedGame": "crown-trick",
@@ -3129,10 +3432,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q97300197",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "norwegian-broadcasting-corporation",
@@ -3152,7 +3455,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q190238",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -3208,10 +3511,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q190238",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "nuggets-entertainment",
@@ -3263,7 +3566,7 @@
       "gameCount": 2,
       "developedCount": 2,
       "publishedCount": 2,
-      "totalSteamReviews": 90421,
+      "totalSteamReviews": 93255,
       "averagePositivePercentage": 90.1,
       "weightedPositivePercentage": 90.1,
       "mostReviewedGame": "rv-there-yet",
@@ -3298,7 +3601,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q1408498",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -3354,10 +3657,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q1408498",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "omocat",
@@ -3378,7 +3681,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q104532882",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -3422,7 +3725,7 @@
       "gameCount": 1,
       "developedCount": 1,
       "publishedCount": 1,
-      "totalSteamReviews": 89259,
+      "totalSteamReviews": 89735,
       "averagePositivePercentage": 97.1,
       "weightedPositivePercentage": 97.1,
       "mostReviewedGame": "omori",
@@ -3438,13 +3741,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q104532882",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "panic",
@@ -3464,7 +3767,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q7131061",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -3489,7 +3792,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q7131061"
+      "wikidata": "Q7131061",
+      "igdb": "panic"
     },
     "logo": null,
     "classification": {
@@ -3510,25 +3814,37 @@
         "battleship-godios",
         "big-walk",
         "blippo",
+        "boogie-loops",
+        "casual-birder",
         "crankins-time-travel-adventure",
         "crayons",
+        "demonquest-85",
         "despelote",
+        "echoic-memory",
         "executive-golf-dx",
         "firewatch",
         "flipper-lifter",
+        "forrest-byrnes-up-in-smoke",
         "herdling",
         "hyper-meteor",
         "inventory-hero",
         "lost-your-marbles",
         "mars-after-midnight",
         "nour-play-with-your-food",
+        "omaze",
         "oom",
+        "pick-pack-pup",
         "questy-chess",
+        "ratcheteer",
+        "ratcheteer-dx",
         "reel-steal",
         "robot-fishing",
         "sasquatchers",
+        "saturday-edition",
         "snak",
+        "spellcorked",
         "star-sled",
+        "taria-and-como",
         "thank-goodness-youre-here",
         "time-flies",
         "untitled-goose-game",
@@ -3538,12 +3854,12 @@
       ]
     },
     "statistics": {
-      "gameCount": 30,
+      "gameCount": 42,
       "developedCount": 4,
-      "publishedCount": 30,
-      "totalSteamReviews": 185253,
+      "publishedCount": 42,
+      "totalSteamReviews": 203269,
       "averagePositivePercentage": 91.6,
-      "weightedPositivePercentage": 93,
+      "weightedPositivePercentage": 93.1,
       "mostReviewedGame": "firewatch",
       "mostRecentRelease": "big-walk",
       "firstRelease": "firewatch",
@@ -3557,13 +3873,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q7131061",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "playside",
@@ -3581,7 +3897,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q109610462",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -3621,9 +3937,9 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 16258,
-      "averagePositivePercentage": 93.8,
-      "weightedPositivePercentage": 93.8,
+      "totalSteamReviews": 18882,
+      "averagePositivePercentage": 94.4,
+      "weightedPositivePercentage": 94.4,
       "mostReviewedGame": "mouse-p-i-for-hire",
       "mostRecentRelease": "mouse-p-i-for-hire",
       "firstRelease": "mouse-p-i-for-hire",
@@ -3637,10 +3953,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q109610462",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "playstack",
@@ -3660,7 +3976,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q116904012",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -3684,7 +4000,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q116904012"
+      "wikidata": "Q116904012",
+      "igdb": "playstack"
     },
     "logo": null,
     "classification": {
@@ -3695,14 +4012,18 @@
     "games": {
       "developed": [],
       "published": [
+        "abiotic-factor",
         "about-fishing",
+        "ak-xolotl-together",
         "balatro",
         "dick-wilde",
         "dick-wilde-2",
         "doctor-who-the-edge-of-time",
+        "lorn-vale",
         "mortal-shell",
         "mortal-shell-enhanced-edition",
         "mortal-shell-ii",
+        "mortal-shell-the-virtuous-cycle",
         "one-move-away",
         "raccoin-coin-pusher-roguelike",
         "rise-of-the-slime",
@@ -3717,14 +4038,14 @@
       ]
     },
     "statistics": {
-      "gameCount": 19,
+      "gameCount": 23,
       "developedCount": 0,
-      "publishedCount": 19,
-      "totalSteamReviews": 277465,
-      "averagePositivePercentage": 80.5,
-      "weightedPositivePercentage": 93.9,
+      "publishedCount": 23,
+      "totalSteamReviews": 349509,
+      "averagePositivePercentage": 80.1,
+      "weightedPositivePercentage": 94.1,
       "mostReviewedGame": "balatro",
-      "mostRecentRelease": "star-trek-outposts-unknown",
+      "mostRecentRelease": "void-breaker",
       "firstRelease": "dick-wilde",
       "technologyCount": 4,
       "engineCount": 4,
@@ -3739,13 +4060,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q116904012",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "ravenage-games",
@@ -3790,15 +4111,17 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 4014,
+      "totalSteamReviews": 4016,
       "averagePositivePercentage": 71.7,
       "weightedPositivePercentage": 71.7,
       "mostReviewedGame": "megaloot",
       "mostRecentRelease": "megaloot",
       "firstRelease": "megaloot",
-      "technologyCount": 0,
-      "engineCount": 0,
-      "engines": []
+      "technologyCount": 1,
+      "engineCount": 1,
+      "engines": [
+        "godot"
+      ]
     },
     "sources": [],
     "lastUpdated": "2026-09-30T10:41:54.255Z"
@@ -3822,7 +4145,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q31663580",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -3846,7 +4169,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q31663580"
+      "wikidata": "Q31663580",
+      "igdb": "red-candle-games"
     },
     "logo": null,
     "classification": {
@@ -3870,7 +4194,7 @@
       "gameCount": 3,
       "developedCount": 3,
       "publishedCount": 3,
-      "totalSteamReviews": 58647,
+      "totalSteamReviews": 59407,
       "averagePositivePercentage": 95.1,
       "weightedPositivePercentage": 94.7,
       "mostReviewedGame": "nine-sols",
@@ -3886,13 +4210,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q31663580",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "remedy-entertainment",
@@ -3913,7 +4237,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q830947",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -3948,11 +4272,14 @@
     },
     "games": {
       "developed": [
+        "agents-of-storm",
         "alan-wake",
         "alan-wake-2",
         "alan-wake-ii-night-springs",
         "alan-wake-ii-the-lake-house",
         "alan-wake-remastered",
+        "alan-wake-the-signal",
+        "alan-wake-the-writer",
         "alan-wakes-american-nightmare",
         "control-awe",
         "control-resonant",
@@ -3976,12 +4303,12 @@
       ]
     },
     "statistics": {
-      "gameCount": 17,
-      "developedCount": 17,
+      "gameCount": 20,
+      "developedCount": 20,
       "publishedCount": 6,
-      "totalSteamReviews": 225525,
-      "averagePositivePercentage": 83.7,
-      "weightedPositivePercentage": 87.5,
+      "totalSteamReviews": 234808,
+      "averagePositivePercentage": 83.8,
+      "weightedPositivePercentage": 87.7,
       "mostReviewedGame": "control-ultimate-edition",
       "mostRecentRelease": "control-resonant",
       "firstRelease": "max-payne-2-the-fall-of-max-payne",
@@ -3997,13 +4324,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q830947",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "rockstar-games",
@@ -4019,7 +4346,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q94912",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -4064,8 +4391,8 @@
       "gameCount": 2,
       "developedCount": 0,
       "publishedCount": 2,
-      "totalSteamReviews": 30971,
-      "averagePositivePercentage": 91.6,
+      "totalSteamReviews": 31260,
+      "averagePositivePercentage": 91.5,
       "weightedPositivePercentage": 91.4,
       "mostReviewedGame": "max-payne",
       "mostRecentRelease": "max-payne",
@@ -4078,10 +4405,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q94912",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "sega",
@@ -4097,7 +4424,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q122741",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -4155,10 +4482,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q122741",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "semiwork",
@@ -4175,7 +4502,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q133247129",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -4196,7 +4523,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q133247129"
+      "wikidata": "Q133247129",
+      "igdb": "semiwork"
     },
     "logo": null,
     "classification": {
@@ -4218,7 +4546,7 @@
       "gameCount": 2,
       "developedCount": 2,
       "publishedCount": 2,
-      "totalSteamReviews": 436873,
+      "totalSteamReviews": 451939,
       "averagePositivePercentage": 96.3,
       "weightedPositivePercentage": 96,
       "mostReviewedGame": "r-e-p-o",
@@ -4232,13 +4560,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q133247129",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "sidekick-publishing",
@@ -4289,15 +4617,17 @@
       "gameCount": 7,
       "developedCount": 0,
       "publishedCount": 7,
-      "totalSteamReviews": 41147,
-      "averagePositivePercentage": 84.7,
-      "weightedPositivePercentage": 88.5,
+      "totalSteamReviews": 46530,
+      "averagePositivePercentage": 85.3,
+      "weightedPositivePercentage": 89.2,
       "mostReviewedGame": "9-kings",
-      "mostRecentRelease": "asgards-fall-viking-survivors",
+      "mostRecentRelease": "9-kings",
       "firstRelease": "terrascape",
-      "technologyCount": 0,
-      "engineCount": 0,
-      "engines": []
+      "technologyCount": 1,
+      "engineCount": 1,
+      "engines": [
+        "godot"
+      ]
     },
     "sources": [
       {
@@ -4324,7 +4654,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q12603595",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -4381,10 +4711,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q12603595",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "sony-interactive-entertainment",
@@ -4405,7 +4735,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q18594",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -4459,10 +4789,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q18594",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "stray-fawn-publishing",
@@ -4507,7 +4837,7 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 2269,
+      "totalSteamReviews": 2273,
       "averagePositivePercentage": 88.6,
       "weightedPositivePercentage": 88.6,
       "mostReviewedGame": "terrascape",
@@ -4541,7 +4871,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q105450826",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -4576,18 +4906,20 @@
     "games": {
       "developed": [
         "cuphead",
-        "cuphead-the-delicious-last-course"
+        "cuphead-the-delicious-last-course",
+        "mighty-cuphead-adventure"
       ],
       "published": [
         "cuphead",
-        "cuphead-the-delicious-last-course"
+        "cuphead-the-delicious-last-course",
+        "mighty-cuphead-adventure"
       ]
     },
     "statistics": {
-      "gameCount": 2,
-      "developedCount": 2,
-      "publishedCount": 2,
-      "totalSteamReviews": 228613,
+      "gameCount": 3,
+      "developedCount": 3,
+      "publishedCount": 3,
+      "totalSteamReviews": 230426,
       "averagePositivePercentage": 95.4,
       "weightedPositivePercentage": 96.1,
       "mostReviewedGame": "cuphead",
@@ -4603,13 +4935,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q105450826",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "supergiant-games",
@@ -4628,7 +4960,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q7643396",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -4653,7 +4985,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q7643396"
+      "wikidata": "Q7643396",
+      "igdb": "supergiant-games"
     },
     "logo": null,
     "classification": {
@@ -4681,7 +5014,7 @@
       "gameCount": 5,
       "developedCount": 5,
       "publishedCount": 5,
-      "totalSteamReviews": 514062,
+      "totalSteamReviews": 517370,
       "averagePositivePercentage": 94.6,
       "weightedPositivePercentage": 96.8,
       "mostReviewedGame": "hades",
@@ -4698,13 +5031,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q7643396",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "team-cherry",
@@ -4721,7 +5054,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q29326164",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -4766,17 +5099,20 @@
         "the-grimm-troupe"
       ],
       "published": [
+        "blokkan-secret-of-the-walking-city",
         "hollow-knight",
-        "hollow-knight-silksong"
+        "hollow-knight-silksong",
+        "radio-rain",
+        "the-botanist-and-the-translator"
       ]
     },
     "statistics": {
-      "gameCount": 7,
+      "gameCount": 10,
       "developedCount": 7,
-      "publishedCount": 2,
-      "totalSteamReviews": 994113,
-      "averagePositivePercentage": 93.2,
-      "weightedPositivePercentage": 93.7,
+      "publishedCount": 5,
+      "totalSteamReviews": 1012358,
+      "averagePositivePercentage": 93.4,
+      "weightedPositivePercentage": 93.8,
       "mostReviewedGame": "hollow-knight",
       "mostRecentRelease": "sea-of-sorrow",
       "firstRelease": "hollow-knight",
@@ -4790,13 +5126,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q29326164",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "team17",
@@ -4821,7 +5157,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q1384984",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -4963,6 +5299,7 @@
         "hell-let-loose",
         "hell-let-loose-vietnam",
         "hokko-life",
+        "hokko-spaces",
         "holstin",
         "honey-i-joined-a-cult",
         "interplanetary",
@@ -5044,14 +5381,14 @@
       ]
     },
     "statistics": {
-      "gameCount": 147,
+      "gameCount": 148,
       "developedCount": 60,
-      "publishedCount": 123,
-      "totalSteamReviews": 971759,
+      "publishedCount": 124,
+      "totalSteamReviews": 1053036,
       "averagePositivePercentage": 76,
-      "weightedPositivePercentage": 82.3,
+      "weightedPositivePercentage": 82.2,
       "mostReviewedGame": "wardogs",
-      "mostRecentRelease": "silver-pines",
+      "mostRecentRelease": "hokko-spaces",
       "firstRelease": "alien-breed",
       "technologyCount": 5,
       "engineCount": 5,
@@ -5067,13 +5404,13 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q1384984",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "thq",
@@ -5096,7 +5433,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q580866",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -5151,10 +5488,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q580866",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "tinybuild",
@@ -5170,7 +5507,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q21189808",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -5213,9 +5550,9 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 18664,
-      "averagePositivePercentage": 93.5,
-      "weightedPositivePercentage": 93.5,
+      "totalSteamReviews": 18744,
+      "averagePositivePercentage": 93.6,
+      "weightedPositivePercentage": 93.6,
       "mostReviewedGame": "clustertruck",
       "mostRecentRelease": "clustertruck",
       "firstRelease": "clustertruck",
@@ -5229,10 +5566,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q21189808",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "ubisoft",
@@ -5248,7 +5585,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q188273",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -5292,9 +5629,9 @@
       "gameCount": 1,
       "developedCount": 0,
       "publishedCount": 1,
-      "totalSteamReviews": 3047,
-      "averagePositivePercentage": 90,
-      "weightedPositivePercentage": 90,
+      "totalSteamReviews": 3130,
+      "averagePositivePercentage": 90.1,
+      "weightedPositivePercentage": 90.1,
       "mostReviewedGame": "the-rogue-prince-of-persia",
       "mostRecentRelease": "the-rogue-prince-of-persia",
       "firstRelease": "the-rogue-prince-of-persia",
@@ -5306,10 +5643,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q188273",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "veewo-games",
@@ -5357,7 +5694,7 @@
       "gameCount": 1,
       "developedCount": 1,
       "publishedCount": 1,
-      "totalSteamReviews": 23646,
+      "totalSteamReviews": 23658,
       "averagePositivePercentage": 85.8,
       "weightedPositivePercentage": 85.8,
       "mostReviewedGame": "neon-abyss",
@@ -5443,7 +5780,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q73801",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -5487,6 +5824,7 @@
         "minecraft-dungeons",
         "minecraft-dungeons-ii",
         "minecraft-earth",
+        "minecraft-education",
         "minecraft-java-edition",
         "minecraft-legends",
         "quantum-break",
@@ -5496,10 +5834,10 @@
     "statistics": {
       "gameCount": 11,
       "developedCount": 2,
-      "publishedCount": 10,
-      "totalSteamReviews": 65842,
-      "averagePositivePercentage": 74.2,
-      "weightedPositivePercentage": 82.1,
+      "publishedCount": 11,
+      "totalSteamReviews": 68121,
+      "averagePositivePercentage": 74.7,
+      "weightedPositivePercentage": 81.9,
       "mostReviewedGame": "quantum-break",
       "mostRecentRelease": "minecraft-dungeons-ii",
       "firstRelease": "worms-2007",
@@ -5514,10 +5852,10 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q73801",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   },
   {
     "id": "yacht-club-games",
@@ -5534,7 +5872,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q8046428",
-          "retrievedAt": "2026-10-31"
+          "retrievedAt": "2026-12-06"
         }
       },
       "custom": null
@@ -5557,7 +5895,8 @@
       "notes": null
     },
     "externalIds": {
-      "wikidata": "Q8046428"
+      "wikidata": "Q8046428",
+      "igdb": "yacht-club-games"
     },
     "logo": null,
     "classification": {
@@ -5570,8 +5909,10 @@
         "mina-the-hollower",
         "shovel-knight-dig",
         "shovel-knight-king-of-cards",
+        "shovel-knight-plague-of-shadows",
         "shovel-knight-pocket-dungeon",
         "shovel-knight-shovel-of-hope",
+        "shovel-knight-shovel-of-hope-dx",
         "shovel-knight-showdown",
         "shovel-knight-specter-of-torment",
         "shovel-knight-treasure-trove"
@@ -5581,20 +5922,22 @@
         "mina-the-hollower",
         "shovel-knight-dig",
         "shovel-knight-king-of-cards",
+        "shovel-knight-plague-of-shadows",
         "shovel-knight-pocket-dungeon",
         "shovel-knight-shovel-of-hope",
+        "shovel-knight-shovel-of-hope-dx",
         "shovel-knight-showdown",
         "shovel-knight-specter-of-torment",
         "shovel-knight-treasure-trove"
       ]
     },
     "statistics": {
-      "gameCount": 9,
-      "developedCount": 8,
-      "publishedCount": 9,
-      "totalSteamReviews": 30818,
-      "averagePositivePercentage": 89.1,
-      "weightedPositivePercentage": 91.9,
+      "gameCount": 11,
+      "developedCount": 10,
+      "publishedCount": 11,
+      "totalSteamReviews": 32661,
+      "averagePositivePercentage": 89.6,
+      "weightedPositivePercentage": 92.1,
       "mostReviewedGame": "shovel-knight-treasure-trove",
       "mostRecentRelease": "mina-the-hollower",
       "firstRelease": "shovel-knight-treasure-trove",
@@ -5609,12 +5952,12 @@
       {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q8046428",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       },
       {
         "type": "manual"
       }
     ],
-    "lastUpdated": "2026-10-31T10:57:14.138Z"
+    "lastUpdated": "2026-12-06T17:49:57.867Z"
   }
 ]

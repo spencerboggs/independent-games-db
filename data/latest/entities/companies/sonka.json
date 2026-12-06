@@ -1,20 +1,32 @@
 {
   "id": "sonka",
   "name": "Sonka",
-  "aliases": [],
+  "aliases": [
+    "Sonka Games"
+  ],
   "roles": [
     "developer"
   ],
   "description": {
-    "source": null,
+    "source": {
+      "text": "Polish video game developer",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q115182955",
+        "retrievedAt": "2026-12-06"
+      }
+    },
     "custom": null
   },
-  "website": null,
-  "socialLinks": {},
+  "website": "http://sonkagames.com/",
+  "socialLinks": {
+    "x": "https://x.com/sonkagames"
+  },
   "location": {
     "headquarters": null,
-    "country": null,
-    "countryName": null
+    "country": "PL",
+    "countryName": "Poland"
   },
   "founded": null,
   "foundedDate": null,
@@ -24,7 +36,10 @@
     "parentCompanyName": null,
     "notes": null
   },
-  "externalIds": {},
+  "externalIds": {
+    "wikidata": "Q115182955",
+    "igdb": "sonka"
+  },
   "logo": null,
   "classification": {
     "include": false,
@@ -51,6 +66,12 @@
     "engineCount": 0,
     "engines": []
   },
-  "sources": [],
-  "lastUpdated": "2026-09-30T09:34:48.857Z"
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q115182955",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

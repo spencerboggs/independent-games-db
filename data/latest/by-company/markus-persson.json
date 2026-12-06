@@ -11,7 +11,9 @@
         "markus-persson",
         "mojang"
       ],
-      "publishers": [],
+      "publishers": [
+        "mojang"
+      ],
       "platforms": [
         "java-virtual-machine",
         "linux",
@@ -22,6 +24,25 @@
         "science-fiction-video-game",
         "space-flight-simulation-game"
       ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "minecraft-pi-edition",
+      "title": "Minecraft: Pi Edition",
+      "type": "game",
+      "releaseDate": "2013-02-11",
+      "developers": [
+        "markus-persson",
+        "mojang"
+      ],
+      "publishers": [
+        "mojang"
+      ],
+      "platforms": [],
+      "genres": [],
       "engines": [],
       "steamAppId": null,
       "reviewCount": null,

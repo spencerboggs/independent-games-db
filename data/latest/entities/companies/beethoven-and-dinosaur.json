@@ -15,7 +15,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q108472693",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -36,7 +36,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q108472693"
+    "wikidata": "Q108472693",
+    "igdb": "beethoven-and-dinosaur"
   },
   "logo": null,
   "classification": {
@@ -55,9 +56,9 @@
     "gameCount": 2,
     "developedCount": 2,
     "publishedCount": 0,
-    "totalSteamReviews": 10866,
-    "averagePositivePercentage": 89.9,
-    "weightedPositivePercentage": 88.7,
+    "totalSteamReviews": 11830,
+    "averagePositivePercentage": 90.3,
+    "weightedPositivePercentage": 89.2,
     "mostReviewedGame": "mixtape",
     "mostRecentRelease": "mixtape",
     "firstRelease": "the-artful-escape",
@@ -69,8 +70,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q108472693",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

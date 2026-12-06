@@ -16,7 +16,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q7131061",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -41,7 +41,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q7131061"
+    "wikidata": "Q7131061",
+    "igdb": "panic"
   },
   "logo": null,
   "classification": {
@@ -62,25 +63,37 @@
       "battleship-godios",
       "big-walk",
       "blippo",
+      "boogie-loops",
+      "casual-birder",
       "crankins-time-travel-adventure",
       "crayons",
+      "demonquest-85",
       "despelote",
+      "echoic-memory",
       "executive-golf-dx",
       "firewatch",
       "flipper-lifter",
+      "forrest-byrnes-up-in-smoke",
       "herdling",
       "hyper-meteor",
       "inventory-hero",
       "lost-your-marbles",
       "mars-after-midnight",
       "nour-play-with-your-food",
+      "omaze",
       "oom",
+      "pick-pack-pup",
       "questy-chess",
+      "ratcheteer",
+      "ratcheteer-dx",
       "reel-steal",
       "robot-fishing",
       "sasquatchers",
+      "saturday-edition",
       "snak",
+      "spellcorked",
       "star-sled",
+      "taria-and-como",
       "thank-goodness-youre-here",
       "time-flies",
       "untitled-goose-game",
@@ -90,12 +103,12 @@
     ]
   },
   "statistics": {
-    "gameCount": 30,
+    "gameCount": 42,
     "developedCount": 4,
-    "publishedCount": 30,
-    "totalSteamReviews": 185253,
+    "publishedCount": 42,
+    "totalSteamReviews": 203269,
     "averagePositivePercentage": 91.6,
-    "weightedPositivePercentage": 93,
+    "weightedPositivePercentage": 93.1,
     "mostReviewedGame": "firewatch",
     "mostRecentRelease": "big-walk",
     "firstRelease": "firewatch",
@@ -109,11 +122,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q7131061",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

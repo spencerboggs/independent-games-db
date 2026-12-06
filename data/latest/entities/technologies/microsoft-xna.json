@@ -25,24 +25,29 @@
   "statistics": {
     "gameCount": 2,
     "companyCount": 3,
-    "totalSteamReviews": 39128,
+    "totalSteamReviews": 39172,
     "mostReviewedGames": [
       {
         "id": "bastion",
         "title": "Bastion",
-        "value": 38239
+        "value": 38277
       },
       {
         "id": "serious-sam-double-d-xxl",
         "title": "Serious Sam Double D XXL",
-        "value": 889
+        "value": 895
       }
     ],
     "mostPlayedGames": [
       {
         "id": "bastion",
         "title": "Bastion",
-        "value": 16
+        "value": 34
+      },
+      {
+        "id": "serious-sam-double-d-xxl",
+        "title": "Serious Sam Double D XXL",
+        "value": 1
       }
     ],
     "gamesByReleaseYear": {

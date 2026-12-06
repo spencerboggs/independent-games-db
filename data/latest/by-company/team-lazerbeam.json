@@ -1,0 +1,31 @@
+{
+  "id": "team-lazerbeam",
+  "name": "Team Lazerbeam",
+  "developed": [
+    {
+      "id": "shroom-and-gloom",
+      "title": "Shroom and Gloom",
+      "type": "game",
+      "releaseDate": "2026-09-10",
+      "developers": [
+        "team-lazerbeam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "roguelike-deck-building-game"
+      ],
+      "engines": [],
+      "steamAppId": "3271280",
+      "reviewCount": 2656,
+      "positivePercentage": 94.3
+    }
+  ],
+  "published": []
+}

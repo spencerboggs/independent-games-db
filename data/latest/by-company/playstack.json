@@ -4,6 +4,33 @@
   "developed": [],
   "published": [
     {
+      "id": "abiotic-factor",
+      "title": "Abiotic Factor",
+      "type": "game",
+      "releaseDate": "2025-07-22",
+      "developers": [
+        "deep-field-games"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure",
+        "first-person-shooter",
+        "rpg",
+        "simulation",
+        "survival"
+      ],
+      "engines": [],
+      "steamAppId": "427410",
+      "reviewCount": 62285,
+      "positivePercentage": 95.8
+    },
+    {
       "id": "about-fishing",
       "title": "About Fishing",
       "type": "game",
@@ -28,6 +55,32 @@
       "steamAppId": "3856530",
       "reviewCount": null,
       "positivePercentage": null
+    },
+    {
+      "id": "ak-xolotl-together",
+      "title": "AK-xolotl: Together",
+      "type": "game",
+      "releaseDate": "2023-09-14",
+      "developers": [
+        "2awesome-studio"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "macos",
+        "playstation-4",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "bullet-hell",
+        "roguelike"
+      ],
+      "engines": [],
+      "steamAppId": "1479140",
+      "reviewCount": 1548,
+      "positivePercentage": 74.8
     },
     {
       "id": "balatro",
@@ -62,7 +115,7 @@
         "love2d"
       ],
       "steamAppId": "2379780",
-      "reviewCount": 200756,
+      "reviewCount": 202507,
       "positivePercentage": 97.8
     },
     {
@@ -132,8 +185,31 @@
       ],
       "engines": [],
       "steamAppId": "1075400",
-      "reviewCount": 284,
-      "positivePercentage": 63.7
+      "reviewCount": 283,
+      "positivePercentage": 63.6
+    },
+    {
+      "id": "lorn-vale",
+      "title": "Lorn Vale",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "gritty-games"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "engines": [],
+      "steamAppId": "2869850",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "mortal-shell",
@@ -161,8 +237,8 @@
         "unreal-engine"
       ],
       "steamAppId": "1110910",
-      "reviewCount": 12129,
-      "positivePercentage": 67.3
+      "reviewCount": 12201,
+      "positivePercentage": 67.2
     },
     {
       "id": "mortal-shell-enhanced-edition",
@@ -214,8 +290,31 @@
       ],
       "engines": [],
       "steamAppId": "2584270",
-      "reviewCount": 22486,
-      "positivePercentage": 79.4
+      "reviewCount": 24779,
+      "positivePercentage": 80.5
+    },
+    {
+      "id": "mortal-shell-the-virtuous-cycle",
+      "title": "Mortal Shell: The Virtuous Cycle",
+      "type": "dlc",
+      "releaseDate": "2021-08-18",
+      "developers": [
+        "cold-symmetry"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "engines": [],
+      "steamAppId": "1672210",
+      "reviewCount": 189,
+      "positivePercentage": 55.6
     },
     {
       "id": "one-move-away",
@@ -241,8 +340,8 @@
       ],
       "engines": [],
       "steamAppId": "3172440",
-      "reviewCount": 82,
-      "positivePercentage": 73.2
+      "reviewCount": 85,
+      "positivePercentage": 74.1
     },
     {
       "id": "raccoin-coin-pusher-roguelike",
@@ -265,10 +364,12 @@
         "simulation",
         "strategy"
       ],
-      "engines": [],
+      "engines": [
+        "unity"
+      ],
       "steamAppId": "3784030",
-      "reviewCount": 4787,
-      "positivePercentage": 82.3
+      "reviewCount": 5972,
+      "positivePercentage": 85.1
     },
     {
       "id": "rise-of-the-slime",
@@ -321,8 +422,8 @@
       ],
       "engines": [],
       "steamAppId": "3469910",
-      "reviewCount": 197,
-      "positivePercentage": 50.3
+      "reviewCount": 257,
+      "positivePercentage": 52.5
     },
     {
       "id": "super-dodgeball-beats",
@@ -379,7 +480,7 @@
         "godot"
       ],
       "steamAppId": "1677770",
-      "reviewCount": 11153,
+      "reviewCount": 11258,
       "positivePercentage": 97.7
     },
     {
@@ -408,8 +509,8 @@
       ],
       "engines": [],
       "steamAppId": "1730590",
-      "reviewCount": 4504,
-      "positivePercentage": 89
+      "reviewCount": 4562,
+      "positivePercentage": 88.9
     },
     {
       "id": "the-last-faith",
@@ -439,7 +540,7 @@
         "unity"
       ],
       "steamAppId": "1274600",
-      "reviewCount": 5758,
+      "reviewCount": 5837,
       "positivePercentage": 84.6
     },
     {
@@ -472,8 +573,8 @@
         "godot"
       ],
       "steamAppId": "2716400",
-      "reviewCount": 4212,
-      "positivePercentage": 92.4
+      "reviewCount": 4260,
+      "positivePercentage": 92.3
     },
     {
       "id": "unbeatable",
@@ -497,14 +598,14 @@
       ],
       "engines": [],
       "steamAppId": "2240620",
-      "reviewCount": 8022,
-      "positivePercentage": 92.4
+      "reviewCount": 9366,
+      "positivePercentage": 93.4
     },
     {
       "id": "void-breaker",
       "title": "VOID/BREAKER",
       "type": "game",
-      "releaseDate": "2025-08-19",
+      "releaseDate": "2026-11-04",
       "developers": [
         "stubby-games"
       ],
@@ -519,15 +620,12 @@
       "genres": [
         "action",
         "adventure",
-        "first-person-shooter",
-        "rpg",
-        "simulation",
-        "sports"
+        "first-person-shooter"
       ],
       "engines": [],
       "steamAppId": "2615540",
-      "reviewCount": 2796,
-      "positivePercentage": 91.7
+      "reviewCount": 3821,
+      "positivePercentage": 90.9
     }
   ]
 }

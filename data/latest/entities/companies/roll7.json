@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q28803110",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -33,7 +33,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q28803110"
+    "wikidata": "Q28803110",
+    "igdb": "roll7"
   },
   "logo": null,
   "classification": {
@@ -53,7 +54,7 @@
     "gameCount": 3,
     "developedCount": 3,
     "publishedCount": 0,
-    "totalSteamReviews": 3528,
+    "totalSteamReviews": 3533,
     "averagePositivePercentage": 83.2,
     "weightedPositivePercentage": 84.4,
     "mostReviewedGame": "not-a-hero",
@@ -67,8 +68,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q28803110",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

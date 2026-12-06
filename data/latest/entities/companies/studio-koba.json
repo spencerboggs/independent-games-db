@@ -28,7 +28,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q88008773"
+    "wikidata": "Q88008773",
+    "igdb": "studio-koba"
   },
   "logo": null,
   "classification": {
@@ -46,9 +47,9 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 1860,
-    "averagePositivePercentage": 77.7,
-    "weightedPositivePercentage": 77.7,
+    "totalSteamReviews": 1867,
+    "averagePositivePercentage": 77.8,
+    "weightedPositivePercentage": 77.8,
     "mostReviewedGame": "narita-boy",
     "mostRecentRelease": "narita-boy",
     "firstRelease": "narita-boy",
@@ -62,8 +63,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q88008773",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

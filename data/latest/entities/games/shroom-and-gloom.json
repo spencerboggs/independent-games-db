@@ -1,0 +1,198 @@
+{
+  "id": "shroom-and-gloom",
+  "title": "Shroom and Gloom",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": "2026-09-10",
+  "releaseDatePrecision": "day",
+  "releaseStatus": "early-access",
+  "developers": [
+    "team-lazerbeam"
+  ],
+  "publishers": [
+    "devolver-digital"
+  ],
+  "descriptions": {
+    "source": {
+      "text": "Gather and grow cards in Shroom & Gloom, a moody first-person, roguelike double-deckbuilder bursting with fungal foes and mountains of mega-combos!",
+      "license": "third-party",
+      "source": {
+        "type": "steam",
+        "url": "https://store.steampowered.com/app/3271280/",
+        "retrievedAt": "2026-12-06"
+      }
+    },
+    "custom": null
+  },
+  "genres": [
+    "adventure",
+    "roguelike-deck-building-game"
+  ],
+  "tags": [],
+  "features": [
+    "family-sharing",
+    "single-player",
+    "steam-achievements",
+    "steam-cloud"
+  ],
+  "platforms": [
+    "macos",
+    "windows"
+  ],
+  "supportedLanguages": [
+    "English",
+    "Simplified Chinese"
+  ],
+  "externalIds": {
+    "wikidata": "Q130723530",
+    "igdb": "shroom-and-gloom--1",
+    "steam": "3271280"
+  },
+  "links": {
+    "official": "https://www.devolverdigital.com/games/shroom-and-gloom",
+    "steam": "https://store.steampowered.com/app/3271280/",
+    "wikidata": "https://www.wikidata.org/wiki/Q130723530"
+  },
+  "media": {
+    "header": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/0b105208662f52e5f6282d0f3beb2bec5a90c3da/header.jpg",
+      "type": "header",
+      "source": "steam",
+      "retrievedAt": "2026-12-06",
+      "rights": "reference-only"
+    },
+    "capsule": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/7644c158121c6fdb0bc3040febb616d495c2ce17/capsule_231x87.jpg",
+      "type": "capsule",
+      "source": "steam",
+      "retrievedAt": "2026-12-06",
+      "rights": "reference-only"
+    },
+    "background": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/7524b737cdb40869fbf60034828d8df70c4bfd54/page_bg_raw.jpg",
+      "type": "background",
+      "source": "steam",
+      "retrievedAt": "2026-12-06",
+      "rights": "reference-only"
+    },
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/d35c20da471d04844aa8562b0008e919426c95aa/ss_d35c20da471d04844aa8562b0008e919426c95aa.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/2f7d76d520d6e66f65f8ba0a753a5fa232e6b7d3/ss_2f7d76d520d6e66f65f8ba0a753a5fa232e6b7d3.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/6ba8fd698afe137874df2ccc6e3c898164d7fa53/ss_6ba8fd698afe137874df2ccc6e3c898164d7fa53.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/225be3328c011baa4de48f40e601b2b08196d30e/ss_225be3328c011baa4de48f40e601b2b08196d30e.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/3fa3d0c9194a61602f7c6070694e53352539c83b/ss_3fa3d0c9194a61602f7c6070694e53352539c83b.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/2ba13c8ddf4f6c809d5ff8c8317eec33ba53bf5f/ss_2ba13c8ddf4f6c809d5ff8c8317eec33ba53bf5f.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/a2e1dc11c99e2d02a6e75834c553e62da3b02396/ss_a2e1dc11c99e2d02a6e75834c553e62da3b02396.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/3ba43aa5f0d10ce84d4f48149c001bf28f9fe238/ss_3ba43aa5f0d10ce84d4f48149c001bf28f9fe238.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/0c7f9c0e12beaa98816047e500da681e317c1bc7/ss_0c7f9c0e12beaa98816047e500da681e317c1bc7.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/b2718bf8a3a73a7661029cc95be207366b6e57b7/ss_b2718bf8a3a73a7661029cc95be207366b6e57b7.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      }
+    ]
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": {
+      "reviewCount": 2656,
+      "positiveCount": 2505,
+      "negativeCount": 151,
+      "positivePercentage": 94.3,
+      "negativePercentage": 5.7,
+      "reviewScoreDescription": "Very Positive",
+      "currentPlayers": 316,
+      "retrievedAt": "2026-12-06"
+    },
+    "reviewVelocity": {
+      "method": "lifetime-average",
+      "reviewsPerDay": 30.27,
+      "reviewsPerMonth": 921.4,
+      "windowDays": 88,
+      "recentReviewGrowth": null,
+      "observations": 1
+    }
+  },
+  "sources": [
+    {
+      "type": "steam",
+      "url": "https://store.steampowered.com/app/3271280/",
+      "retrievedAt": "2026-12-06"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q130723530",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
+}

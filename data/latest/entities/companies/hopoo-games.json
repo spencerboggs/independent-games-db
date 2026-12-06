@@ -15,7 +15,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q33111933",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -38,7 +38,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q33111933"
+    "wikidata": "Q33111933",
+    "igdb": "hopoo-games"
   },
   "logo": null,
   "classification": {
@@ -50,6 +51,7 @@
     "developed": [
       "deadbolt",
       "risk-of-rain-2",
+      "risk-of-rain-2-survivors-of-the-void",
       "risk-of-rain-2013",
       "risk-of-rain-returns"
     ],
@@ -58,12 +60,12 @@
     ]
   },
   "statistics": {
-    "gameCount": 4,
-    "developedCount": 4,
+    "gameCount": 5,
+    "developedCount": 5,
     "publishedCount": 1,
-    "totalSteamReviews": 420781,
-    "averagePositivePercentage": 93.2,
-    "weightedPositivePercentage": 93.6,
+    "totalSteamReviews": 428756,
+    "averagePositivePercentage": 92.2,
+    "weightedPositivePercentage": 93.5,
     "mostReviewedGame": "risk-of-rain-2",
     "mostRecentRelease": "risk-of-rain-returns",
     "firstRelease": "risk-of-rain-2013",
@@ -78,11 +80,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q33111933",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

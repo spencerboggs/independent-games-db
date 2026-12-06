@@ -15,7 +15,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q15070335",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -49,6 +49,7 @@
   },
   "games": {
     "developed": [
+      "devolverland-expo",
       "shadow-warrior-2",
       "shadow-warrior-3-definitive-edition",
       "trek-to-yomi"
@@ -56,12 +57,12 @@
     "published": []
   },
   "statistics": {
-    "gameCount": 3,
-    "developedCount": 3,
+    "gameCount": 4,
+    "developedCount": 4,
     "publishedCount": 0,
-    "totalSteamReviews": 37138,
-    "averagePositivePercentage": 75.7,
-    "weightedPositivePercentage": 82.9,
+    "totalSteamReviews": 42958,
+    "averagePositivePercentage": 79.1,
+    "weightedPositivePercentage": 83.7,
     "mostReviewedGame": "shadow-warrior-2",
     "mostRecentRelease": "trek-to-yomi",
     "firstRelease": "shadow-warrior-2",
@@ -75,8 +76,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q15070335",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

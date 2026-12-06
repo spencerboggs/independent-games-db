@@ -1,0 +1,81 @@
+{
+  "id": "good-shepherd-entertainment",
+  "name": "Good Shepherd Entertainment",
+  "aliases": [
+    "Gambitious BV",
+    "Gambitious Digital Entertainment"
+  ],
+  "roles": [
+    "publisher"
+  ],
+  "description": {
+    "source": {
+      "text": "Dutch video game publisher",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5519649",
+        "retrievedAt": "2026-12-06"
+      }
+    },
+    "custom": null
+  },
+  "website": "https://goodshepherd.games/en/",
+  "socialLinks": {
+    "x": "https://x.com/goodshepherdent",
+    "youtube": "https://www.youtube.com/channel/UCiGN1qxWu3rTmQltBbWMesw"
+  },
+  "location": {
+    "headquarters": "Amsterdam",
+    "country": null,
+    "countryName": "Netherlands"
+  },
+  "founded": 2011,
+  "foundedDate": "2011",
+  "ownership": {
+    "status": "unknown",
+    "parentCompany": null,
+    "parentCompanyName": null,
+    "notes": null
+  },
+  "externalIds": {
+    "wikidata": "Q5519649",
+    "igdb": "good-shepherd-entertainment"
+  },
+  "logo": null,
+  "classification": {
+    "include": false,
+    "category": "unclassified",
+    "notes": ""
+  },
+  "games": {
+    "developed": [],
+    "published": [
+      "breach-and-clear-deadline-rebirth-2016"
+    ]
+  },
+  "statistics": {
+    "gameCount": 1,
+    "developedCount": 0,
+    "publishedCount": 1,
+    "totalSteamReviews": 892,
+    "averagePositivePercentage": 54.1,
+    "weightedPositivePercentage": 54.1,
+    "mostReviewedGame": "breach-and-clear-deadline-rebirth-2016",
+    "mostRecentRelease": "breach-and-clear-deadline-rebirth-2016",
+    "firstRelease": "breach-and-clear-deadline-rebirth-2016",
+    "technologyCount": 1,
+    "engineCount": 1,
+    "engines": [
+      "unity"
+    ]
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5519649",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
+}

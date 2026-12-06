@@ -15,7 +15,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q111152464",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -38,7 +38,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q111152464"
+    "wikidata": "Q111152464",
+    "igdb": "glee-cheese-studio"
   },
   "logo": null,
   "classification": {
@@ -56,7 +57,7 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 1218,
+    "totalSteamReviews": 1220,
     "averagePositivePercentage": 70.4,
     "weightedPositivePercentage": 70.4,
     "mostReviewedGame": "headbangers-rhythm-royale",
@@ -70,8 +71,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q111152464",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

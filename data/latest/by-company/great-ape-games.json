@@ -1,0 +1,30 @@
+{
+  "id": "great-ape-games",
+  "name": "Great Ape Games",
+  "developed": [
+    {
+      "id": "the-lost-wild",
+      "title": "The Lost Wild",
+      "type": "game",
+      "releaseDate": "2027",
+      "developers": [
+        "great-ape-games"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "playstation-5",
+        "windows"
+      ],
+      "genres": [
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "1952620",
+      "reviewCount": null,
+      "positivePercentage": null
+    }
+  ],
+  "published": []
+}

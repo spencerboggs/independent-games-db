@@ -1,0 +1,30 @@
+{
+  "id": "gritty-games",
+  "name": "Gritty Games",
+  "developed": [
+    {
+      "id": "lorn-vale",
+      "title": "Lorn Vale",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "gritty-games"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "rpg"
+      ],
+      "engines": [],
+      "steamAppId": "2869850",
+      "reviewCount": null,
+      "positivePercentage": null
+    }
+  ],
+  "published": []
+}
