@@ -1,0 +1,34 @@
+{
+  "id": "furcula",
+  "name": "Furcula",
+  "developed": [
+    {
+      "id": "morsels",
+      "title": "Morsels",
+      "type": "game",
+      "releaseDate": "2025-11-18",
+      "developers": [
+        "furcula"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "macos",
+        "nintendo-switch",
+        "playstation-5",
+        "windows",
+        "xbox-series"
+      ],
+      "genres": [
+        "action",
+        "action-roguelike"
+      ],
+      "engines": [],
+      "steamAppId": "1719040",
+      "reviewCount": 619,
+      "positivePercentage": 75.8
+    }
+  ],
+  "published": []
+}

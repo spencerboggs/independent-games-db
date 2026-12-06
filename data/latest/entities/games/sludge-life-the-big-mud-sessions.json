@@ -1,0 +1,170 @@
+{
+  "id": "sludge-life-the-big-mud-sessions",
+  "title": "SLUDGE LIFE: The BIG MUD Sessions",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": "2023-08-02",
+  "releaseDatePrecision": "day",
+  "releaseStatus": "released",
+  "developers": [
+    "doseone",
+    "terri-vellmann"
+  ],
+  "publishers": [
+    "devolver-digital"
+  ],
+  "descriptions": {
+    "source": {
+      "text": "Munch down a bite-sized SLUDGE LIFE experience in this free self-contained interlude.",
+      "license": "third-party",
+      "source": {
+        "type": "steam",
+        "url": "https://store.steampowered.com/app/2494930/",
+        "retrievedAt": "2026-12-06"
+      }
+    },
+    "custom": null
+  },
+  "genres": [
+    "adventure",
+    "adventure-video-game"
+  ],
+  "tags": [],
+  "features": [
+    "family-sharing",
+    "full-controller-support",
+    "single-player",
+    "steam-achievements",
+    "steam-cloud"
+  ],
+  "platforms": [
+    "windows"
+  ],
+  "supportedLanguages": [
+    "English"
+  ],
+  "externalIds": {
+    "wikidata": "Q131006847",
+    "igdb": "sludge-life-the-big-mud-sessions",
+    "steam": "2494930"
+  },
+  "links": {
+    "official": "https://shopsludgelife.com/",
+    "steam": "https://store.steampowered.com/app/2494930/",
+    "wikidata": "https://www.wikidata.org/wiki/Q131006847"
+  },
+  "media": {
+    "header": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494930/header.jpg",
+      "type": "header",
+      "source": "steam",
+      "retrievedAt": "2026-12-06",
+      "rights": "reference-only"
+    },
+    "capsule": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494930/capsule_231x87.jpg",
+      "type": "capsule",
+      "source": "steam",
+      "retrievedAt": "2026-12-06",
+      "rights": "reference-only"
+    },
+    "background": {
+      "url": "https://store.akamai.steamstatic.com/images/storepagebackground/app/2494930",
+      "type": "background",
+      "source": "steam",
+      "retrievedAt": "2026-12-06",
+      "rights": "reference-only"
+    },
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494930/ss_56bde5b216895719454f7db48cb41eabfb8a7d9b.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494930/ss_2b24cc2d1a3714613a5d5e5efd0b539956a14e11.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494930/ss_45c479fb274b6e66daafc8e244ad1b3aa2c48bd4.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494930/ss_2a1a7ea453394ef22a7feb99597cd5bd5d0e5193.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494930/ss_f4b46f06810086a56fa7afafde5475708a868706.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2494930/ss_7811cc4ac2eec09f8cf1fc41277b3e41a875334c.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      }
+    ]
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": {
+      "reviewCount": 458,
+      "positiveCount": 444,
+      "negativeCount": 14,
+      "positivePercentage": 96.9,
+      "negativePercentage": 3.1,
+      "reviewScoreDescription": "Very Positive",
+      "currentPlayers": 0,
+      "retrievedAt": "2026-12-06"
+    },
+    "reviewVelocity": {
+      "method": "lifetime-average",
+      "reviewsPerDay": 0.37,
+      "reviewsPerMonth": 11.4,
+      "windowDays": 1223,
+      "recentReviewGrowth": null,
+      "observations": 1
+    }
+  },
+  "sources": [
+    {
+      "type": "steam",
+      "url": "https://store.steampowered.com/app/2494930/",
+      "retrievedAt": "2026-12-06"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q131006847",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
+}

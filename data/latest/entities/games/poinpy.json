@@ -1,0 +1,68 @@
+{
+  "id": "poinpy",
+  "title": "Poinpy",
+  "alternateTitles": [
+    "NETFLIX Poinpy"
+  ],
+  "type": "game",
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "releaseStatus": "unknown",
+  "developers": [],
+  "publishers": [
+    "devolver-digital"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": null
+  },
+  "genres": [
+    "vertical-platformer"
+  ],
+  "tags": [],
+  "features": [],
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "supportedLanguages": [],
+  "externalIds": {
+    "wikidata": "Q115915308",
+    "igdb": "poinpy"
+  },
+  "links": {
+    "wikidata": "https://www.wikidata.org/wiki/Q115915308"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q115915308",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
+}

@@ -32,8 +32,8 @@
       ],
       "engines": [],
       "steamAppId": "1796470",
-      "reviewCount": 14551,
-      "positivePercentage": 92.1
+      "reviewCount": 14871,
+      "positivePercentage": 92.2
     },
     {
       "id": "peak",
@@ -48,7 +48,10 @@
         "evil-landfall"
       ],
       "platforms": [
-        "windows"
+        "nintendo-switch-2",
+        "playstation-5",
+        "windows",
+        "xbox-series"
       ],
       "genres": [
         "action",
@@ -59,8 +62,8 @@
         "unity"
       ],
       "steamAppId": "3527290",
-      "reviewCount": 383424,
-      "positivePercentage": 94.4
+      "reviewCount": 395874,
+      "positivePercentage": 94.5
     }
   ]
 }

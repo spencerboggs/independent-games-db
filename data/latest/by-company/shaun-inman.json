@@ -1,0 +1,33 @@
+{
+  "id": "shaun-inman",
+  "name": "Shaun Inman",
+  "developed": [
+    {
+      "id": "ratcheteer-dx",
+      "title": "Ratcheteer DX",
+      "type": "game",
+      "releaseDate": "2026-03-05",
+      "developers": [
+        "shaun-inman"
+      ],
+      "publishers": [
+        "panic"
+      ],
+      "platforms": [
+        "macos",
+        "nintendo-switch",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "3166150",
+      "reviewCount": 40,
+      "positivePercentage": 92.5
+    }
+  ],
+  "published": []
+}

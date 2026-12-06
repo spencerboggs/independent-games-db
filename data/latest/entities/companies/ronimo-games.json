@@ -1,0 +1,78 @@
+{
+  "id": "ronimo-games",
+  "name": "Ronimo Games",
+  "aliases": [
+    "Banana Games",
+    "Ronimo Games BV"
+  ],
+  "roles": [
+    "developer"
+  ],
+  "description": {
+    "source": {
+      "text": "video game development company formed from the members of a student team called Banana Games",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q7365709",
+        "retrievedAt": "2026-12-06"
+      }
+    },
+    "custom": null
+  },
+  "website": "http://www.ronimo-games.com",
+  "socialLinks": {
+    "x": "https://x.com/RonimoGames"
+  },
+  "location": {
+    "headquarters": "Utrecht",
+    "country": null,
+    "countryName": "Netherlands"
+  },
+  "founded": 2007,
+  "foundedDate": "2007",
+  "ownership": {
+    "status": "unknown",
+    "parentCompany": null,
+    "parentCompanyName": null,
+    "notes": null
+  },
+  "externalIds": {
+    "wikidata": "Q7365709",
+    "igdb": "ronimo-games"
+  },
+  "logo": null,
+  "classification": {
+    "include": false,
+    "category": "unclassified",
+    "notes": ""
+  },
+  "games": {
+    "developed": [
+      "blightbound"
+    ],
+    "published": []
+  },
+  "statistics": {
+    "gameCount": 1,
+    "developedCount": 1,
+    "publishedCount": 0,
+    "totalSteamReviews": 1265,
+    "averagePositivePercentage": 63.2,
+    "weightedPositivePercentage": 63.2,
+    "mostReviewedGame": "blightbound",
+    "mostRecentRelease": "blightbound",
+    "firstRelease": "blightbound",
+    "technologyCount": 0,
+    "engineCount": 0,
+    "engines": []
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7365709",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
+}

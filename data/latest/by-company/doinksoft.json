@@ -25,8 +25,8 @@
       ],
       "engines": [],
       "steamAppId": "2912550",
-      "reviewCount": 162,
-      "positivePercentage": 60.5
+      "reviewCount": 164,
+      "positivePercentage": 61
     },
     {
       "id": "devolver-bootleg",
@@ -54,8 +54,8 @@
       ],
       "engines": [],
       "steamAppId": "1066260",
-      "reviewCount": 1178,
-      "positivePercentage": 88.5
+      "reviewCount": 1180,
+      "positivePercentage": 88.4
     },
     {
       "id": "gato-roboto",
@@ -81,7 +81,7 @@
         "gamemaker"
       ],
       "steamAppId": "916730",
-      "reviewCount": 5306,
+      "reviewCount": 5360,
       "positivePercentage": 94.3
     },
     {
@@ -107,8 +107,31 @@
       ],
       "engines": [],
       "steamAppId": "1580180",
-      "reviewCount": 1073,
+      "reviewCount": 1088,
       "positivePercentage": 85.3
+    },
+    {
+      "id": "volvys-adventure-reslimed",
+      "title": "Volvy’s Adventure: Reslimed",
+      "type": "game",
+      "releaseDate": "2026-11-19",
+      "developers": [
+        "doinksoft"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "4523120",
+      "reviewCount": 359,
+      "positivePercentage": 95.3
     }
   ],
   "published": []

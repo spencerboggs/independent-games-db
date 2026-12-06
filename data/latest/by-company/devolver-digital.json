@@ -47,8 +47,8 @@
       ],
       "engines": [],
       "steamAppId": "229810",
-      "reviewCount": 492,
-      "positivePercentage": 62
+      "reviewCount": 493,
+      "positivePercentage": 62.1
     },
     {
       "id": "absolver",
@@ -75,8 +75,34 @@
         "unreal-engine"
       ],
       "steamAppId": "473690",
-      "reviewCount": 14843,
+      "reviewCount": 14862,
       "positivePercentage": 72.6
+    },
+    {
+      "id": "all-army-attack",
+      "title": "All Army Attack",
+      "type": "game",
+      "releaseDate": "2027",
+      "developers": [
+        "blacklight-interactive"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "auto-battler",
+        "casual",
+        "roguelite",
+        "strategy"
+      ],
+      "engines": [],
+      "steamAppId": "4128840",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "anger-foot",
@@ -100,7 +126,7 @@
       ],
       "engines": [],
       "steamAppId": "1978590",
-      "reviewCount": 4215,
+      "reviewCount": 4292,
       "positivePercentage": 92.7
     },
     {
@@ -129,7 +155,7 @@
         "unity"
       ],
       "steamAppId": "447150",
-      "reviewCount": 4153,
+      "reviewCount": 4182,
       "positivePercentage": 94.8
     },
     {
@@ -157,8 +183,8 @@
       ],
       "engines": [],
       "steamAppId": "1281040",
-      "reviewCount": 2741,
-      "positivePercentage": 90
+      "reviewCount": 2787,
+      "positivePercentage": 90.1
     },
     {
       "id": "ball-x-pit",
@@ -189,8 +215,8 @@
         "unity"
       ],
       "steamAppId": "2062430",
-      "reviewCount": 27813,
-      "positivePercentage": 95.2
+      "reviewCount": 28654,
+      "positivePercentage": 95.1
     },
     {
       "id": "bleak-sword-dx",
@@ -215,8 +241,32 @@
       ],
       "engines": [],
       "steamAppId": "2193050",
-      "reviewCount": 714,
-      "positivePercentage": 77.6
+      "reviewCount": 718,
+      "positivePercentage": 77.3
+    },
+    {
+      "id": "blightbound",
+      "title": "Blightbound",
+      "type": "game",
+      "releaseDate": "2021-07-27",
+      "developers": [
+        "ronimo-games"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure",
+        "rpg"
+      ],
+      "engines": [],
+      "steamAppId": "1263070",
+      "reviewCount": 1265,
+      "positivePercentage": 63.2
     },
     {
       "id": "blockhood",
@@ -243,7 +293,7 @@
       ],
       "steamAppId": "416210",
       "reviewCount": 1257,
-      "positivePercentage": 74.3
+      "positivePercentage": 74.4
     },
     {
       "id": "boomerang-x",
@@ -267,8 +317,64 @@
         "unity"
       ],
       "steamAppId": "1170060",
-      "reviewCount": 1388,
+      "reviewCount": 1395,
       "positivePercentage": 95.2
+    },
+    {
+      "id": "botsu",
+      "title": "BOTSU",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "casual-game",
+        "simulation",
+        "sports-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "885160",
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "breach-and-clear-deadline-rebirth-2016",
+      "title": "Breach & Clear: Deadline Rebirth (2016)",
+      "type": "game",
+      "releaseDate": "2015-07-20",
+      "developers": [
+        "gun-media",
+        "mighty-rabbit-studios"
+      ],
+      "publishers": [
+        "devolver-digital",
+        "good-shepherd-entertainment"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "playstation-4",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-rpg",
+        "post-apocalyptic-video-game",
+        "rpg",
+        "strategy"
+      ],
+      "engines": [
+        "unity"
+      ],
+      "steamAppId": "310890",
+      "reviewCount": 892,
+      "positivePercentage": 54.1
     },
     {
       "id": "broforce",
@@ -299,7 +405,7 @@
         "unity"
       ],
       "steamAppId": "274190",
-      "reviewCount": 61149,
+      "reviewCount": 61258,
       "positivePercentage": 96.9
     },
     {
@@ -327,8 +433,8 @@
       ],
       "engines": [],
       "steamAppId": "1371720",
-      "reviewCount": 3289,
-      "positivePercentage": 90
+      "reviewCount": 3321,
+      "positivePercentage": 89.9
     },
     {
       "id": "carrion",
@@ -360,7 +466,7 @@
         "monogame"
       ],
       "steamAppId": "953490",
-      "reviewCount": 36450,
+      "reviewCount": 36842,
       "positivePercentage": 94.4
     },
     {
@@ -385,8 +491,8 @@
       ],
       "engines": [],
       "steamAppId": "1309950",
-      "reviewCount": 2348,
-      "positivePercentage": 93
+      "reviewCount": 2385,
+      "positivePercentage": 92.8
     },
     {
       "id": "cosmic-dj",
@@ -437,8 +543,8 @@
       ],
       "engines": [],
       "steamAppId": "2657480",
-      "reviewCount": 77,
-      "positivePercentage": 90.9
+      "reviewCount": 79,
+      "positivePercentage": 91.1
     },
     {
       "id": "crossing-souls",
@@ -467,8 +573,8 @@
         "unity"
       ],
       "steamAppId": "331690",
-      "reviewCount": 1556,
-      "positivePercentage": 78.7
+      "reviewCount": 1558,
+      "positivePercentage": 78.8
     },
     {
       "id": "cult-of-the-lamb",
@@ -504,7 +610,7 @@
         "unity"
       ],
       "steamAppId": "1313140",
-      "reviewCount": 131185,
+      "reviewCount": 133520,
       "positivePercentage": 95.9
     },
     {
@@ -529,7 +635,7 @@
       ],
       "engines": [],
       "steamAppId": "3840050",
-      "reviewCount": 1375,
+      "reviewCount": 1393,
       "positivePercentage": 93.2
     },
     {
@@ -555,8 +661,8 @@
       ],
       "engines": [],
       "steamAppId": "2912550",
-      "reviewCount": 162,
-      "positivePercentage": 60.5
+      "reviewCount": 164,
+      "positivePercentage": 61
     },
     {
       "id": "deaths-door",
@@ -587,7 +693,7 @@
         "unity"
       ],
       "steamAppId": "894020",
-      "reviewCount": 23444,
+      "reviewCount": 23979,
       "positivePercentage": 92.9
     },
     {
@@ -616,8 +722,33 @@
       ],
       "engines": [],
       "steamAppId": "1066260",
-      "reviewCount": 1178,
-      "positivePercentage": 88.5
+      "reviewCount": 1180,
+      "positivePercentage": 88.4
+    },
+    {
+      "id": "devolverland-expo",
+      "title": "Devolverland Expo",
+      "type": "game",
+      "releaseDate": "2020-07-11",
+      "developers": [
+        "flying-wild-hog"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "1283220",
+      "reviewCount": 5732,
+      "positivePercentage": 89.3
     },
     {
       "id": "disc-room",
@@ -651,8 +782,8 @@
         "unity"
       ],
       "steamAppId": "1229580",
-      "reviewCount": 1185,
-      "positivePercentage": 92.7
+      "reviewCount": 1204,
+      "positivePercentage": 92.9
     },
     {
       "id": "downwell",
@@ -684,7 +815,7 @@
         "gamemaker"
       ],
       "steamAppId": "360740",
-      "reviewCount": 8677,
+      "reviewCount": 8696,
       "positivePercentage": 96.5
     },
     {
@@ -714,8 +845,8 @@
         "unity"
       ],
       "steamAppId": "274350",
-      "reviewCount": 2165,
-      "positivePercentage": 92.9
+      "reviewCount": 2166,
+      "positivePercentage": 92.8
     },
     {
       "id": "dungeon-hearts",
@@ -743,8 +874,8 @@
         "unity"
       ],
       "steamAppId": "229520",
-      "reviewCount": 544,
-      "positivePercentage": 61.8
+      "reviewCount": 545,
+      "positivePercentage": 61.7
     },
     {
       "id": "dungeon-hearts-blitz",
@@ -762,6 +893,22 @@
       "genres": [
         "match-three-video-game"
       ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "eitr",
+      "title": "Eitr",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [],
+      "genres": [],
       "engines": [],
       "steamAppId": null,
       "reviewCount": null,
@@ -795,7 +942,7 @@
         "unity"
       ],
       "steamAppId": "311690",
-      "reviewCount": 90158,
+      "reviewCount": 90366,
       "positivePercentage": 95.1
     },
     {
@@ -845,8 +992,35 @@
       ],
       "engines": [],
       "steamAppId": "1586880",
-      "reviewCount": 213,
-      "positivePercentage": 79.8
+      "reviewCount": 214,
+      "positivePercentage": 79
+    },
+    {
+      "id": "exit-the-gungeon",
+      "title": "Exit the Gungeon",
+      "type": "game",
+      "releaseDate": "2020-03-17",
+      "developers": [
+        "dodge-roll",
+        "singlecore"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "nintendo-switch",
+        "playstation-4",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure",
+        "platformer"
+      ],
+      "engines": [],
+      "steamAppId": "1209490",
+      "reviewCount": 3794,
+      "positivePercentage": 73.8
     },
     {
       "id": "forestrike",
@@ -870,8 +1044,34 @@
       ],
       "engines": [],
       "steamAppId": "2325920",
-      "reviewCount": 1030,
-      "positivePercentage": 92
+      "reviewCount": 1057,
+      "positivePercentage": 92.1
+    },
+    {
+      "id": "fork-parkers-holiday-profit-hike",
+      "title": "Fork Parker's Holiday Profit Hike",
+      "type": "game",
+      "releaseDate": "2014-12-18",
+      "developers": [
+        "dodge-roll"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "339120",
+      "reviewCount": 727,
+      "positivePercentage": 83.8
     },
     {
       "id": "game-of-thrones-tale-of-crows",
@@ -919,7 +1119,7 @@
         "gamemaker"
       ],
       "steamAppId": "916730",
-      "reviewCount": 5306,
+      "reviewCount": 5360,
       "positivePercentage": 94.3
     },
     {
@@ -945,7 +1145,7 @@
         "unity"
       ],
       "steamAppId": "469820",
-      "reviewCount": 11348,
+      "reviewCount": 11365,
       "positivePercentage": 92.2
     },
     {
@@ -975,8 +1175,35 @@
         "gamemaker"
       ],
       "steamAppId": "274290",
-      "reviewCount": 2952,
+      "reviewCount": 2959,
       "positivePercentage": 70.4
+    },
+    {
+      "id": "golf-for-workgroups",
+      "title": "Golf for Workgroups",
+      "type": "game",
+      "releaseDate": "2017-04-06",
+      "developers": [
+        "cryptic-sea"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "casual",
+        "simulation",
+        "sports",
+        "sports-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "572160",
+      "reviewCount": 90,
+      "positivePercentage": 80
     },
     {
       "id": "gorn",
@@ -999,7 +1226,7 @@
         "unity"
       ],
       "steamAppId": "578620",
-      "reviewCount": 8231,
+      "reviewCount": 8234,
       "positivePercentage": 93.9
     },
     {
@@ -1023,8 +1250,8 @@
       ],
       "engines": [],
       "steamAppId": "3391450",
-      "reviewCount": 708,
-      "positivePercentage": 86.3
+      "reviewCount": 725,
+      "positivePercentage": 86.6
     },
     {
       "id": "gris",
@@ -1056,7 +1283,7 @@
         "unity"
       ],
       "steamAppId": "683320",
-      "reviewCount": 96912,
+      "reviewCount": 97328,
       "positivePercentage": 96
     },
     {
@@ -1082,7 +1309,7 @@
       ],
       "engines": [],
       "steamAppId": "1580180",
-      "reviewCount": 1073,
+      "reviewCount": 1088,
       "positivePercentage": 85.3
     },
     {
@@ -1113,6 +1340,31 @@
       "positivePercentage": 91.3
     },
     {
+      "id": "heave-ho-2",
+      "title": "Heave Ho 2",
+      "type": "game",
+      "releaseDate": "2026-07-16",
+      "developers": [
+        "le-cartel-studio"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "nintendo-switch",
+        "nintendo-switch-2",
+        "windows"
+      ],
+      "genres": [
+        "casual",
+        "party-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "2802740",
+      "reviewCount": 194,
+      "positivePercentage": 92.8
+    },
+    {
       "id": "heavy-bullets",
       "title": "Heavy Bullets",
       "type": "game",
@@ -1137,7 +1389,7 @@
         "unity"
       ],
       "steamAppId": "297120",
-      "reviewCount": 1568,
+      "reviewCount": 1573,
       "positivePercentage": 81.8
     },
     {
@@ -1162,7 +1414,7 @@
       ],
       "engines": [],
       "steamAppId": "673000",
-      "reviewCount": 1561,
+      "reviewCount": 1564,
       "positivePercentage": 86.3
     },
     {
@@ -1195,7 +1447,7 @@
         "gamemaker"
       ],
       "steamAppId": "219150",
-      "reviewCount": 129654,
+      "reviewCount": 130600,
       "positivePercentage": 96.8
     },
     {
@@ -1223,7 +1475,7 @@
       ],
       "engines": [],
       "steamAppId": "274170",
-      "reviewCount": 81198,
+      "reviewCount": 81776,
       "positivePercentage": 94.1
     },
     {
@@ -1339,7 +1591,7 @@
         "unity"
       ],
       "steamAppId": "1092790",
-      "reviewCount": 149736,
+      "reviewCount": 150844,
       "positivePercentage": 96.8
     },
     {
@@ -1366,7 +1618,7 @@
       ],
       "engines": [],
       "steamAppId": "1661630",
-      "reviewCount": 1425,
+      "reviewCount": 1428,
       "positivePercentage": 86.4
     },
     {
@@ -1394,7 +1646,7 @@
         "gamemaker"
       ],
       "steamAppId": "460950",
-      "reviewCount": 76526,
+      "reviewCount": 76749,
       "positivePercentage": 97.9
     },
     {
@@ -1409,6 +1661,10 @@
         "devolver-digital"
       ],
       "platforms": [
+        "nintendo-switch",
+        "nintendo-switch-2",
+        "playstation-4",
+        "playstation-5",
         "windows"
       ],
       "genres": [
@@ -1419,7 +1675,7 @@
       ],
       "engines": [],
       "steamAppId": "3373660",
-      "reviewCount": 15437,
+      "reviewCount": 15930,
       "positivePercentage": 98.2
     },
     {
@@ -1453,7 +1709,7 @@
         "gamemaker"
       ],
       "steamAppId": "1282730",
-      "reviewCount": 36655,
+      "reviewCount": 36724,
       "positivePercentage": 92.7
     },
     {
@@ -1488,7 +1744,7 @@
         "gamemaker"
       ],
       "steamAppId": "233150",
-      "reviewCount": 4535,
+      "reviewCount": 4538,
       "positivePercentage": 90.5
     },
     {
@@ -1515,8 +1771,8 @@
       ],
       "engines": [],
       "steamAppId": "260190",
-      "reviewCount": 2543,
-      "positivePercentage": 89
+      "reviewCount": 2565,
+      "positivePercentage": 89.1
     },
     {
       "id": "mcpixel-3",
@@ -1530,6 +1786,8 @@
         "devolver-digital"
       ],
       "platforms": [
+        "android",
+        "freebsd",
         "haiku",
         "linux",
         "macos",
@@ -1547,8 +1805,31 @@
       ],
       "engines": [],
       "steamAppId": "1338580",
-      "reviewCount": 1909,
-      "positivePercentage": 93.1
+      "reviewCount": 1926,
+      "positivePercentage": 93
+    },
+    {
+      "id": "metal-wolf-chaos-xd",
+      "title": "Metal Wolf Chaos XD",
+      "type": "game",
+      "releaseDate": "2019-08-06",
+      "developers": [
+        "fromsoftware-inc",
+        "general-arcade"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action"
+      ],
+      "engines": [],
+      "steamAppId": "820630",
+      "reviewCount": 929,
+      "positivePercentage": 83.9
     },
     {
       "id": "minit",
@@ -1585,8 +1866,8 @@
         "gamemaker"
       ],
       "steamAppId": "609490",
-      "reviewCount": 2917,
-      "positivePercentage": 89.3
+      "reviewCount": 2934,
+      "positivePercentage": 89.4
     },
     {
       "id": "minit-fun-racer",
@@ -1615,8 +1896,8 @@
       ],
       "engines": [],
       "steamAppId": "1503530",
-      "reviewCount": 289,
-      "positivePercentage": 96.5
+      "reviewCount": 291,
+      "positivePercentage": 96.2
     },
     {
       "id": "minos",
@@ -1642,8 +1923,8 @@
       ],
       "engines": [],
       "steamAppId": "3181650",
-      "reviewCount": 626,
-      "positivePercentage": 89.3
+      "reviewCount": 643,
+      "positivePercentage": 89.1
     },
     {
       "id": "mother-russia-bleeds",
@@ -1671,7 +1952,7 @@
         "unity"
       ],
       "steamAppId": "361300",
-      "reviewCount": 5437,
+      "reviewCount": 5455,
       "positivePercentage": 86.6
     },
     {
@@ -1700,8 +1981,27 @@
         "unity"
       ],
       "steamAppId": "557340",
-      "reviewCount": 28572,
-      "positivePercentage": 95.5
+      "reviewCount": 28627,
+      "positivePercentage": 95.4
+    },
+    {
+      "id": "my-friend-pedro-ripe-for-revenge",
+      "title": "My Friend Pedro: Ripe for Revenge",
+      "type": "game",
+      "releaseDate": "2021-08-05",
+      "developers": [],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "mycopunk",
@@ -1724,8 +2024,8 @@
       ],
       "engines": [],
       "steamAppId": "3247750",
-      "reviewCount": 5363,
-      "positivePercentage": 88.3
+      "reviewCount": 6445,
+      "positivePercentage": 89.4
     },
     {
       "id": "neva",
@@ -1756,8 +2056,32 @@
         "unity"
       ],
       "steamAppId": "2420660",
-      "reviewCount": 10972,
+      "reviewCount": 11168,
       "positivePercentage": 93.5
+    },
+    {
+      "id": "neva-prologue",
+      "title": "Neva: Prologue",
+      "type": "dlc",
+      "releaseDate": "2026-02-19",
+      "developers": [
+        "nomada-studio"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "3905410",
+      "reviewCount": 314,
+      "positivePercentage": 91.1
     },
     {
       "id": "noct",
@@ -1809,7 +2133,7 @@
       ],
       "engines": [],
       "steamAppId": "274270",
-      "reviewCount": 2055,
+      "reviewCount": 2057,
       "positivePercentage": 87.1
     },
     {
@@ -1837,7 +2161,7 @@
         "unity"
       ],
       "steamAppId": "906100",
-      "reviewCount": 5298,
+      "reviewCount": 5346,
       "positivePercentage": 78.2
     },
     {
@@ -1865,8 +2189,8 @@
         "unity"
       ],
       "steamAppId": "400180",
-      "reviewCount": 869,
-      "positivePercentage": 76.5
+      "reviewCount": 870,
+      "positivePercentage": 76.4
     },
     {
       "id": "olija",
@@ -1895,8 +2219,8 @@
       ],
       "engines": [],
       "steamAppId": "1297330",
-      "reviewCount": 1002,
-      "positivePercentage": 90.2
+      "reviewCount": 1007,
+      "positivePercentage": 90
     },
     {
       "id": "olliolli",
@@ -1925,8 +2249,8 @@
       ],
       "engines": [],
       "steamAppId": "274250",
-      "reviewCount": 864,
-      "positivePercentage": 78.4
+      "reviewCount": 866,
+      "positivePercentage": 78.3
     },
     {
       "id": "olliolli2-welcome-to-olliwood",
@@ -1955,7 +2279,7 @@
       ],
       "engines": [],
       "steamAppId": "365660",
-      "reviewCount": 609,
+      "reviewCount": 610,
       "positivePercentage": 84.1
     },
     {
@@ -1985,8 +2309,8 @@
         "unity"
       ],
       "steamAppId": "415740",
-      "reviewCount": 584,
-      "positivePercentage": 81.7
+      "reviewCount": 591,
+      "positivePercentage": 81.6
     },
     {
       "id": "painty-mob",
@@ -2039,8 +2363,8 @@
       ],
       "engines": [],
       "steamAppId": "2076580",
-      "reviewCount": 1305,
-      "positivePercentage": 86.2
+      "reviewCount": 1318,
+      "positivePercentage": 86
     },
     {
       "id": "phantom-abyss",
@@ -2065,7 +2389,7 @@
       ],
       "engines": [],
       "steamAppId": "989440",
-      "reviewCount": 2237,
+      "reviewCount": 2239,
       "positivePercentage": 81.2
     },
     {
@@ -2099,7 +2423,7 @@
         "unity"
       ],
       "steamAppId": "572890",
-      "reviewCount": 11981,
+      "reviewCount": 12088,
       "positivePercentage": 95.9
     },
     {
@@ -2132,6 +2456,27 @@
       "positivePercentage": null
     },
     {
+      "id": "poinpy",
+      "title": "Poinpy",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "genres": [
+        "vertical-platformer"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "possessor-s",
       "title": "Possessor(s)",
       "type": "game",
@@ -2155,8 +2500,8 @@
       ],
       "engines": [],
       "steamAppId": "2132890",
-      "reviewCount": 852,
-      "positivePercentage": 75.8
+      "reviewCount": 910,
+      "positivePercentage": 75.2
     },
     {
       "id": "quarantine-zone-the-last-check",
@@ -2179,8 +2524,8 @@
       ],
       "engines": [],
       "steamAppId": "3419520",
-      "reviewCount": 14094,
-      "positivePercentage": 81.5
+      "reviewCount": 15571,
+      "positivePercentage": 82.6
     },
     {
       "id": "ragnorium",
@@ -2205,7 +2550,7 @@
       "engines": [],
       "steamAppId": "474020",
       "reviewCount": 623,
-      "positivePercentage": 58.4
+      "positivePercentage": 58.3
     },
     {
       "id": "reigns",
@@ -2235,8 +2580,8 @@
         "unity"
       ],
       "steamAppId": "474750",
-      "reviewCount": 8157,
-      "positivePercentage": 86.7
+      "reviewCount": 8177,
+      "positivePercentage": 86.6
     },
     {
       "id": "reigns-beyond",
@@ -2261,8 +2606,8 @@
       ],
       "engines": [],
       "steamAppId": "1663400",
-      "reviewCount": 78,
-      "positivePercentage": 83.3
+      "reviewCount": 80,
+      "positivePercentage": 82.5
     },
     {
       "id": "reigns-game-of-thrones",
@@ -2293,8 +2638,8 @@
         "unity"
       ],
       "steamAppId": "897820",
-      "reviewCount": 1044,
-      "positivePercentage": 77.8
+      "reviewCount": 1049,
+      "positivePercentage": 77.7
     },
     {
       "id": "reigns-her-majesty",
@@ -2325,8 +2670,8 @@
         "unity"
       ],
       "steamAppId": "717640",
-      "reviewCount": 1310,
-      "positivePercentage": 82.2
+      "reviewCount": 1317,
+      "positivePercentage": 82
     },
     {
       "id": "reigns-kings-and-queens",
@@ -2349,6 +2694,33 @@
       "steamAppId": null,
       "reviewCount": null,
       "positivePercentage": null
+    },
+    {
+      "id": "reigns-the-witcher",
+      "title": "Reigns: The Witcher",
+      "type": "game",
+      "releaseDate": "2026-02-25",
+      "developers": [
+        "nerial"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "android",
+        "ios",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game",
+        "casual"
+      ],
+      "engines": [],
+      "steamAppId": "1651600",
+      "reviewCount": 287,
+      "positivePercentage": 85
     },
     {
       "id": "reigns-three-kingdoms",
@@ -2375,7 +2747,7 @@
       ],
       "engines": [],
       "steamAppId": "2437040",
-      "reviewCount": 364,
+      "reviewCount": 366,
       "positivePercentage": 53.3
     },
     {
@@ -2405,8 +2777,8 @@
       ],
       "engines": [],
       "steamAppId": "2060130",
-      "reviewCount": 9137,
-      "positivePercentage": 91.1
+      "reviewCount": 9164,
+      "positivePercentage": 91
     },
     {
       "id": "ruiner",
@@ -2434,7 +2806,7 @@
         "unreal-engine"
       ],
       "steamAppId": "464060",
-      "reviewCount": 12591,
+      "reviewCount": 12652,
       "positivePercentage": 88.8
     },
     {
@@ -2461,8 +2833,8 @@
       ],
       "engines": [],
       "steamAppId": "41070",
-      "reviewCount": 28808,
-      "positivePercentage": 88.2
+      "reviewCount": 28872,
+      "positivePercentage": 88.1
     },
     {
       "id": "serious-sam-3-bonus-content-dlc",
@@ -2490,6 +2862,24 @@
       "positivePercentage": null
     },
     {
+      "id": "serious-sam-3-jewel-of-the-nile",
+      "title": "Serious Sam 3: Jewel of the Nile",
+      "type": "expansion",
+      "releaseDate": "2012-10-16",
+      "developers": [
+        "croteam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "serious-sam-3-vr-bfe",
       "title": "Serious Sam 3 VR: BFE",
       "type": "game",
@@ -2511,7 +2901,7 @@
       ],
       "engines": [],
       "steamAppId": "567670",
-      "reviewCount": 627,
+      "reviewCount": 628,
       "positivePercentage": 85.5
     },
     {
@@ -2539,7 +2929,7 @@
       ],
       "engines": [],
       "steamAppId": "257420",
-      "reviewCount": 17905,
+      "reviewCount": 18020,
       "positivePercentage": 83.3
     },
     {
@@ -2563,8 +2953,8 @@
       ],
       "engines": [],
       "steamAppId": "41050",
-      "reviewCount": 3538,
-      "positivePercentage": 95.7
+      "reviewCount": 3565,
+      "positivePercentage": 95.6
     },
     {
       "id": "serious-sam-classics-revolution",
@@ -2587,7 +2977,7 @@
       ],
       "engines": [],
       "steamAppId": "227780",
-      "reviewCount": 3866,
+      "reviewCount": 3889,
       "positivePercentage": 89.8
     },
     {
@@ -2614,12 +3004,12 @@
         "microsoft-xna"
       ],
       "steamAppId": "111600",
-      "reviewCount": 889,
-      "positivePercentage": 82.2
+      "reviewCount": 895,
+      "positivePercentage": 82.1
     },
     {
       "id": "serious-sam-fusion-2017-beta",
-      "title": "Serious Sam Fusion 2017 (beta)",
+      "title": "Serious Sam Fusion",
       "type": "game",
       "releaseDate": "2017-03-20",
       "developers": [
@@ -2640,8 +3030,8 @@
       ],
       "engines": [],
       "steamAppId": "564310",
-      "reviewCount": 5666,
-      "positivePercentage": 92.7
+      "reviewCount": 5798,
+      "positivePercentage": 92.8
     },
     {
       "id": "serious-sam-hd-gold-edition",
@@ -2688,7 +3078,7 @@
       ],
       "engines": [],
       "steamAppId": "41000",
-      "reviewCount": 9086,
+      "reviewCount": 9179,
       "positivePercentage": 93
     },
     {
@@ -2712,7 +3102,7 @@
       ],
       "engines": [],
       "steamAppId": "41014",
-      "reviewCount": 987,
+      "reviewCount": 998,
       "positivePercentage": 91.4
     },
     {
@@ -2758,8 +3148,8 @@
       ],
       "engines": [],
       "steamAppId": "204340",
-      "reviewCount": 14422,
-      "positivePercentage": 90
+      "reviewCount": 14526,
+      "positivePercentage": 89.9
     },
     {
       "id": "serious-sam-kamikaze-attack",
@@ -2785,8 +3175,8 @@
         "unity"
       ],
       "steamAppId": "1623420",
-      "reviewCount": 272,
-      "positivePercentage": 80.1
+      "reviewCount": 277,
+      "positivePercentage": 80.5
     },
     {
       "id": "serious-sam-shatterverse",
@@ -2812,8 +3202,8 @@
       ],
       "engines": [],
       "steamAppId": "2067210",
-      "reviewCount": 825,
-      "positivePercentage": 51.2
+      "reviewCount": 915,
+      "positivePercentage": 53.3
     },
     {
       "id": "serious-sam-siberian-mayhem",
@@ -2838,7 +3228,7 @@
       ],
       "engines": [],
       "steamAppId": "1792250",
-      "reviewCount": 5312,
+      "reviewCount": 5390,
       "positivePercentage": 92.1
     },
     {
@@ -2888,7 +3278,7 @@
         "gamemaker"
       ],
       "steamAppId": "201480",
-      "reviewCount": 826,
+      "reviewCount": 831,
       "positivePercentage": 48.5
     },
     {
@@ -2939,8 +3329,8 @@
         "unity"
       ],
       "steamAppId": "640340",
-      "reviewCount": 267,
-      "positivePercentage": 75.7
+      "reviewCount": 269,
+      "positivePercentage": 75.8
     },
     {
       "id": "serious-sam-vr-the-first-encounter",
@@ -2964,8 +3354,8 @@
       ],
       "engines": [],
       "steamAppId": "552450",
-      "reviewCount": 757,
-      "positivePercentage": 87.8
+      "reviewCount": 759,
+      "positivePercentage": 87.9
     },
     {
       "id": "serious-sam-vr-the-last-hope",
@@ -2988,7 +3378,7 @@
       ],
       "engines": [],
       "steamAppId": "465240",
-      "reviewCount": 1438,
+      "reviewCount": 1443,
       "positivePercentage": 84.8
     },
     {
@@ -3013,8 +3403,8 @@
       ],
       "engines": [],
       "steamAppId": "552460",
-      "reviewCount": 255,
-      "positivePercentage": 85.9
+      "reviewCount": 257,
+      "positivePercentage": 86
     },
     {
       "id": "serious-sams-bogus-detour",
@@ -3038,8 +3428,8 @@
       ],
       "engines": [],
       "steamAppId": "272620",
-      "reviewCount": 555,
-      "positivePercentage": 81.4
+      "reviewCount": 557,
+      "positivePercentage": 81.5
     },
     {
       "id": "shadow-warrior-2",
@@ -3066,8 +3456,8 @@
       ],
       "engines": [],
       "steamAppId": "324800",
-      "reviewCount": 28290,
-      "positivePercentage": 87.1
+      "reviewCount": 28326,
+      "positivePercentage": 87
     },
     {
       "id": "shadow-warrior-3-definitive-edition",
@@ -3095,8 +3485,34 @@
         "unreal-engine"
       ],
       "steamAppId": "1036890",
-      "reviewCount": 5727,
-      "positivePercentage": 68.8
+      "reviewCount": 5750,
+      "positivePercentage": 68.9
+    },
+    {
+      "id": "shadow-warrior-classic-redux",
+      "title": "Shadow Warrior Classic Redux",
+      "type": "game",
+      "releaseDate": "2013-07-08",
+      "developers": [
+        "general-arcade"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "first-person-shooter",
+        "shooter-game"
+      ],
+      "engines": [],
+      "steamAppId": "225160",
+      "reviewCount": 3673,
+      "positivePercentage": 89.4
     },
     {
       "id": "shotgun-cop-man",
@@ -3119,8 +3535,58 @@
       ],
       "engines": [],
       "steamAppId": "2966850",
-      "reviewCount": 733,
-      "positivePercentage": 96.7
+      "reviewCount": 742,
+      "positivePercentage": 96.8
+    },
+    {
+      "id": "shroom-and-gloom",
+      "title": "Shroom and Gloom",
+      "type": "game",
+      "releaseDate": "2026-09-10",
+      "developers": [
+        "team-lazerbeam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "roguelike-deck-building-game"
+      ],
+      "engines": [],
+      "steamAppId": "3271280",
+      "reviewCount": 2656,
+      "positivePercentage": 94.3
+    },
+    {
+      "id": "sigils-of-elohim",
+      "title": "Sigils of Elohim",
+      "type": "game",
+      "releaseDate": "2014-10-13",
+      "developers": [
+        "croteam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "casual",
+        "puzzle",
+        "strategy"
+      ],
+      "engines": [],
+      "steamAppId": "321480",
+      "reviewCount": 1211,
+      "positivePercentage": 91.1
     },
     {
       "id": "skate-story",
@@ -3148,8 +3614,8 @@
       ],
       "engines": [],
       "steamAppId": "1263240",
-      "reviewCount": 3200,
-      "positivePercentage": 96.5
+      "reviewCount": 3561,
+      "positivePercentage": 96.7
     },
     {
       "id": "sludge-life",
@@ -3175,8 +3641,56 @@
         "unity"
       ],
       "steamAppId": "1144770",
-      "reviewCount": 5588,
+      "reviewCount": 5615,
       "positivePercentage": 91.1
+    },
+    {
+      "id": "sludge-life-2",
+      "title": "SLUDGE LIFE 2",
+      "type": "game",
+      "releaseDate": "2023-06-27",
+      "developers": [
+        "doseone",
+        "terri-vellmann"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "2275150",
+      "reviewCount": 1439,
+      "positivePercentage": 96.7
+    },
+    {
+      "id": "sludge-life-the-big-mud-sessions",
+      "title": "SLUDGE LIFE: The BIG MUD Sessions",
+      "type": "game",
+      "releaseDate": "2023-08-02",
+      "developers": [
+        "doseone",
+        "terri-vellmann"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "2494930",
+      "reviewCount": 458,
+      "positivePercentage": 96.9
     },
     {
       "id": "spaceplan",
@@ -3203,7 +3717,7 @@
       ],
       "engines": [],
       "steamAppId": "616110",
-      "reviewCount": 3450,
+      "reviewCount": 3473,
       "positivePercentage": 91.4
     },
     {
@@ -3230,8 +3744,8 @@
       ],
       "engines": [],
       "steamAppId": "1454370",
-      "reviewCount": 911,
-      "positivePercentage": 57.3
+      "reviewCount": 953,
+      "positivePercentage": 57
     },
     {
       "id": "stick-it-to-the-stickman",
@@ -3255,8 +3769,8 @@
       ],
       "engines": [],
       "steamAppId": "2085540",
-      "reviewCount": 9396,
-      "positivePercentage": 95
+      "reviewCount": 10244,
+      "positivePercentage": 95.2
     },
     {
       "id": "stories-untold",
@@ -3285,8 +3799,8 @@
         "unity"
       ],
       "steamAppId": "558420",
-      "reviewCount": 5579,
-      "positivePercentage": 86.6
+      "reviewCount": 5611,
+      "positivePercentage": 86.5
     },
     {
       "id": "strafe-gold-edition",
@@ -3314,8 +3828,8 @@
         "unity"
       ],
       "steamAppId": "442780",
-      "reviewCount": 2460,
-      "positivePercentage": 71.9
+      "reviewCount": 2464,
+      "positivePercentage": 71.8
     },
     {
       "id": "sub-rosa",
@@ -3339,8 +3853,8 @@
       ],
       "engines": [],
       "steamAppId": "272230",
-      "reviewCount": 3396,
-      "positivePercentage": 69
+      "reviewCount": 3399,
+      "positivePercentage": 68.9
     },
     {
       "id": "sumerian-six",
@@ -3364,14 +3878,14 @@
       ],
       "engines": [],
       "steamAppId": "1429850",
-      "reviewCount": 1319,
-      "positivePercentage": 94.5
+      "reviewCount": 1333,
+      "positivePercentage": 94.3
     },
     {
       "id": "tenjutsu",
       "title": "Tenjutsu",
       "type": "game",
-      "releaseDate": null,
+      "releaseDate": "2027",
       "developers": [
         "deepnight-games"
       ],
@@ -3379,6 +3893,7 @@
         "devolver-digital"
       ],
       "platforms": [
+        "nintendo-switch-2",
         "windows"
       ],
       "genres": [
@@ -3447,8 +3962,8 @@
         "unity"
       ],
       "steamAppId": "1593030",
-      "reviewCount": 9005,
-      "positivePercentage": 87.3
+      "reviewCount": 9090,
+      "positivePercentage": 87.2
     },
     {
       "id": "the-cosmic-wheel-sisterhood",
@@ -3471,7 +3986,7 @@
       ],
       "engines": [],
       "steamAppId": "1340480",
-      "reviewCount": 6500,
+      "reviewCount": 6550,
       "positivePercentage": 93.1
     },
     {
@@ -3495,8 +4010,8 @@
       ],
       "engines": [],
       "steamAppId": "2337820",
-      "reviewCount": 556,
-      "positivePercentage": 74.5
+      "reviewCount": 565,
+      "positivePercentage": 74.3
     },
     {
       "id": "the-dungeon-experience",
@@ -3549,7 +4064,7 @@
         "unity"
       ],
       "steamAppId": "312990",
-      "reviewCount": 18270,
+      "reviewCount": 18258,
       "positivePercentage": 97.2
     },
     {
@@ -3576,7 +4091,7 @@
         "unity"
       ],
       "steamAppId": "764790",
-      "reviewCount": 13362,
+      "reviewCount": 13437,
       "positivePercentage": 92.6
     },
     {
@@ -3603,8 +4118,8 @@
       ],
       "engines": [],
       "steamAppId": "1107180",
-      "reviewCount": 322,
-      "positivePercentage": 76.7
+      "reviewCount": 321,
+      "positivePercentage": 76.6
     },
     {
       "id": "the-plucky-squire",
@@ -3629,8 +4144,8 @@
       ],
       "engines": [],
       "steamAppId": "1627570",
-      "reviewCount": 4297,
-      "positivePercentage": 84.8
+      "reviewCount": 4353,
+      "positivePercentage": 84.9
     },
     {
       "id": "the-red-strings-club",
@@ -3659,8 +4174,8 @@
         "gamemaker"
       ],
       "steamAppId": "589780",
-      "reviewCount": 14367,
-      "positivePercentage": 93.4
+      "reviewCount": 14445,
+      "positivePercentage": 93.3
     },
     {
       "id": "the-swords-of-ditto-mormos-curse",
@@ -3692,8 +4207,8 @@
         "gamemaker"
       ],
       "steamAppId": "619780",
-      "reviewCount": 2381,
-      "positivePercentage": 63.5
+      "reviewCount": 2386,
+      "positivePercentage": 63.4
     },
     {
       "id": "the-talos-principle",
@@ -3725,7 +4240,7 @@
       ],
       "engines": [],
       "steamAppId": "257510",
-      "reviewCount": 33213,
+      "reviewCount": 33294,
       "positivePercentage": 95.3
     },
     {
@@ -3753,14 +4268,37 @@
         "unreal-engine"
       ],
       "steamAppId": "835960",
-      "reviewCount": 13741,
-      "positivePercentage": 94.6
+      "reviewCount": 13955,
+      "positivePercentage": 94.5
+    },
+    {
+      "id": "the-talos-principle-2-road-to-elysium",
+      "title": "The Talos Principle 2 - Road to Elysium",
+      "type": "dlc",
+      "releaseDate": "2024-06-14",
+      "developers": [
+        "croteam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "2981410",
+      "reviewCount": 850,
+      "positivePercentage": 94.2
     },
     {
       "id": "the-talos-principle-3",
       "title": "The Talos Principle 3",
       "type": "game",
-      "releaseDate": "2027",
+      "releaseDate": "2027-03-11",
       "developers": [
         "croteam"
       ],
@@ -3803,8 +4341,8 @@
       ],
       "engines": [],
       "steamAppId": "2806640",
-      "reviewCount": 1287,
-      "positivePercentage": 90.5
+      "reviewCount": 1322,
+      "positivePercentage": 90.3
     },
     {
       "id": "the-talos-principle-road-to-gehenna",
@@ -3854,7 +4392,7 @@
       ],
       "engines": [],
       "steamAppId": "552440",
-      "reviewCount": 860,
+      "reviewCount": 862,
       "positivePercentage": 83.5
     },
     {
@@ -3882,8 +4420,8 @@
       ],
       "engines": [],
       "steamAppId": "297130",
-      "reviewCount": 13956,
-      "positivePercentage": 78.7
+      "reviewCount": 14001,
+      "positivePercentage": 78.6
     },
     {
       "id": "to-fu-2",
@@ -3960,7 +4498,7 @@
       ],
       "engines": [],
       "steamAppId": "1370050",
-      "reviewCount": 3121,
+      "reviewCount": 3150,
       "positivePercentage": 71.3
     },
     {
@@ -4014,8 +4552,8 @@
       ],
       "engines": [],
       "steamAppId": "3743260",
-      "reviewCount": 182,
-      "positivePercentage": 99.5
+      "reviewCount": 579,
+      "positivePercentage": 98.1
     },
     {
       "id": "viscera-cleanup-detail-shadow-warrior",
@@ -4041,8 +4579,31 @@
         "unreal-engine"
       ],
       "steamAppId": "255520",
-      "reviewCount": 4674,
-      "positivePercentage": 80.4
+      "reviewCount": 4687,
+      "positivePercentage": 80.5
+    },
+    {
+      "id": "volvys-adventure-reslimed",
+      "title": "Volvy’s Adventure: Reslimed",
+      "type": "game",
+      "releaseDate": "2026-11-19",
+      "developers": [
+        "doinksoft"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "4523120",
+      "reviewCount": 359,
+      "positivePercentage": 95.3
     },
     {
       "id": "weird-west-definitive-edition",
@@ -4071,7 +4632,7 @@
       ],
       "engines": [],
       "steamAppId": "1097350",
-      "reviewCount": 4512,
+      "reviewCount": 4534,
       "positivePercentage": 78.5
     },
     {
@@ -4098,8 +4659,8 @@
       ],
       "engines": [],
       "steamAppId": "1284950",
-      "reviewCount": 254,
-      "positivePercentage": 86.6
+      "reviewCount": 262,
+      "positivePercentage": 87
     },
     {
       "id": "wizard-with-a-gun",
@@ -4127,7 +4688,7 @@
         "unity"
       ],
       "steamAppId": "1150530",
-      "reviewCount": 4030,
+      "reviewCount": 4042,
       "positivePercentage": 80.2
     }
   ]

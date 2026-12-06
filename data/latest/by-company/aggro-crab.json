@@ -28,7 +28,7 @@
       ],
       "engines": [],
       "steamAppId": "1887840",
-      "reviewCount": 22182,
+      "reviewCount": 22380,
       "positivePercentage": 92.3
     },
     {
@@ -51,8 +51,8 @@
       ],
       "engines": [],
       "steamAppId": "3583210",
-      "reviewCount": 1244,
-      "positivePercentage": 93.6
+      "reviewCount": 1484,
+      "positivePercentage": 94.6
     },
     {
       "id": "going-under",
@@ -78,8 +78,8 @@
       ],
       "engines": [],
       "steamAppId": "1154810",
-      "reviewCount": 4198,
-      "positivePercentage": 90
+      "reviewCount": 4216,
+      "positivePercentage": 89.9
     }
   ],
   "published": [
@@ -109,7 +109,7 @@
       ],
       "engines": [],
       "steamAppId": "1887840",
-      "reviewCount": 22182,
+      "reviewCount": 22380,
       "positivePercentage": 92.3
     },
     {
@@ -132,8 +132,8 @@
       ],
       "engines": [],
       "steamAppId": "3583210",
-      "reviewCount": 1244,
-      "positivePercentage": 93.6
+      "reviewCount": 1484,
+      "positivePercentage": 94.6
     },
     {
       "id": "peak",
@@ -148,7 +148,10 @@
         "evil-landfall"
       ],
       "platforms": [
-        "windows"
+        "nintendo-switch-2",
+        "playstation-5",
+        "windows",
+        "xbox-series"
       ],
       "genres": [
         "action",
@@ -159,8 +162,8 @@
         "unity"
       ],
       "steamAppId": "3527290",
-      "reviewCount": 383424,
-      "positivePercentage": 94.4
+      "reviewCount": 395874,
+      "positivePercentage": 94.5
     },
     {
       "id": "subway-midnight",
@@ -184,7 +187,7 @@
       ],
       "engines": [],
       "steamAppId": "1750570",
-      "reviewCount": 1342,
+      "reviewCount": 1357,
       "positivePercentage": 77
     }
   ]

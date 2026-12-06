@@ -32,8 +32,8 @@
         "unity"
       ],
       "steamAppId": "1497450",
-      "reviewCount": 536,
-      "positivePercentage": 85.3
+      "reviewCount": 546,
+      "positivePercentage": 85.2
     },
     {
       "id": "ashen",
@@ -62,8 +62,35 @@
         "unreal-engine"
       ],
       "steamAppId": "649950",
-      "reviewCount": 3880,
-      "positivePercentage": 66.8
+      "reviewCount": 3899,
+      "positivePercentage": 66.6
+    },
+    {
+      "id": "bounty-star",
+      "title": "Bounty Star",
+      "type": "game",
+      "releaseDate": "2025-10-23",
+      "developers": [
+        "dinogod"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "playstation-5",
+        "windows",
+        "xbox-series"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "mecha-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "1497430",
+      "reviewCount": 228,
+      "positivePercentage": 61.8
     },
     {
       "id": "cocoon",
@@ -88,7 +115,7 @@
       ],
       "engines": [],
       "steamAppId": "1497440",
-      "reviewCount": 9261,
+      "reviewCount": 9385,
       "positivePercentage": 94.8
     },
     {
@@ -117,8 +144,8 @@
       ],
       "engines": [],
       "steamAppId": "1895460",
-      "reviewCount": 171,
-      "positivePercentage": 88.3
+      "reviewCount": 190,
+      "positivePercentage": 88.9
     },
     {
       "id": "demi-and-the-fractured-dream",
@@ -178,7 +205,7 @@
         "unity"
       ],
       "steamAppId": "702670",
-      "reviewCount": 12294,
+      "reviewCount": 12392,
       "positivePercentage": 92.2
     },
     {
@@ -193,15 +220,19 @@
         "annapurna-interactive"
       ],
       "platforms": [
-        "windows"
+        "nintendo-switch",
+        "nintendo-switch-2",
+        "playstation-5",
+        "windows",
+        "xbox-series"
       ],
       "genres": [
         "casual-game"
       ],
       "engines": [],
       "steamAppId": "2831000",
-      "reviewCount": null,
-      "positivePercentage": null
+      "reviewCount": 34,
+      "positivePercentage": 88.2
     },
     {
       "id": "flock",
@@ -230,8 +261,8 @@
       ],
       "engines": [],
       "steamAppId": "1472930",
-      "reviewCount": 293,
-      "positivePercentage": 96.2
+      "reviewCount": 295,
+      "positivePercentage": 96.3
     },
     {
       "id": "florence",
@@ -260,8 +291,34 @@
         "unity"
       ],
       "steamAppId": "1102130",
-      "reviewCount": 16634,
-      "positivePercentage": 93.3
+      "reviewCount": 16764,
+      "positivePercentage": 93.2
+    },
+    {
+      "id": "forever-ago",
+      "title": "Forever Ago",
+      "type": "game",
+      "releaseDate": "2026-10-08",
+      "developers": [
+        "third-shift"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "nintendo-switch-2",
+        "playstation-5",
+        "windows",
+        "xbox-series"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "1215940",
+      "reviewCount": 800,
+      "positivePercentage": 95.9
     },
     {
       "id": "gorogoa",
@@ -292,7 +349,7 @@
         "unity"
       ],
       "steamAppId": "557600",
-      "reviewCount": 21057,
+      "reviewCount": 21253,
       "positivePercentage": 97.5
     },
     {
@@ -324,8 +381,8 @@
         "unity"
       ],
       "steamAppId": "1122700",
-      "reviewCount": 164,
-      "positivePercentage": 81.1
+      "reviewCount": 168,
+      "positivePercentage": 79.8
     },
     {
       "id": "i-am-dead",
@@ -354,8 +411,8 @@
         "unreal-engine"
       ],
       "steamAppId": "951750",
-      "reviewCount": 468,
-      "positivePercentage": 81.6
+      "reviewCount": 471,
+      "positivePercentage": 81.3
     },
     {
       "id": "if-found",
@@ -380,8 +437,8 @@
       ],
       "engines": [],
       "steamAppId": "1041920",
-      "reviewCount": 2382,
-      "positivePercentage": 90.3
+      "reviewCount": 2406,
+      "positivePercentage": 90.4
     },
     {
       "id": "journey",
@@ -408,7 +465,7 @@
       ],
       "engines": [],
       "steamAppId": "638230",
-      "reviewCount": 38873,
+      "reviewCount": 39119,
       "positivePercentage": 94.1
     },
     {
@@ -437,7 +494,7 @@
         "unity"
       ],
       "steamAppId": "1122690",
-      "reviewCount": 373,
+      "reviewCount": 377,
       "positivePercentage": 78.8
     },
     {
@@ -467,8 +524,8 @@
       ],
       "engines": [],
       "steamAppId": "1538550",
-      "reviewCount": 3339,
-      "positivePercentage": 88.6
+      "reviewCount": 3413,
+      "positivePercentage": 88.7
     },
     {
       "id": "lorelei-and-the-laser-eyes",
@@ -494,7 +551,7 @@
       ],
       "engines": [],
       "steamAppId": "2008920",
-      "reviewCount": 3349,
+      "reviewCount": 3429,
       "positivePercentage": 93.8
     },
     {
@@ -523,8 +580,8 @@
         "unreal-engine"
       ],
       "steamAppId": "1749860",
-      "reviewCount": 1910,
-      "positivePercentage": 91.6
+      "reviewCount": 1974,
+      "positivePercentage": 91.4
     },
     {
       "id": "maquette",
@@ -548,8 +605,8 @@
       ],
       "engines": [],
       "steamAppId": "762840",
-      "reviewCount": 681,
-      "positivePercentage": 70.2
+      "reviewCount": 691,
+      "positivePercentage": 70.6
     },
     {
       "id": "mixtape",
@@ -563,6 +620,7 @@
         "annapurna-interactive"
       ],
       "platforms": [
+        "macos",
         "nintendo-switch-2",
         "playstation-5",
         "windows",
@@ -574,8 +632,35 @@
       ],
       "engines": [],
       "steamAppId": "2582320",
-      "reviewCount": 8817,
-      "positivePercentage": 87.9
+      "reviewCount": 9765,
+      "positivePercentage": 88.6
+    },
+    {
+      "id": "morsels",
+      "title": "Morsels",
+      "type": "game",
+      "releaseDate": "2025-11-18",
+      "developers": [
+        "furcula"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "macos",
+        "nintendo-switch",
+        "playstation-5",
+        "windows",
+        "xbox-series"
+      ],
+      "genres": [
+        "action",
+        "action-roguelike"
+      ],
+      "engines": [],
+      "steamAppId": "1719040",
+      "reviewCount": 619,
+      "positivePercentage": 75.8
     },
     {
       "id": "mundaun",
@@ -606,7 +691,7 @@
         "unity"
       ],
       "steamAppId": "720350",
-      "reviewCount": 1531,
+      "reviewCount": 1545,
       "positivePercentage": 93.3
     },
     {
@@ -638,7 +723,7 @@
         "unity"
       ],
       "steamAppId": "1533420",
-      "reviewCount": 21104,
+      "reviewCount": 21280,
       "positivePercentage": 97.8
     },
     {
@@ -665,8 +750,8 @@
       ],
       "engines": [],
       "steamAppId": "1497360",
-      "reviewCount": 369,
-      "positivePercentage": 77.8
+      "reviewCount": 376,
+      "positivePercentage": 77.7
     },
     {
       "id": "outer-wilds",
@@ -683,6 +768,7 @@
         "macos",
         "nintendo-switch",
         "playstation-4",
+        "playstation-5",
         "windows",
         "xbox-one",
         "xbox-series"
@@ -698,7 +784,7 @@
         "unity"
       ],
       "steamAppId": "753640",
-      "reviewCount": 109984,
+      "reviewCount": 111489,
       "positivePercentage": 95.6
     },
     {
@@ -727,7 +813,7 @@
         "unity"
       ],
       "steamAppId": "1622100",
-      "reviewCount": 6595,
+      "reviewCount": 6648,
       "positivePercentage": 90.3
     },
     {
@@ -753,8 +839,8 @@
       ],
       "engines": [],
       "steamAppId": "1626170",
-      "reviewCount": 481,
-      "positivePercentage": 90.9
+      "reviewCount": 503,
+      "positivePercentage": 91.3
     },
     {
       "id": "sayonara-wild-hearts",
@@ -787,8 +873,8 @@
         "unity"
       ],
       "steamAppId": "1122720",
-      "reviewCount": 8964,
-      "positivePercentage": 96.6
+      "reviewCount": 8985,
+      "positivePercentage": 96.5
     },
     {
       "id": "silent-hill-townfall",
@@ -815,8 +901,8 @@
         "unreal-engine"
       ],
       "steamAppId": "1636440",
-      "reviewCount": 6751,
-      "positivePercentage": 69.7
+      "reviewCount": 7609,
+      "positivePercentage": 70.9
     },
     {
       "id": "skin-deep",
@@ -839,8 +925,8 @@
       ],
       "engines": [],
       "steamAppId": "301280",
-      "reviewCount": 1806,
-      "positivePercentage": 94.2
+      "reviewCount": 1828,
+      "positivePercentage": 94.3
     },
     {
       "id": "solar-ash",
@@ -865,8 +951,8 @@
       ],
       "engines": [],
       "steamAppId": "1867530",
-      "reviewCount": 1530,
-      "positivePercentage": 89.9
+      "reviewCount": 1542,
+      "positivePercentage": 89.7
     },
     {
       "id": "storyteller",
@@ -892,8 +978,8 @@
       ],
       "engines": [],
       "steamAppId": "1624540",
-      "reviewCount": 9311,
-      "positivePercentage": 88.7
+      "reviewCount": 9711,
+      "positivePercentage": 89.3
     },
     {
       "id": "stray",
@@ -929,7 +1015,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1332010",
-      "reviewCount": 179974,
+      "reviewCount": 181357,
       "positivePercentage": 97.2
     },
     {
@@ -961,8 +1047,8 @@
         "unity"
       ],
       "steamAppId": "762830",
-      "reviewCount": 1336,
-      "positivePercentage": 62.9
+      "reviewCount": 1343,
+      "positivePercentage": 63
     },
     {
       "id": "the-artful-escape",
@@ -991,8 +1077,31 @@
       ],
       "engines": [],
       "steamAppId": "1122680",
-      "reviewCount": 2049,
-      "positivePercentage": 91.9
+      "reviewCount": 2065,
+      "positivePercentage": 92
+    },
+    {
+      "id": "the-lost-wild",
+      "title": "The Lost Wild",
+      "type": "game",
+      "releaseDate": "2027",
+      "developers": [
+        "great-ape-games"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "platforms": [
+        "playstation-5",
+        "windows"
+      ],
+      "genres": [
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "1952620",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "the-pathless",
@@ -1008,6 +1117,7 @@
       "platforms": [
         "ios",
         "macos",
+        "nintendo-switch",
         "playstation-4",
         "playstation-5",
         "tvos",
@@ -1024,7 +1134,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1492680",
-      "reviewCount": 2256,
+      "reviewCount": 2290,
       "positivePercentage": 90.3
     },
     {
@@ -1052,8 +1162,8 @@
       ],
       "engines": [],
       "steamAppId": "1206430",
-      "reviewCount": 2043,
-      "positivePercentage": 83.6
+      "reviewCount": 2065,
+      "positivePercentage": 83.5
     },
     {
       "id": "thirsty-suitors",
@@ -1083,7 +1193,7 @@
       ],
       "engines": [],
       "steamAppId": "1617220",
-      "reviewCount": 308,
+      "reviewCount": 311,
       "positivePercentage": 95.5
     },
     {
@@ -1139,7 +1249,7 @@
         "unity"
       ],
       "steamAppId": "1097200",
-      "reviewCount": 8161,
+      "reviewCount": 8196,
       "positivePercentage": 73
     },
     {
@@ -1193,8 +1303,8 @@
       ],
       "engines": [],
       "steamAppId": "1299460",
-      "reviewCount": 3307,
-      "positivePercentage": 92.8
+      "reviewCount": 3368,
+      "positivePercentage": 92.7
     },
     {
       "id": "wattam",
@@ -1221,8 +1331,8 @@
       ],
       "engines": [],
       "steamAppId": "702680",
-      "reviewCount": 603,
-      "positivePercentage": 84.7
+      "reviewCount": 604,
+      "positivePercentage": 84.6
     },
     {
       "id": "we-kill-monsters",
@@ -1275,7 +1385,7 @@
         "unreal-engine"
       ],
       "steamAppId": "501300",
-      "reviewCount": 53566,
+      "reviewCount": 54056,
       "positivePercentage": 95.6
     },
     {
@@ -1304,7 +1414,7 @@
       ],
       "engines": [],
       "steamAppId": "1497460",
-      "reviewCount": 828,
+      "reviewCount": 841,
       "positivePercentage": 89.9
     }
   ]

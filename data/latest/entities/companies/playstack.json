@@ -16,7 +16,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q116904012",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -40,7 +40,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q116904012"
+    "wikidata": "Q116904012",
+    "igdb": "playstack"
   },
   "logo": null,
   "classification": {
@@ -51,14 +52,18 @@
   "games": {
     "developed": [],
     "published": [
+      "abiotic-factor",
       "about-fishing",
+      "ak-xolotl-together",
       "balatro",
       "dick-wilde",
       "dick-wilde-2",
       "doctor-who-the-edge-of-time",
+      "lorn-vale",
       "mortal-shell",
       "mortal-shell-enhanced-edition",
       "mortal-shell-ii",
+      "mortal-shell-the-virtuous-cycle",
       "one-move-away",
       "raccoin-coin-pusher-roguelike",
       "rise-of-the-slime",
@@ -73,14 +78,14 @@
     ]
   },
   "statistics": {
-    "gameCount": 19,
+    "gameCount": 23,
     "developedCount": 0,
-    "publishedCount": 19,
-    "totalSteamReviews": 277465,
-    "averagePositivePercentage": 80.5,
-    "weightedPositivePercentage": 93.9,
+    "publishedCount": 23,
+    "totalSteamReviews": 349509,
+    "averagePositivePercentage": 80.1,
+    "weightedPositivePercentage": 94.1,
     "mostReviewedGame": "balatro",
-    "mostRecentRelease": "star-trek-outposts-unknown",
+    "mostRecentRelease": "void-breaker",
     "firstRelease": "dick-wilde",
     "technologyCount": 4,
     "engineCount": 4,
@@ -95,11 +100,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q116904012",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

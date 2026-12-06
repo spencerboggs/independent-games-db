@@ -30,7 +30,7 @@
         "unity"
       ],
       "steamAppId": "311690",
-      "reviewCount": 90158,
+      "reviewCount": 90366,
       "positivePercentage": 95.1
     },
     {
@@ -58,6 +58,59 @@
       "steamAppId": "2339840",
       "reviewCount": null,
       "positivePercentage": null
+    },
+    {
+      "id": "exit-the-gungeon",
+      "title": "Exit the Gungeon",
+      "type": "game",
+      "releaseDate": "2020-03-17",
+      "developers": [
+        "dodge-roll",
+        "singlecore"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "nintendo-switch",
+        "playstation-4",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure",
+        "platformer"
+      ],
+      "engines": [],
+      "steamAppId": "1209490",
+      "reviewCount": 3794,
+      "positivePercentage": 73.8
+    },
+    {
+      "id": "fork-parkers-holiday-profit-hike",
+      "title": "Fork Parker's Holiday Profit Hike",
+      "type": "game",
+      "releaseDate": "2014-12-18",
+      "developers": [
+        "dodge-roll"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "339120",
+      "reviewCount": 727,
+      "positivePercentage": 83.8
     }
   ],
   "published": []

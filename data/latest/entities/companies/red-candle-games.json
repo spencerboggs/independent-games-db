@@ -17,7 +17,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q31663580",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -41,7 +41,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q31663580"
+    "wikidata": "Q31663580",
+    "igdb": "red-candle-games"
   },
   "logo": null,
   "classification": {
@@ -65,7 +66,7 @@
     "gameCount": 3,
     "developedCount": 3,
     "publishedCount": 3,
-    "totalSteamReviews": 58647,
+    "totalSteamReviews": 59407,
     "averagePositivePercentage": 95.1,
     "weightedPositivePercentage": 94.7,
     "mostReviewedGame": "nine-sols",
@@ -81,11 +82,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q31663580",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

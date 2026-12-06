@@ -32,7 +32,7 @@
         "unity"
       ],
       "steamAppId": "683320",
-      "reviewCount": 96912,
+      "reviewCount": 97328,
       "positivePercentage": 96
     },
     {
@@ -64,8 +64,32 @@
         "unity"
       ],
       "steamAppId": "2420660",
-      "reviewCount": 10972,
+      "reviewCount": 11168,
       "positivePercentage": 93.5
+    },
+    {
+      "id": "neva-prologue",
+      "title": "Neva: Prologue",
+      "type": "dlc",
+      "releaseDate": "2026-02-19",
+      "developers": [
+        "nomada-studio"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "3905410",
+      "reviewCount": 314,
+      "positivePercentage": 91.1
     }
   ],
   "published": []

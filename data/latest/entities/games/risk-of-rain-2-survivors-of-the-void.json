@@ -1,0 +1,195 @@
+{
+  "id": "risk-of-rain-2-survivors-of-the-void",
+  "title": "Risk of Rain 2: Survivors of the Void",
+  "alternateTitles": [],
+  "type": "dlc",
+  "releaseDate": "2022-03-01",
+  "releaseDatePrecision": "day",
+  "releaseStatus": "released",
+  "developers": [
+    "hopoo-games"
+  ],
+  "publishers": [
+    "2k",
+    "gearbox-publishing"
+  ],
+  "descriptions": {
+    "source": {
+      "text": "Embrace The Void as it overtakes Petrichor V in Risk of Rain 2’s first-ever expansion! New survivors, monsters, stages, and a new class of items have arrived to help you kick the crabs back to their dimension.",
+      "license": "third-party",
+      "source": {
+        "type": "steam",
+        "url": "https://store.steampowered.com/app/1607890/",
+        "retrievedAt": "2026-12-06"
+      }
+    },
+    "custom": null
+  },
+  "genres": [
+    "action"
+  ],
+  "tags": [],
+  "features": [
+    "co-op",
+    "downloadable-content",
+    "family-sharing",
+    "full-controller-support",
+    "multi-player",
+    "online-co-op",
+    "online-pvp",
+    "pvp",
+    "remote-play-on-phone",
+    "remote-play-on-tablet",
+    "remote-play-on-tv",
+    "single-player",
+    "steam-cloud",
+    "steam-leaderboards"
+  ],
+  "platforms": [
+    "windows"
+  ],
+  "supportedLanguages": [
+    "English",
+    "French",
+    "Italian",
+    "German",
+    "Spanish - Spain",
+    "Japanese",
+    "Korean",
+    "Portuguese - Brazil",
+    "Russian",
+    "Simplified Chinese",
+    "Turkish"
+  ],
+  "externalIds": {
+    "wikidata": "Q113175749",
+    "igdb": "risk-of-rain-2-survivors-of-the-void",
+    "steam": "1607890"
+  },
+  "links": {
+    "official": "https://www.riskofrain.com/",
+    "steam": "https://store.steampowered.com/app/1607890/",
+    "wikidata": "https://www.wikidata.org/wiki/Q113175749"
+  },
+  "media": {
+    "header": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/header.jpg",
+      "type": "header",
+      "source": "steam",
+      "retrievedAt": "2026-12-06",
+      "rights": "reference-only"
+    },
+    "capsule": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/capsule_231x87.jpg",
+      "type": "capsule",
+      "source": "steam",
+      "retrievedAt": "2026-12-06",
+      "rights": "reference-only"
+    },
+    "background": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/page_bg_raw.jpg",
+      "type": "background",
+      "source": "steam",
+      "retrievedAt": "2026-12-06",
+      "rights": "reference-only"
+    },
+    "screenshots": [
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/ss_c36cd156f0a25a296dc426e3a9d7356eeece0147.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/ss_ff71496d5397f213e8d15abcfa7ff1a6f9ebfaed.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/ss_bb92c096288115a7431512c200d28c84aaf3a505.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/ss_6dcd4b28d069420fd8fceb04ac1ed8afe7ccc526.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/ss_0581719e3ce4dee3a9480d109edcbb0509b8e1cb.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/ss_325f9e23e234e7e183c21f43bf02d9b0c315eac4.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      },
+      {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607890/ss_eebadc943e258031f9589b3da0d0b416d0c62ffb.1920x1080.jpg",
+        "type": "screenshot",
+        "source": "steam",
+        "retrievedAt": "2026-12-06",
+        "rights": "reference-only"
+      }
+    ]
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": null,
+  "relations": {
+    "parentGame": "risk-of-rain-2",
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": {
+      "reviewCount": 6202,
+      "positiveCount": 5479,
+      "negativeCount": 723,
+      "positivePercentage": 88.3,
+      "negativePercentage": 11.7,
+      "reviewScoreDescription": "Very Positive",
+      "currentPlayers": 0,
+      "retrievedAt": "2026-12-06"
+    },
+    "reviewVelocity": {
+      "method": "lifetime-average",
+      "reviewsPerDay": 3.56,
+      "reviewsPerMonth": 108.4,
+      "windowDays": 1742,
+      "recentReviewGrowth": null,
+      "observations": 1
+    }
+  },
+  "sources": [
+    {
+      "type": "steam",
+      "url": "https://store.steampowered.com/app/1607890/",
+      "retrievedAt": "2026-12-06"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q113175749",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
+}

@@ -15,7 +15,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q7643396",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -40,7 +40,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q7643396"
+    "wikidata": "Q7643396",
+    "igdb": "supergiant-games"
   },
   "logo": null,
   "classification": {
@@ -68,7 +69,7 @@
     "gameCount": 5,
     "developedCount": 5,
     "publishedCount": 5,
-    "totalSteamReviews": 514062,
+    "totalSteamReviews": 517370,
     "averagePositivePercentage": 94.6,
     "weightedPositivePercentage": 96.8,
     "mostReviewedGame": "hades",
@@ -85,11 +86,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q7643396",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

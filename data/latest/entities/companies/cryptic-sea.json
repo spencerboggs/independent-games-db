@@ -33,24 +33,25 @@
   },
   "games": {
     "developed": [
+      "golf-for-workgroups",
       "sub-rosa"
     ],
     "published": []
   },
   "statistics": {
-    "gameCount": 1,
-    "developedCount": 1,
+    "gameCount": 2,
+    "developedCount": 2,
     "publishedCount": 0,
-    "totalSteamReviews": 3396,
-    "averagePositivePercentage": 69,
-    "weightedPositivePercentage": 69,
+    "totalSteamReviews": 3489,
+    "averagePositivePercentage": 74.5,
+    "weightedPositivePercentage": 69.2,
     "mostReviewedGame": "sub-rosa",
     "mostRecentRelease": "sub-rosa",
-    "firstRelease": "sub-rosa",
+    "firstRelease": "golf-for-workgroups",
     "technologyCount": 0,
     "engineCount": 0,
     "engines": []
   },
   "sources": [],
-  "lastUpdated": "2026-09-30T09:34:48.857Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

@@ -14,7 +14,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q32904821",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -37,7 +37,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q32904821"
+    "wikidata": "Q32904821",
+    "igdb": "nerial"
   },
   "logo": null,
   "classification": {
@@ -53,20 +54,21 @@
       "reigns-game-of-thrones",
       "reigns-her-majesty",
       "reigns-kings-and-queens",
+      "reigns-the-witcher",
       "reigns-three-kingdoms",
       "the-crush-house"
     ],
     "published": []
   },
   "statistics": {
-    "gameCount": 8,
-    "developedCount": 8,
+    "gameCount": 9,
+    "developedCount": 9,
     "publishedCount": 0,
-    "totalSteamReviews": 14798,
-    "averagePositivePercentage": 78.3,
-    "weightedPositivePercentage": 85.1,
+    "totalSteamReviews": 15162,
+    "averagePositivePercentage": 78.9,
+    "weightedPositivePercentage": 85,
     "mostReviewedGame": "reigns",
-    "mostRecentRelease": "the-crush-house",
+    "mostRecentRelease": "reigns-the-witcher",
     "firstRelease": "reigns",
     "technologyCount": 1,
     "engineCount": 1,
@@ -78,8 +80,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q32904821",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

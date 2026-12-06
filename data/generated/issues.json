@@ -2,6 +2,24 @@
   {
     "kind": "potential-duplicate",
     "entityType": "game",
+    "subject": "hyper-meteor",
+    "related": [
+      "hyper-meteor-2023"
+    ],
+    "message": "\"Hyper Meteor\" (hyper-meteor) and \"HYPER METEOR\" (hyper-meteor-2023) share a title and developer",
+    "details": {
+      "a": {
+        "wikidata": "Q107317060",
+        "igdb": "hyper-meteor"
+      },
+      "b": {
+        "steam": "1425590"
+      }
+    }
+  },
+  {
+    "kind": "potential-duplicate",
+    "entityType": "game",
     "subject": "worms",
     "related": [
       "worms-2007"
@@ -918,6 +936,40 @@
   {
     "kind": "source-conflict",
     "entityType": "game",
+    "subject": "gorogoa",
+    "related": [],
+    "field": "developers",
+    "message": "steam and wikidata disagree on developers for \"Gorogoa\"",
+    "details": {
+      "chosen": {
+        "source": "steam",
+        "value": [
+          "Buried Signal"
+        ],
+        "ids": [
+          "buried-signal"
+        ]
+      },
+      "other": {
+        "source": "wikidata",
+        "value": [
+          "Jason Roberts"
+        ]
+      },
+      "unmatched": [
+        {
+          "name": "Jason Roberts",
+          "ids": {
+            "wikidata": "Q119728089"
+          },
+          "suggestions": []
+        }
+      ]
+    }
+  },
+  {
+    "kind": "source-conflict",
+    "entityType": "game",
     "subject": "haste",
     "related": [
       "landfall"
@@ -1314,10 +1366,12 @@
       "chosen": {
         "source": "steam",
         "value": [
-          "Focus Entertainment"
+          "Focus Entertainment",
+          "Pathea Games"
         ],
         "ids": [
-          "focus-entertainment"
+          "focus-entertainment",
+          "pathea-games"
         ]
       },
       "other": {

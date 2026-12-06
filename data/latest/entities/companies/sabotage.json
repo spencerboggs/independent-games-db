@@ -14,7 +14,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q122277804",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -35,7 +35,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q122277804"
+    "wikidata": "Q122277804",
+    "igdb": "sabotage"
   },
   "logo": null,
   "classification": {
@@ -54,8 +55,8 @@
     "gameCount": 2,
     "developedCount": 2,
     "publishedCount": 0,
-    "totalSteamReviews": 13684,
-    "averagePositivePercentage": 84.7,
+    "totalSteamReviews": 13758,
+    "averagePositivePercentage": 84.6,
     "weightedPositivePercentage": 92.2,
     "mostReviewedGame": "the-messenger",
     "mostRecentRelease": "the-messenger-picnic-panic-dlc",
@@ -70,8 +71,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q122277804",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

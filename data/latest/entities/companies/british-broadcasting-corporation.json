@@ -1,8 +1,9 @@
 {
   "id": "british-broadcasting-corporation",
-  "name": "British Broadcasting Corporation",
+  "name": "BBC",
   "aliases": [
-    "BBC"
+    "Beeb",
+    "British Broadcasting Corporation"
   ],
   "roles": [
     "developer"
@@ -14,7 +15,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q9531",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -70,8 +71,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q9531",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

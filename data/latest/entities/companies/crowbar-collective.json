@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q33543336",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -33,7 +33,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q33543336"
+    "wikidata": "Q33543336",
+    "igdb": "crowbar-collective"
   },
   "logo": null,
   "classification": {
@@ -51,9 +52,9 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 1257,
-    "averagePositivePercentage": 61.8,
-    "weightedPositivePercentage": 61.8,
+    "totalSteamReviews": 1298,
+    "averagePositivePercentage": 60.6,
+    "weightedPositivePercentage": 60.6,
     "mostReviewedGame": "rogue-point",
     "mostRecentRelease": "rogue-point",
     "firstRelease": "rogue-point",
@@ -65,8 +66,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q33543336",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

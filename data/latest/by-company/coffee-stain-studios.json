@@ -32,7 +32,7 @@
         "unreal-engine"
       ],
       "steamAppId": "265930",
-      "reviewCount": 70389,
+      "reviewCount": 70490,
       "positivePercentage": 90.9
     },
     {
@@ -62,8 +62,8 @@
       ],
       "engines": [],
       "steamAppId": "1762930",
-      "reviewCount": 1273,
-      "positivePercentage": 88.8
+      "reviewCount": 1315,
+      "positivePercentage": 89
     },
     {
       "id": "i-love-strawberries",
@@ -73,7 +73,10 @@
       "developers": [
         "coffee-stain-studios"
       ],
-      "publishers": [],
+      "publishers": [
+        "atari-inc",
+        "coffee-stain-studios"
+      ],
       "platforms": [],
       "genres": [],
       "engines": [],
@@ -106,7 +109,7 @@
         "unreal-engine"
       ],
       "steamAppId": "91600",
-      "reviewCount": 3367,
+      "reviewCount": 3372,
       "positivePercentage": 89.2
     },
     {
@@ -135,7 +138,7 @@
         "unreal-engine"
       ],
       "steamAppId": "210770",
-      "reviewCount": 14391,
+      "reviewCount": 14395,
       "positivePercentage": 89.9
     },
     {
@@ -164,7 +167,7 @@
         "unreal-engine"
       ],
       "steamAppId": "526870",
-      "reviewCount": 282006,
+      "reviewCount": 286198,
       "positivePercentage": 97.3
     },
     {
@@ -189,9 +192,29 @@
       ],
       "engines": [],
       "steamAppId": "235250",
-      "reviewCount": 1584,
+      "reviewCount": 1583,
       "positivePercentage": 86.4
     }
   ],
-  "published": []
+  "published": [
+    {
+      "id": "i-love-strawberries",
+      "title": "I Love Strawberries",
+      "type": "game",
+      "releaseDate": "2010",
+      "developers": [
+        "coffee-stain-studios"
+      ],
+      "publishers": [
+        "atari-inc",
+        "coffee-stain-studios"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    }
+  ]
 }

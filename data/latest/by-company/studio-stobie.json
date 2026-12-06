@@ -1,0 +1,33 @@
+{
+  "id": "studio-stobie",
+  "name": "Studio Stobie",
+  "developed": [
+    {
+      "id": "radio-rain",
+      "title": "Radio Rain",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "studio-stobie"
+      ],
+      "publishers": [
+        "team-cherry"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "2d-platform-game",
+        "action",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "4960150",
+      "reviewCount": null,
+      "positivePercentage": null
+    }
+  ],
+  "published": []
+}

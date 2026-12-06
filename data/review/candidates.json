@@ -1,5 +1,3220 @@
 [
   {
+    "id": "new-company:2awesome-studio:0551b754d80f",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "2awesome-studio"
+    },
+    "title": "New company: 2Awesome Studio",
+    "summary": "Discovered as developer of AK-xolotl: Together. Not yet in the curated set.",
+    "details": {
+      "name": "2Awesome Studio",
+      "aliases": [
+        "2Awesome Partners"
+      ],
+      "externalIds": {
+        "wikidata": "Q110645087",
+        "igdb": "2awesome-studio"
+      },
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "ak-xolotl-together"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:atari-inc:c49e2eab478c",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "atari-inc"
+    },
+    "title": "New company: Atari, Inc.",
+    "summary": "Discovered as publisher of I Love Strawberries. Not yet in the curated set.",
+    "details": {
+      "name": "Atari, Inc.",
+      "aliases": [
+        "Atari",
+        "Atari Inc.",
+        "WCI Games Inc."
+      ],
+      "externalIds": {
+        "wikidata": "Q13409231",
+        "igdb": "atari-inc"
+      },
+      "country": "US",
+      "parent": "Warner Communications",
+      "games": {
+        "developed": [],
+        "published": [
+          "i-love-strawberries"
+        ]
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:deep-field-games:853dee7090dd",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "deep-field-games"
+    },
+    "title": "New company: Deep Field Games",
+    "summary": "Discovered as developer of Abiotic Factor. Not yet in the curated set.",
+    "details": {
+      "name": "Deep Field Games",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "abiotic-factor"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:dinogod:15aac6ee585c",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "dinogod"
+    },
+    "title": "New company: DINOGOD",
+    "summary": "Discovered as developer of Bounty Star. Not yet in the curated set.",
+    "details": {
+      "name": "DINOGOD",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "bounty-star"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:fromsoftware-inc:7b3a1a1c0033",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "fromsoftware-inc"
+    },
+    "title": "New company: FromSoftware",
+    "summary": "Discovered as developer of Metal Wolf Chaos XD. Not yet in the curated set.",
+    "details": {
+      "name": "FromSoftware",
+      "aliases": [
+        "From Software",
+        "FromSoftware, Inc",
+        "FromSoftware, Inc."
+      ],
+      "externalIds": {
+        "wikidata": "Q2414469",
+        "igdb": "fromsoftware"
+      },
+      "country": "JP",
+      "parent": "Kadokawa Corporation",
+      "games": {
+        "developed": [
+          "metal-wolf-chaos-xd"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:furcula:6768cda5268d",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "furcula"
+    },
+    "title": "New company: Furcula",
+    "summary": "Discovered as developer of Morsels. Not yet in the curated set.",
+    "details": {
+      "name": "Furcula",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "morsels"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:good-shepherd-entertainment:ae9a29cd39d1",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "good-shepherd-entertainment"
+    },
+    "title": "New company: Good Shepherd Entertainment",
+    "summary": "Discovered as publisher of Breach & Clear: Deadline Rebirth (2016). Not yet in the curated set.",
+    "details": {
+      "name": "Good Shepherd Entertainment",
+      "aliases": [
+        "Gambitious BV",
+        "Gambitious Digital Entertainment"
+      ],
+      "externalIds": {
+        "wikidata": "Q5519649",
+        "igdb": "good-shepherd-entertainment"
+      },
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [],
+        "published": [
+          "breach-and-clear-deadline-rebirth-2016"
+        ]
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:great-ape-games:28681a695f6d",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "great-ape-games"
+    },
+    "title": "New company: Great Ape Games",
+    "summary": "Discovered as developer of The Lost Wild. Not yet in the curated set.",
+    "details": {
+      "name": "Great Ape Games",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "the-lost-wild"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:gritty-games:ca7816645f63",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "gritty-games"
+    },
+    "title": "New company: Gritty Games",
+    "summary": "Discovered as developer of Lorn Vale. Not yet in the curated set.",
+    "details": {
+      "name": "Gritty Games",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "lorn-vale"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:gun-media:1ca79842a9f4",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "gun-media"
+    },
+    "title": "New company: Gun Media",
+    "summary": "Discovered as developer of Breach & Clear: Deadline Rebirth (2016). Not yet in the curated set.",
+    "details": {
+      "name": "Gun Media",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "breach-and-clear-deadline-rebirth-2016"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:makoto-koji:3fdbb259f294",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "makoto-koji"
+    },
+    "title": "New company: Makoto Koji",
+    "summary": "Discovered as developer of The Botanist and the Translator. Not yet in the curated set.",
+    "details": {
+      "name": "Makoto Koji",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "the-botanist-and-the-translator"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:mighty-rabbit-studios:7dcb40e77118",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "mighty-rabbit-studios"
+    },
+    "title": "New company: Mighty Rabbit Studios",
+    "summary": "Discovered as developer of Breach & Clear: Deadline Rebirth (2016). Not yet in the curated set.",
+    "details": {
+      "name": "Mighty Rabbit Studios",
+      "aliases": [],
+      "externalIds": {
+        "wikidata": "Q18154650",
+        "igdb": "mighty-rabbit-studios"
+      },
+      "country": "US",
+      "parent": null,
+      "games": {
+        "developed": [
+          "breach-and-clear-deadline-rebirth-2016"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:nitro-games:8bfe0b87c3b7",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "nitro-games"
+    },
+    "title": "New company: Nitro Games",
+    "summary": "Discovered as developer of Alan Wake: The Signal. Not yet in the curated set.",
+    "details": {
+      "name": "Nitro Games",
+      "aliases": [],
+      "externalIds": {
+        "wikidata": "Q3342214",
+        "igdb": "nitro-games"
+      },
+      "country": "FI",
+      "parent": null,
+      "games": {
+        "developed": [
+          "alan-wake-the-signal"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:rohan-fraser:c9b725a956e2",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "rohan-fraser"
+    },
+    "title": "New company: Rohan Fraser",
+    "summary": "Discovered as developer of Blokkan: Secret of the Walking City. Not yet in the curated set.",
+    "details": {
+      "name": "Rohan Fraser",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "blokkan-secret-of-the-walking-city"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:ronimo-games:3c3aec339d3a",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "ronimo-games"
+    },
+    "title": "New company: Ronimo Games",
+    "summary": "Discovered as developer of Blightbound. Not yet in the curated set.",
+    "details": {
+      "name": "Ronimo Games",
+      "aliases": [
+        "Banana Games",
+        "Ronimo Games BV"
+      ],
+      "externalIds": {
+        "wikidata": "Q7365709",
+        "igdb": "ronimo-games"
+      },
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "blightbound"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:shaun-inman:7aca862cd8d2",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "shaun-inman"
+    },
+    "title": "New company: Shaun Inman",
+    "summary": "Discovered as developer of Ratcheteer DX. Not yet in the curated set.",
+    "details": {
+      "name": "Shaun Inman",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "ratcheteer-dx"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:singlecore:1370fe95d2ba",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "singlecore"
+    },
+    "title": "New company: Singlecore",
+    "summary": "Discovered as developer of Exit the Gungeon. Not yet in the curated set.",
+    "details": {
+      "name": "Singlecore",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "exit-the-gungeon"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:studio-stobie:413f5c1073ba",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "studio-stobie"
+    },
+    "title": "New company: Studio Stobie",
+    "summary": "Discovered as developer of Radio Rain. Not yet in the curated set.",
+    "details": {
+      "name": "Studio Stobie",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "radio-rain"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:team-lazerbeam:b63359244b16",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "team-lazerbeam"
+    },
+    "title": "New company: Team Lazerbeam",
+    "summary": "Discovered as developer of Shroom and Gloom. Not yet in the curated set.",
+    "details": {
+      "name": "Team Lazerbeam",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "shroom-and-gloom"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-company:third-shift:44c7f7b78213",
+    "related": [],
+    "category": "new-company",
+    "subject": {
+      "type": "company",
+      "id": "third-shift"
+    },
+    "title": "New company: Third Shift",
+    "summary": "Discovered as developer of Forever Ago. Not yet in the curated set.",
+    "details": {
+      "name": "Third Shift",
+      "aliases": [],
+      "externalIds": {},
+      "country": null,
+      "parent": null,
+      "games": {
+        "developed": [
+          "forever-ago"
+        ],
+        "published": []
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:abiotic-factor:743f74d2e1fd",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "abiotic-factor"
+    },
+    "title": "New game: Abiotic Factor",
+    "summary": "game, 2025-07-22; developers: Deep Field Games; publishers: Playstack.",
+    "details": {
+      "title": "Abiotic Factor",
+      "type": "game",
+      "releaseDate": "2025-07-22",
+      "developers": [
+        "deep-field-games"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "externalIds": {
+        "wikidata": "Q126692853",
+        "igdb": "abiotic-factor",
+        "steam": "427410"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/427410/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126692853",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:agents-of-storm:00c53716ecab",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "agents-of-storm"
+    },
+    "title": "New game: Agents of Storm",
+    "summary": "game, 2014; developers: Remedy Entertainment; publishers: none.",
+    "details": {
+      "title": "Agents of Storm",
+      "type": "game",
+      "releaseDate": "2014",
+      "developers": [
+        "remedy-entertainment"
+      ],
+      "publishers": [],
+      "externalIds": {
+        "wikidata": "Q29840378",
+        "igdb": "agents-of-storm"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q29840378",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:ak-xolotl-together:42a351b91c61",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "ak-xolotl-together"
+    },
+    "title": "New game: AK-xolotl: Together",
+    "summary": "game, 2023-09-14; developers: 2Awesome Studio; publishers: Playstack.",
+    "details": {
+      "title": "AK-xolotl: Together",
+      "type": "game",
+      "releaseDate": "2023-09-14",
+      "developers": [
+        "2awesome-studio"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "externalIds": {
+        "wikidata": "Q122662152",
+        "igdb": "ak-xolotl",
+        "steam": "1479140"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1479140/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q122662152",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:alan-wake-the-signal:a4440e6c49f0",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "alan-wake-the-signal"
+    },
+    "title": "New game: Alan Wake: The Signal",
+    "summary": "dlc, no release date; developers: Nitro Games, Remedy Entertainment; publishers: none.",
+    "details": {
+      "title": "Alan Wake: The Signal",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "nitro-games",
+        "remedy-entertainment"
+      ],
+      "publishers": [],
+      "externalIds": {
+        "wikidata": "Q110160594",
+        "igdb": "alan-wake-the-signal"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110160594",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:alan-wake-the-writer:e8fb06f9cfce",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "alan-wake-the-writer"
+    },
+    "title": "New game: Alan Wake: The Writer",
+    "summary": "dlc, no release date; developers: Remedy Entertainment; publishers: none.",
+    "details": {
+      "title": "Alan Wake: The Writer",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "remedy-entertainment"
+      ],
+      "publishers": [],
+      "externalIds": {
+        "wikidata": "Q110160601",
+        "igdb": "alan-wake-the-writer"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110160601",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:all-army-attack:b0568ba76aaf",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "all-army-attack"
+    },
+    "title": "New game: All Army Attack",
+    "summary": "game, 2027; developers: Blacklight Interactive; publishers: Devolver Digital.",
+    "details": {
+      "title": "All Army Attack",
+      "type": "game",
+      "releaseDate": "2027",
+      "developers": [
+        "blacklight-interactive"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q142153245",
+        "steam": "4128840"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/4128840/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142153245",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:blightbound:4fa632293f85",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "blightbound"
+    },
+    "title": "New game: Blightbound",
+    "summary": "game, 2021-07-27; developers: Ronimo Games; publishers: Devolver Digital.",
+    "details": {
+      "title": "Blightbound",
+      "type": "game",
+      "releaseDate": "2021-07-27",
+      "developers": [
+        "ronimo-games"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q114945776",
+        "igdb": "blightbound",
+        "steam": "1263070"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1263070/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q114945776",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:blokkan-secret-of-the-walking-city:f6063952b973",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "blokkan-secret-of-the-walking-city"
+    },
+    "title": "New game: Blokkan: Secret of the Walking City",
+    "summary": "game, no release date; developers: Rohan Fraser; publishers: Team Cherry.",
+    "details": {
+      "title": "Blokkan: Secret of the Walking City",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "rohan-fraser"
+      ],
+      "publishers": [
+        "team-cherry"
+      ],
+      "externalIds": {
+        "wikidata": "Q142329984",
+        "igdb": "blokkan-secret-of-the-walking-city",
+        "steam": "5571470"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/5571470/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142329984",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:boogie-loops:8c42054b1a09",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "boogie-loops"
+    },
+    "title": "New game: Boogie Loops",
+    "summary": "game, no release date; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Boogie Loops",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317046",
+        "igdb": "boogie-loops"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317046",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:botsu:db8a9d7f4ac4",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "botsu"
+    },
+    "title": "New game: BOTSU",
+    "summary": "game, no release date; developers: none; publishers: Devolver Digital.",
+    "details": {
+      "title": "BOTSU",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q134965750",
+        "igdb": "botsu",
+        "steam": "885160"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134965750",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:bounty-star:9d4c1d43e120",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "bounty-star"
+    },
+    "title": "New game: Bounty Star",
+    "summary": "game, 2025-10-23; developers: DINOGOD; publishers: Annapurna Interactive.",
+    "details": {
+      "title": "Bounty Star",
+      "type": "game",
+      "releaseDate": "2025-10-23",
+      "developers": [
+        "dinogod"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "externalIds": {
+        "wikidata": "Q134990750",
+        "igdb": "bounty-star",
+        "steam": "1497430"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1497430/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134990750",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:breach-and-clear-deadline-rebirth-2016:fff4f0416777",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "breach-and-clear-deadline-rebirth-2016"
+    },
+    "title": "New game: Breach & Clear: Deadline Rebirth (2016)",
+    "summary": "game, 2015-07-20; developers: Gun Media, Mighty Rabbit Studios; publishers: Devolver Digital, Good Shepherd Entertainment.",
+    "details": {
+      "title": "Breach & Clear: Deadline Rebirth (2016)",
+      "type": "game",
+      "releaseDate": "2015-07-20",
+      "developers": [
+        "gun-media",
+        "mighty-rabbit-studios"
+      ],
+      "publishers": [
+        "devolver-digital",
+        "good-shepherd-entertainment"
+      ],
+      "externalIds": {
+        "wikidata": "Q26320445",
+        "igdb": "breach-and-clear-deadline",
+        "steam": "310890"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/310890/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q26320445",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:casual-birder:2cf5a4c9c7df",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "casual-birder"
+    },
+    "title": "New game: Casual Birder",
+    "summary": "game, 2021-09-15; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Casual Birder",
+      "type": "game",
+      "releaseDate": "2021-09-15",
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317047",
+        "igdb": "casual-birder"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317047",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:dead-cells-rise-of-the-giant:f602de69a430",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "dead-cells-rise-of-the-giant"
+    },
+    "title": "New game: Dead Cells: Rise of the Giant",
+    "summary": "dlc, no release date; developers: Motion Twin; publishers: Motion Twin.",
+    "details": {
+      "title": "Dead Cells: Rise of the Giant",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "motion-twin"
+      ],
+      "publishers": [
+        "motion-twin"
+      ],
+      "externalIds": {
+        "wikidata": "Q96239094",
+        "igdb": "dead-cells-rise-of-the-giant"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q96239094",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:demonquest-85:f1cff0e25568",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "demonquest-85"
+    },
+    "title": "New game: DemonQuest 85",
+    "summary": "game, no release date; developers: none; publishers: Panic.",
+    "details": {
+      "title": "DemonQuest 85",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317050",
+        "igdb": "demon-quest-85"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317050",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:devolverland-expo:89a49e5955be",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "devolverland-expo"
+    },
+    "title": "New game: Devolverland Expo",
+    "summary": "game, 2020-07-11; developers: Flying Wild Hog; publishers: Devolver Digital.",
+    "details": {
+      "title": "Devolverland Expo",
+      "type": "game",
+      "releaseDate": "2020-07-11",
+      "developers": [
+        "flying-wild-hog"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q122314112",
+        "igdb": "devolverland-expo",
+        "steam": "1283220"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1283220/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q122314112",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:divinity-fallen-heroes:c8b3ecec4e84",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "divinity-fallen-heroes"
+    },
+    "title": "New game: Divinity: Fallen Heroes",
+    "summary": "game, no release date; developers: Larian Studios; publishers: none.",
+    "details": {
+      "title": "Divinity: Fallen Heroes",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "larian-studios"
+      ],
+      "publishers": [],
+      "externalIds": {
+        "wikidata": "Q106906530",
+        "igdb": "divinity-fallen-heroes"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q106906530",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:divinity-ii-flames-of-vengeance:fc53130129e2",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "divinity-ii-flames-of-vengeance"
+    },
+    "title": "New game: Divinity II: Flames of Vengeance",
+    "summary": "expansion, no release date; developers: Larian Studios; publishers: none.",
+    "details": {
+      "title": "Divinity II: Flames of Vengeance",
+      "type": "expansion",
+      "releaseDate": null,
+      "developers": [
+        "larian-studios"
+      ],
+      "publishers": [],
+      "externalIds": {
+        "wikidata": "Q110155722",
+        "igdb": "divinity-ii-flames-of-vengeance"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110155722",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:echoic-memory:696d70c6104c",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "echoic-memory"
+    },
+    "title": "New game: Echoic Memory",
+    "summary": "game, no release date; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Echoic Memory",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317053",
+        "igdb": "echoic-memory"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317053",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:eitr:21780c16a922",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "eitr"
+    },
+    "title": "New game: Eitr",
+    "summary": "game, no release date; developers: none; publishers: Devolver Digital.",
+    "details": {
+      "title": "Eitr",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q140530062",
+        "igdb": "eitr"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140530062",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:exit-the-gungeon:3d8ea81105b8",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "exit-the-gungeon"
+    },
+    "title": "New game: Exit the Gungeon",
+    "summary": "game, 2020-03-17; developers: Dodge Roll, Singlecore; publishers: Devolver Digital.",
+    "details": {
+      "title": "Exit the Gungeon",
+      "type": "game",
+      "releaseDate": "2020-03-17",
+      "developers": [
+        "dodge-roll",
+        "singlecore"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q96203718",
+        "igdb": "exit-the-gungeon",
+        "steam": "1209490"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1209490/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q96203718",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:forever-ago:7f578b62248d",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "forever-ago"
+    },
+    "title": "New game: Forever Ago",
+    "summary": "game, 2026-10-08; developers: Third Shift; publishers: Annapurna Interactive.",
+    "details": {
+      "title": "Forever Ago",
+      "type": "game",
+      "releaseDate": "2026-10-08",
+      "developers": [
+        "third-shift"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "externalIds": {
+        "wikidata": "Q134968142",
+        "igdb": "forever-ago",
+        "steam": "1215940"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1215940/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134968142",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:fork-parkers-holiday-profit-hike:e990f739dd1f",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "fork-parkers-holiday-profit-hike"
+    },
+    "title": "New game: Fork Parker's Holiday Profit Hike",
+    "summary": "game, 2014-12-18; developers: Dodge Roll; publishers: Devolver Digital.",
+    "details": {
+      "title": "Fork Parker's Holiday Profit Hike",
+      "type": "game",
+      "releaseDate": "2014-12-18",
+      "developers": [
+        "dodge-roll"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q124065934",
+        "igdb": "fork-parkers-holiday-profit-hike",
+        "steam": "339120"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/339120/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124065934",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:forrest-byrnes-up-in-smoke:4ccab8048b81",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "forrest-byrnes-up-in-smoke"
+    },
+    "title": "New game: Forrest Byrnes: Up in Smoke",
+    "summary": "game, no release date; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Forrest Byrnes: Up in Smoke",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317057",
+        "igdb": "forrest-byrnes-up-in-smoke"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317057",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:golf-for-workgroups:e44489a1cfab",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "golf-for-workgroups"
+    },
+    "title": "New game: Golf for Workgroups",
+    "summary": "game, 2017-04-06; developers: Cryptic Sea; publishers: Devolver Digital.",
+    "details": {
+      "title": "Golf for Workgroups",
+      "type": "game",
+      "releaseDate": "2017-04-06",
+      "developers": [
+        "cryptic-sea"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q124066274",
+        "igdb": "golf-for-workgroups",
+        "steam": "572160"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/572160/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124066274",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:heave-ho-2:a86d0842e6dd",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "heave-ho-2"
+    },
+    "title": "New game: Heave Ho 2",
+    "summary": "game, 2026-07-16; developers: Le Cartel; publishers: Devolver Digital.",
+    "details": {
+      "title": "Heave Ho 2",
+      "type": "game",
+      "releaseDate": "2026-07-16",
+      "developers": [
+        "le-cartel-studio"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q138605340",
+        "igdb": "heave-ho-2",
+        "steam": "2802740"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/2802740/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138605340",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:hokko-spaces:a0d78629fa3d",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "hokko-spaces"
+    },
+    "title": "New game: Hokko Spaces",
+    "summary": "game, 2026-10-29; developers: Wonderscope; publishers: Team17.",
+    "details": {
+      "title": "Hokko Spaces",
+      "type": "game",
+      "releaseDate": "2026-10-29",
+      "developers": [
+        "wonderscope-games"
+      ],
+      "publishers": [
+        "team17"
+      ],
+      "externalIds": {
+        "wikidata": "Q141955085",
+        "steam": "2907400"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/2907400/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141955085",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:lorn-vale:89a3654a6065",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "lorn-vale"
+    },
+    "title": "New game: Lorn Vale",
+    "summary": "game, no release date; developers: Gritty Games; publishers: Playstack.",
+    "details": {
+      "title": "Lorn Vale",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "gritty-games"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "externalIds": {
+        "wikidata": "Q135050851",
+        "igdb": "lorn-vale",
+        "steam": "2869850"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/2869850/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135050851",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:metal-wolf-chaos-xd:4500f5e0575b",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "metal-wolf-chaos-xd"
+    },
+    "title": "New game: Metal Wolf Chaos XD",
+    "summary": "game, 2019-08-06; developers: FromSoftware, General Arcade; publishers: Devolver Digital.",
+    "details": {
+      "title": "Metal Wolf Chaos XD",
+      "type": "game",
+      "releaseDate": "2019-08-06",
+      "developers": [
+        "fromsoftware-inc",
+        "general-arcade"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q135454230",
+        "igdb": "metal-wolf-chaos-xd",
+        "steam": "820630"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/820630/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135454230",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:mighty-cuphead-adventure:871536a2819b",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "mighty-cuphead-adventure"
+    },
+    "title": "New game: Mighty Cuphead Adventure",
+    "summary": "game, no release date; developers: Studio MDHR; publishers: Studio MDHR.",
+    "details": {
+      "title": "Mighty Cuphead Adventure",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "studio-mdhr"
+      ],
+      "publishers": [
+        "studio-mdhr"
+      ],
+      "externalIds": {
+        "wikidata": "Q140073833",
+        "igdb": "mighty-cuphead-adventure"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140073833",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:minecraft-nintendo-switch-edition:fefd6e5bcbea",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "minecraft-nintendo-switch-edition"
+    },
+    "title": "New game: Minecraft: Nintendo Switch Edition",
+    "summary": "game, 2017-05-11; developers: Mojang Studios; publishers: Mojang Studios.",
+    "details": {
+      "title": "Minecraft: Nintendo Switch Edition",
+      "type": "game",
+      "releaseDate": "2017-05-11",
+      "developers": [
+        "mojang"
+      ],
+      "publishers": [
+        "mojang"
+      ],
+      "externalIds": {
+        "wikidata": "Q138152807",
+        "igdb": "minecraft-nintendo-switch-edition"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138152807",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:minecraft-pi-edition:6a1d4335e975",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "minecraft-pi-edition"
+    },
+    "title": "New game: Minecraft: Pi Edition",
+    "summary": "game, 2013-02-11; developers: Markus Persson, Mojang Studios; publishers: Mojang Studios.",
+    "details": {
+      "title": "Minecraft: Pi Edition",
+      "type": "game",
+      "releaseDate": "2013-02-11",
+      "developers": [
+        "markus-persson",
+        "mojang"
+      ],
+      "publishers": [
+        "mojang"
+      ],
+      "externalIds": {
+        "wikidata": "Q21004151",
+        "igdb": "minecraft-pi-edition"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21004151",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:morsels:01d5779373fc",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "morsels"
+    },
+    "title": "New game: Morsels",
+    "summary": "game, 2025-11-18; developers: Furcula; publishers: Annapurna Interactive.",
+    "details": {
+      "title": "Morsels",
+      "type": "game",
+      "releaseDate": "2025-11-18",
+      "developers": [
+        "furcula"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "externalIds": {
+        "wikidata": "Q129941116",
+        "igdb": "morsels",
+        "steam": "1719040"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1719040/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q129941116",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:mortal-shell-the-virtuous-cycle:c16e5a60c385",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "mortal-shell-the-virtuous-cycle"
+    },
+    "title": "New game: Mortal Shell: The Virtuous Cycle",
+    "summary": "dlc, 2021-08-18; developers: Cold Symmetry; publishers: Playstack.",
+    "details": {
+      "title": "Mortal Shell: The Virtuous Cycle",
+      "type": "dlc",
+      "releaseDate": "2021-08-18",
+      "developers": [
+        "cold-symmetry"
+      ],
+      "publishers": [
+        "playstack"
+      ],
+      "externalIds": {
+        "wikidata": "Q107697187",
+        "igdb": "mortal-shell-the-virtuous-cycle",
+        "steam": "1672210"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1672210/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107697187",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:my-friend-pedro-ripe-for-revenge:ad05348825dd",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "my-friend-pedro-ripe-for-revenge"
+    },
+    "title": "New game: My Friend Pedro: Ripe for Revenge",
+    "summary": "game, 2021-08-05; developers: none; publishers: Devolver Digital.",
+    "details": {
+      "title": "My Friend Pedro: Ripe for Revenge",
+      "type": "game",
+      "releaseDate": "2021-08-05",
+      "developers": [],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q107860997",
+        "igdb": "my-friend-pedro-ripe-for-revenge"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107860997",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:neva-prologue:2130fead8256",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "neva-prologue"
+    },
+    "title": "New game: Neva: Prologue",
+    "summary": "dlc, 2026-02-19; developers: Nomada Studio; publishers: Devolver Digital.",
+    "details": {
+      "title": "Neva: Prologue",
+      "type": "dlc",
+      "releaseDate": "2026-02-19",
+      "developers": [
+        "nomada-studio"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q138242529",
+        "igdb": "neva-prologue",
+        "steam": "3905410"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/3905410/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q138242529",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:omaze:95ddbf79b8cc",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "omaze"
+    },
+    "title": "New game: Omaze",
+    "summary": "game, no release date; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Omaze",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317064",
+        "igdb": "omaze"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317064",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:pick-pack-pup:1aec9836968c",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "pick-pack-pup"
+    },
+    "title": "New game: Pick Pack Pup",
+    "summary": "game, no release date; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Pick Pack Pup",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317067",
+        "igdb": "pick-pack-pup"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317067",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:poinpy:3eee1f87b1fe",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "poinpy"
+    },
+    "title": "New game: Poinpy",
+    "summary": "game, no release date; developers: none; publishers: Devolver Digital.",
+    "details": {
+      "title": "Poinpy",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q115915308",
+        "igdb": "poinpy"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q115915308",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:radio-rain:0e2ab618b815",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "radio-rain"
+    },
+    "title": "New game: Radio Rain",
+    "summary": "game, no release date; developers: Studio Stobie; publishers: Team Cherry.",
+    "details": {
+      "title": "Radio Rain",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "studio-stobie"
+      ],
+      "publishers": [
+        "team-cherry"
+      ],
+      "externalIds": {
+        "wikidata": "Q142329986",
+        "igdb": "radio-rain",
+        "steam": "4960150"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/4960150/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142329986",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:ratcheteer-dx:838ba33120be",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "ratcheteer-dx"
+    },
+    "title": "New game: Ratcheteer DX",
+    "summary": "game, 2026-03-05; developers: Shaun Inman; publishers: Panic.",
+    "details": {
+      "title": "Ratcheteer DX",
+      "type": "game",
+      "releaseDate": "2026-03-05",
+      "developers": [
+        "shaun-inman"
+      ],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q137922140",
+        "igdb": "ratcheteer-dx",
+        "steam": "3166150"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/3166150/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137922140",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:ratcheteer:b9e1c00f9c5e",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "ratcheteer"
+    },
+    "title": "New game: Ratcheteer",
+    "summary": "game, no release date; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Ratcheteer",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317070",
+        "igdb": "ratcheteer"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317070",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:reigns-the-witcher:ad631a07d09b",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "reigns-the-witcher"
+    },
+    "title": "New game: Reigns: The Witcher",
+    "summary": "game, 2026-02-25; developers: Nerial; publishers: Devolver Digital.",
+    "details": {
+      "title": "Reigns: The Witcher",
+      "type": "game",
+      "releaseDate": "2026-02-25",
+      "developers": [
+        "nerial"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q137922056",
+        "igdb": "reigns-the-witcher",
+        "steam": "1651600"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1651600/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137922056",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:risk-of-rain-2-survivors-of-the-void:72d615f89c07",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "risk-of-rain-2-survivors-of-the-void"
+    },
+    "title": "New game: Risk of Rain 2: Survivors of the Void",
+    "summary": "dlc, 2022-03-01; developers: Hopoo Games; publishers: 2K, Gearbox Publishing.",
+    "details": {
+      "title": "Risk of Rain 2: Survivors of the Void",
+      "type": "dlc",
+      "releaseDate": "2022-03-01",
+      "developers": [
+        "hopoo-games"
+      ],
+      "publishers": [
+        "2k",
+        "gearbox-publishing"
+      ],
+      "externalIds": {
+        "wikidata": "Q113175749",
+        "igdb": "risk-of-rain-2-survivors-of-the-void",
+        "steam": "1607890"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1607890/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q113175749",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:saturday-edition:210f8ae93355",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "saturday-edition"
+    },
+    "title": "New game: Saturday Edition",
+    "summary": "game, no release date; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Saturday Edition",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317075",
+        "igdb": "saturday-edition"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317075",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:serious-sam-3-jewel-of-the-nile:6b7a4d981962",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "serious-sam-3-jewel-of-the-nile"
+    },
+    "title": "New game: Serious Sam 3: Jewel of the Nile",
+    "summary": "expansion, 2012-10-16; developers: Croteam; publishers: Devolver Digital.",
+    "details": {
+      "title": "Serious Sam 3: Jewel of the Nile",
+      "type": "expansion",
+      "releaseDate": "2012-10-16",
+      "developers": [
+        "croteam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q60559707",
+        "igdb": "serious-sam-3-jewel-of-the-nile"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q60559707",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:shadow-warrior-classic-redux:035146522435",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "shadow-warrior-classic-redux"
+    },
+    "title": "New game: Shadow Warrior Classic Redux",
+    "summary": "game, 2013-07-08; developers: General Arcade; publishers: Devolver Digital.",
+    "details": {
+      "title": "Shadow Warrior Classic Redux",
+      "type": "game",
+      "releaseDate": "2013-07-08",
+      "developers": [
+        "general-arcade"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q122190430",
+        "igdb": "shadow-warrior-classic-redux",
+        "steam": "225160"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/225160/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q122190430",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:shovel-knight-plague-of-shadows:4bae35f73b5c",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "shovel-knight-plague-of-shadows"
+    },
+    "title": "New game: Shovel Knight: Plague of Shadows",
+    "summary": "game, no release date; developers: Yacht Club Games; publishers: Yacht Club Games.",
+    "details": {
+      "title": "Shovel Knight: Plague of Shadows",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "externalIds": {
+        "wikidata": "Q123158465",
+        "igdb": "shovel-knight-plague-of-shadows"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123158465",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:shovel-knight-shovel-of-hope-dx:c8f9cea3c2ef",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "shovel-knight-shovel-of-hope-dx"
+    },
+    "title": "New game: Shovel Knight: Shovel of Hope DX",
+    "summary": "game, no release date; developers: Yacht Club Games; publishers: Yacht Club Games.",
+    "details": {
+      "title": "Shovel Knight: Shovel of Hope DX",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "externalIds": {
+        "wikidata": "Q135044889",
+        "igdb": "shovel-knight-shovel-of-hope-dx",
+        "steam": "2661310"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/2661310/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q135044889",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:shroom-and-gloom:4295047ae345",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "shroom-and-gloom"
+    },
+    "title": "New game: Shroom and Gloom",
+    "summary": "game, 2026-09-10; developers: Team Lazerbeam; publishers: Devolver Digital.",
+    "details": {
+      "title": "Shroom and Gloom",
+      "type": "game",
+      "releaseDate": "2026-09-10",
+      "developers": [
+        "team-lazerbeam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q130723530",
+        "igdb": "shroom-and-gloom--1",
+        "steam": "3271280"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/3271280/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130723530",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:sigils-of-elohim:ad4a5d3615af",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "sigils-of-elohim"
+    },
+    "title": "New game: Sigils of Elohim",
+    "summary": "game, 2014-10-13; developers: Croteam; publishers: Devolver Digital.",
+    "details": {
+      "title": "Sigils of Elohim",
+      "type": "game",
+      "releaseDate": "2014-10-13",
+      "developers": [
+        "croteam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q124073479",
+        "igdb": "sigils-of-elohim",
+        "steam": "321480"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/321480/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q124073479",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:sludge-life-2:1903356613e3",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "sludge-life-2"
+    },
+    "title": "New game: SLUDGE LIFE 2",
+    "summary": "game, 2023-06-27; developers: Doseone, Terri Vellmann; publishers: Devolver Digital.",
+    "details": {
+      "title": "SLUDGE LIFE 2",
+      "type": "game",
+      "releaseDate": "2023-06-27",
+      "developers": [
+        "doseone",
+        "terri-vellmann"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q122377625",
+        "igdb": "sludge-life-2",
+        "steam": "2275150"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/2275150/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q122377625",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:sludge-life-the-big-mud-sessions:e2f69ccdcc43",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "sludge-life-the-big-mud-sessions"
+    },
+    "title": "New game: SLUDGE LIFE: The BIG MUD Sessions",
+    "summary": "game, 2023-08-02; developers: Doseone, Terri Vellmann; publishers: Devolver Digital.",
+    "details": {
+      "title": "SLUDGE LIFE: The BIG MUD Sessions",
+      "type": "game",
+      "releaseDate": "2023-08-02",
+      "developers": [
+        "doseone",
+        "terri-vellmann"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q131006847",
+        "igdb": "sludge-life-the-big-mud-sessions",
+        "steam": "2494930"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/2494930/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131006847",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:spellcorked:91806ea93447",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "spellcorked"
+    },
+    "title": "New game: Spellcorked!",
+    "summary": "game, no release date; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Spellcorked!",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q107317077",
+        "igdb": "spellcorked"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q107317077",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:taria-and-como:0db356edec5a",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "taria-and-como"
+    },
+    "title": "New game: Taria & Como",
+    "summary": "game, 2025-04-29; developers: none; publishers: Panic.",
+    "details": {
+      "title": "Taria & Como",
+      "type": "game",
+      "releaseDate": "2025-04-29",
+      "developers": [],
+      "publishers": [
+        "panic"
+      ],
+      "externalIds": {
+        "wikidata": "Q137395387",
+        "igdb": "taria-and-como"
+      },
+      "sources": [
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q137395387",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:the-botanist-and-the-translator:d9b5ba3c45b0",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "the-botanist-and-the-translator"
+    },
+    "title": "New game: The Botanist and the Translator",
+    "summary": "game, no release date; developers: Makoto Koji; publishers: Team Cherry.",
+    "details": {
+      "title": "The Botanist and the Translator",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "makoto-koji"
+      ],
+      "publishers": [
+        "team-cherry"
+      ],
+      "externalIds": {
+        "wikidata": "Q142329987",
+        "igdb": "the-botanist-and-the-translator",
+        "steam": "5571450"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/5571450/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142329987",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:the-lost-wild:ae3f89831d89",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "the-lost-wild"
+    },
+    "title": "New game: The Lost Wild",
+    "summary": "game, 2027; developers: Great Ape Games; publishers: Annapurna Interactive.",
+    "details": {
+      "title": "The Lost Wild",
+      "type": "game",
+      "releaseDate": "2027",
+      "developers": [
+        "great-ape-games"
+      ],
+      "publishers": [
+        "annapurna-interactive"
+      ],
+      "externalIds": {
+        "wikidata": "Q114189690",
+        "igdb": "the-lost-wild",
+        "steam": "1952620"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/1952620/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q114189690",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:the-talos-principle-2-road-to-elysium:4c7e5fa2c540",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "the-talos-principle-2-road-to-elysium"
+    },
+    "title": "New game: The Talos Principle 2 - Road to Elysium",
+    "summary": "dlc, 2024-06-14; developers: Croteam; publishers: Devolver Digital.",
+    "details": {
+      "title": "The Talos Principle 2 - Road to Elysium",
+      "type": "dlc",
+      "releaseDate": "2024-06-14",
+      "developers": [
+        "croteam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q136459344",
+        "igdb": "the-talos-principle-ii-road-to-elysium",
+        "steam": "2981410"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/2981410/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q136459344",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "new-game:volvys-adventure-reslimed:e9b265f07146",
+    "related": [],
+    "category": "new-game",
+    "subject": {
+      "type": "game",
+      "id": "volvys-adventure-reslimed"
+    },
+    "title": "New game: Volvy’s Adventure: Reslimed",
+    "summary": "game, 2026-11-19; developers: doinksoft; publishers: Devolver Digital.",
+    "details": {
+      "title": "Volvy’s Adventure: Reslimed",
+      "type": "game",
+      "releaseDate": "2026-11-19",
+      "developers": [
+        "doinksoft"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "externalIds": {
+        "wikidata": "Q142314107",
+        "igdb": "volvys-adventure-reslimed",
+        "steam": "4523120"
+      },
+      "sources": [
+        {
+          "type": "steam",
+          "url": "https://store.steampowered.com/app/4523120/",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q142314107",
+          "retrievedAt": "2026-12-06"
+        }
+      ]
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "merge",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "potential-duplicate:hyper-meteor:865a98b278a7",
+    "related": [
+      {
+        "type": "game",
+        "id": "hyper-meteor-2023"
+      }
+    ],
+    "category": "potential-duplicate",
+    "subject": {
+      "type": "game",
+      "id": "hyper-meteor"
+    },
+    "title": "\"Hyper Meteor\" (hyper-meteor) and \"HYPER METEOR\" (hyper-meteor-2023) share a title and developer",
+    "summary": "\"Hyper Meteor\" (hyper-meteor) and \"HYPER METEOR\" (hyper-meteor-2023) share a title and developer",
+    "details": {
+      "kind": "potential-duplicate",
+      "field": null,
+      "a": {
+        "wikidata": "Q107317060",
+        "igdb": "hyper-meteor"
+      },
+      "b": {
+        "steam": "1425590"
+      }
+    },
+    "actions": [
+      "merge",
+      "reject",
+      "ignore"
+    ]
+  },
+  {
     "id": "potential-duplicate:worms:46b28c810e3d",
     "related": [
       {
@@ -29,6 +3244,286 @@
     },
     "actions": [
       "merge",
+      "reject",
+      "ignore"
+    ]
+  },
+  {
+    "id": "relationship-change:atari-inc:7b2cc2b2c859",
+    "related": [
+      {
+        "type": "game",
+        "id": "i-love-strawberries"
+      }
+    ],
+    "category": "relationship-change",
+    "subject": {
+      "type": "company",
+      "id": "atari-inc"
+    },
+    "title": "Relationship added: atari-inc publisher i-love-strawberries",
+    "summary": "The publisher relationship between atari-inc and i-love-strawberries was added by the latest provider data.",
+    "details": {
+      "change": "added",
+      "relationship": {
+        "id": "atari-inc:publisher:i-love-strawberries",
+        "from": "atari-inc",
+        "fromType": "company",
+        "type": "publisher",
+        "to": "i-love-strawberries",
+        "toType": "game",
+        "confidence": "medium",
+        "sources": [
+          {
+            "type": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q136405753",
+            "retrievedAt": "2026-12-06"
+          }
+        ]
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "ignore"
+    ]
+  },
+  {
+    "id": "relationship-change:coffee-stain-studios:032687e8d804",
+    "related": [
+      {
+        "type": "game",
+        "id": "i-love-strawberries"
+      }
+    ],
+    "category": "relationship-change",
+    "subject": {
+      "type": "company",
+      "id": "coffee-stain-studios"
+    },
+    "title": "Relationship added: coffee-stain-studios publisher i-love-strawberries",
+    "summary": "The publisher relationship between coffee-stain-studios and i-love-strawberries was added by the latest provider data.",
+    "details": {
+      "change": "added",
+      "relationship": {
+        "id": "coffee-stain-studios:publisher:i-love-strawberries",
+        "from": "coffee-stain-studios",
+        "fromType": "company",
+        "type": "publisher",
+        "to": "i-love-strawberries",
+        "toType": "game",
+        "confidence": "medium",
+        "sources": [
+          {
+            "type": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q136405753",
+            "retrievedAt": "2026-12-06"
+          }
+        ]
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "ignore"
+    ]
+  },
+  {
+    "id": "relationship-change:larian-studios:8c3bcc018c71",
+    "related": [
+      {
+        "type": "game",
+        "id": "the-l-e-d-wars"
+      }
+    ],
+    "category": "relationship-change",
+    "subject": {
+      "type": "company",
+      "id": "larian-studios"
+    },
+    "title": "Relationship added: larian-studios publisher the-l-e-d-wars",
+    "summary": "The publisher relationship between larian-studios and the-l-e-d-wars was added by the latest provider data.",
+    "details": {
+      "change": "added",
+      "relationship": {
+        "id": "larian-studios:publisher:the-l-e-d-wars",
+        "from": "larian-studios",
+        "fromType": "company",
+        "type": "publisher",
+        "to": "the-l-e-d-wars",
+        "toType": "game",
+        "confidence": "medium",
+        "sources": [
+          {
+            "type": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q136336688",
+            "retrievedAt": "2026-12-06"
+          }
+        ]
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "ignore"
+    ]
+  },
+  {
+    "id": "relationship-change:larian-studios:b5a6d9876e27",
+    "related": [
+      {
+        "type": "game",
+        "id": "monkey-tales-the-abbey-of-aviath"
+      }
+    ],
+    "category": "relationship-change",
+    "subject": {
+      "type": "company",
+      "id": "larian-studios"
+    },
+    "title": "Relationship added: larian-studios publisher monkey-tales-the-abbey-of-aviath",
+    "summary": "The publisher relationship between larian-studios and monkey-tales-the-abbey-of-aviath was added by the latest provider data.",
+    "details": {
+      "change": "added",
+      "relationship": {
+        "id": "larian-studios:publisher:monkey-tales-the-abbey-of-aviath",
+        "from": "larian-studios",
+        "fromType": "company",
+        "type": "publisher",
+        "to": "monkey-tales-the-abbey-of-aviath",
+        "toType": "game",
+        "confidence": "medium",
+        "sources": [
+          {
+            "type": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q141175762",
+            "retrievedAt": "2026-12-06"
+          }
+        ]
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "ignore"
+    ]
+  },
+  {
+    "id": "relationship-change:mojang:d401f180c4c8",
+    "related": [
+      {
+        "type": "game",
+        "id": "0x10c"
+      }
+    ],
+    "category": "relationship-change",
+    "subject": {
+      "type": "company",
+      "id": "mojang"
+    },
+    "title": "Relationship added: mojang publisher 0x10c",
+    "summary": "The publisher relationship between mojang and 0x10c was added by the latest provider data.",
+    "details": {
+      "change": "added",
+      "relationship": {
+        "id": "mojang:publisher:0x10c",
+        "from": "mojang",
+        "fromType": "company",
+        "type": "publisher",
+        "to": "0x10c",
+        "toType": "game",
+        "confidence": "medium",
+        "sources": [
+          {
+            "type": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q128794",
+            "retrievedAt": "2026-12-06"
+          }
+        ]
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "ignore"
+    ]
+  },
+  {
+    "id": "relationship-change:motion-twin:eecce70e2027",
+    "related": [
+      {
+        "type": "game",
+        "id": "die2nite"
+      }
+    ],
+    "category": "relationship-change",
+    "subject": {
+      "type": "company",
+      "id": "motion-twin"
+    },
+    "title": "Relationship added: motion-twin publisher die2nite",
+    "summary": "The publisher relationship between motion-twin and die2nite was added by the latest provider data.",
+    "details": {
+      "change": "added",
+      "relationship": {
+        "id": "motion-twin:publisher:die2nite",
+        "from": "motion-twin",
+        "fromType": "company",
+        "type": "publisher",
+        "to": "die2nite",
+        "toType": "game",
+        "confidence": "medium",
+        "sources": [
+          {
+            "type": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q6171491",
+            "retrievedAt": "2026-12-06"
+          }
+        ]
+      }
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "ignore"
+    ]
+  },
+  {
+    "id": "relationship-change:xbox-game-studios:d4a435953db8",
+    "related": [
+      {
+        "type": "game",
+        "id": "minecraft-education"
+      }
+    ],
+    "category": "relationship-change",
+    "subject": {
+      "type": "company",
+      "id": "xbox-game-studios"
+    },
+    "title": "Relationship added: xbox-game-studios publisher minecraft-education",
+    "summary": "The publisher relationship between xbox-game-studios and minecraft-education was added by the latest provider data.",
+    "details": {
+      "change": "added",
+      "relationship": {
+        "id": "xbox-game-studios:publisher:minecraft-education",
+        "from": "xbox-game-studios",
+        "fromType": "company",
+        "type": "publisher",
+        "to": "minecraft-education",
+        "toType": "game",
+        "confidence": "medium",
+        "sources": [
+          {
+            "type": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q60969929",
+            "retrievedAt": "2026-12-06"
+          }
+        ]
+      }
+    },
+    "actions": [
+      "approve",
       "reject",
       "ignore"
     ]
@@ -1266,6 +4761,49 @@
     ]
   },
   {
+    "id": "source-conflict:gorogoa:a1e53d0fbff1",
+    "related": [],
+    "category": "source-conflict",
+    "subject": {
+      "type": "game",
+      "id": "gorogoa"
+    },
+    "title": "steam and wikidata disagree on developers for \"Gorogoa\"",
+    "summary": "steam and wikidata disagree on developers for \"Gorogoa\"",
+    "details": {
+      "kind": "source-conflict",
+      "field": "developers",
+      "chosen": {
+        "source": "steam",
+        "value": [
+          "Buried Signal"
+        ],
+        "ids": [
+          "buried-signal"
+        ]
+      },
+      "other": {
+        "source": "wikidata",
+        "value": [
+          "Jason Roberts"
+        ]
+      },
+      "unmatched": [
+        {
+          "name": "Jason Roberts",
+          "ids": {
+            "wikidata": "Q119728089"
+          },
+          "suggestions": []
+        }
+      ]
+    },
+    "actions": [
+      "edit",
+      "ignore"
+    ]
+  },
+  {
     "id": "source-conflict:haste:fee1e8556ce7",
     "related": [
       {
@@ -1757,7 +5295,7 @@
     ]
   },
   {
-    "id": "source-conflict:my-time-at-portia:248946931541",
+    "id": "source-conflict:my-time-at-portia:e1709a3c4657",
     "related": [
       {
         "type": "game",
@@ -1777,10 +5315,12 @@
       "chosen": {
         "source": "steam",
         "value": [
-          "Focus Entertainment"
+          "Focus Entertainment",
+          "Pathea Games"
         ],
         "ids": [
-          "focus-entertainment"
+          "focus-entertainment",
+          "pathea-games"
         ]
       },
       "other": {
@@ -2791,6 +6331,122 @@
       "unmatched": []
     },
     "actions": [
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "technology-claim:breach-and-clear-deadline-rebirth-2016:4eb2663d54f2",
+    "related": [
+      {
+        "type": "technology",
+        "id": "unity"
+      }
+    ],
+    "category": "technology-claim",
+    "subject": {
+      "type": "game",
+      "id": "breach-and-clear-deadline-rebirth-2016"
+    },
+    "title": "Technology claim: unity for Breach & Clear: Deadline Rebirth (2016)",
+    "summary": "wikidata reports unity (medium confidence). Approve with a source to raise confidence, or reject.",
+    "details": {
+      "game": "breach-and-clear-deadline-rebirth-2016",
+      "title": "Breach & Clear: Deadline Rebirth (2016)",
+      "technology": "unity",
+      "confidence": "medium",
+      "source": "wikidata"
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "technology-claim:megaloot:39994e2fc729",
+    "related": [
+      {
+        "type": "technology",
+        "id": "godot"
+      }
+    ],
+    "category": "technology-claim",
+    "subject": {
+      "type": "game",
+      "id": "megaloot"
+    },
+    "title": "Technology claim: godot for Megaloot",
+    "summary": "wikidata reports godot (medium confidence). Approve with a source to raise confidence, or reject.",
+    "details": {
+      "game": "megaloot",
+      "title": "Megaloot",
+      "technology": "godot",
+      "confidence": "medium",
+      "source": "wikidata"
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "technology-claim:minecraft-nintendo-switch-edition:02f3d71cdfde",
+    "related": [
+      {
+        "type": "technology",
+        "id": "cpp"
+      }
+    ],
+    "category": "technology-claim",
+    "subject": {
+      "type": "game",
+      "id": "minecraft-nintendo-switch-edition"
+    },
+    "title": "Technology claim: cpp for Minecraft: Nintendo Switch Edition",
+    "summary": "wikidata reports cpp (medium confidence). Approve with a source to raise confidence, or reject.",
+    "details": {
+      "game": "minecraft-nintendo-switch-edition",
+      "title": "Minecraft: Nintendo Switch Edition",
+      "technology": "cpp",
+      "confidence": "medium",
+      "source": "wikidata"
+    },
+    "actions": [
+      "approve",
+      "reject",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
+    "id": "technology-claim:raccoin-coin-pusher-roguelike:bcfaed0f1038",
+    "related": [
+      {
+        "type": "technology",
+        "id": "unity"
+      }
+    ],
+    "category": "technology-claim",
+    "subject": {
+      "type": "game",
+      "id": "raccoin-coin-pusher-roguelike"
+    },
+    "title": "Technology claim: unity for RACCOIN: Coin Pusher Roguelike",
+    "summary": "wikidata reports unity (medium confidence). Approve with a source to raise confidence, or reject.",
+    "details": {
+      "game": "raccoin-coin-pusher-roguelike",
+      "title": "RACCOIN: Coin Pusher Roguelike",
+      "technology": "unity",
+      "confidence": "medium",
+      "source": "wikidata"
+    },
+    "actions": [
+      "approve",
+      "reject",
       "edit",
       "ignore"
     ]

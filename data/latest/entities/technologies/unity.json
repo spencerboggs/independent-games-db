@@ -33,6 +33,7 @@
     "blasphemous-2",
     "blockhood",
     "boomerang-x",
+    "breach-and-clear-deadline-rebirth-2016",
     "broforce",
     "callers-bane",
     "castlevania-belmonts-curse",
@@ -92,6 +93,7 @@
     "overcooked-2",
     "peak",
     "pikuniku",
+    "raccoin-coin-pusher-roguelike",
     "reigns",
     "reigns-game-of-thrones",
     "reigns-her-majesty",
@@ -121,118 +123,118 @@
     "worms-revolution"
   ],
   "statistics": {
-    "gameCount": 97,
-    "companyCount": 97,
-    "totalSteamReviews": 4079155,
+    "gameCount": 99,
+    "companyCount": 100,
+    "totalSteamReviews": 4173852,
     "mostReviewedGames": [
-      {
-        "id": "hollow-knight",
-        "title": "Hollow Knight",
-        "value": 567085
-      },
       {
         "id": "valheim",
         "title": "Valheim",
-        "value": 563382
+        "value": 598147
+      },
+      {
+        "id": "hollow-knight",
+        "title": "Hollow Knight",
+        "value": 571419
       },
       {
         "id": "hollow-knight-silksong",
         "title": "Hollow Knight: Silksong",
-        "value": 427028
+        "value": 440939
       },
       {
         "id": "peak",
         "title": "PEAK",
-        "value": 383424
+        "value": 395874
       },
       {
         "id": "cuphead",
         "title": "Cuphead",
-        "value": 223588
+        "value": 225401
       },
       {
         "id": "totally-accurate-battle-simulator",
         "title": "Totally Accurate Battle Simulator",
-        "value": 155313
+        "value": 156196
       },
       {
         "id": "inscryption",
         "title": "Inscryption",
-        "value": 149736
+        "value": 150844
       },
       {
         "id": "cult-of-the-lamb",
         "title": "Cult of the Lamb",
-        "value": 131185
+        "value": 133520
       },
       {
         "id": "outer-wilds",
         "title": "Outer Wilds",
-        "value": 109984
+        "value": 111489
       },
       {
         "id": "firewatch",
         "title": "Firewatch",
-        "value": 100109
+        "value": 100429
       }
     ],
     "mostPlayedGames": [
       {
         "id": "valheim",
         "title": "Valheim",
-        "value": 46876
-      },
-      {
-        "id": "peak",
-        "title": "PEAK",
-        "value": 10283
-      },
-      {
-        "id": "hollow-knight",
-        "title": "Hollow Knight",
-        "value": 6698
+        "value": 44984
       },
       {
         "id": "hollow-knight-silksong",
         "title": "Hollow Knight: Silksong",
-        "value": 6585
+        "value": 18475
       },
       {
-        "id": "overcooked-2",
-        "title": "Overcooked! 2",
-        "value": 3535
+        "id": "peak",
+        "title": "PEAK",
+        "value": 12386
       },
       {
-        "id": "castlevania-belmonts-curse",
-        "title": "Castlevania: Belmont's Curse",
-        "value": 2990
-      },
-      {
-        "id": "totally-accurate-battle-simulator",
-        "title": "Totally Accurate Battle Simulator",
-        "value": 2112
-      },
-      {
-        "id": "inscryption",
-        "title": "Inscryption",
-        "value": 1899
-      },
-      {
-        "id": "cult-of-the-lamb",
-        "title": "Cult of the Lamb",
-        "value": 1741
+        "id": "hollow-knight",
+        "title": "Hollow Knight",
+        "value": 8428
       },
       {
         "id": "cuphead",
         "title": "Cuphead",
-        "value": 1721
+        "value": 3164
+      },
+      {
+        "id": "cult-of-the-lamb",
+        "title": "Cult of the Lamb",
+        "value": 2285
+      },
+      {
+        "id": "overcooked-2",
+        "title": "Overcooked! 2",
+        "value": 2110
+      },
+      {
+        "id": "ball-x-pit",
+        "title": "BALL x PIT",
+        "value": 1693
+      },
+      {
+        "id": "totally-accurate-battle-simulator",
+        "title": "Totally Accurate Battle Simulator",
+        "value": 1680
+      },
+      {
+        "id": "outer-wilds",
+        "title": "Outer Wilds",
+        "value": 1665
       }
     ],
     "gamesByReleaseYear": {
       "2012": 1,
       "2013": 2,
       "2014": 2,
-      "2015": 4,
+      "2015": 5,
       "2016": 8,
       "2017": 9,
       "2018": 11,
@@ -243,7 +245,7 @@
       "2023": 6,
       "2024": 5,
       "2025": 3,
-      "2026": 4
+      "2026": 5
     }
   },
   "sources": [
@@ -251,5 +253,5 @@
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-22T10:16:02.975Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

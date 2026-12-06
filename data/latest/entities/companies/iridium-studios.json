@@ -6,7 +6,15 @@
     "developer"
   ],
   "description": {
-    "source": null,
+    "source": {
+      "text": "video game developer",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q33466025",
+        "retrievedAt": "2026-12-06"
+      }
+    },
     "custom": null
   },
   "website": null,
@@ -24,7 +32,10 @@
     "parentCompanyName": null,
     "notes": null
   },
-  "externalIds": {},
+  "externalIds": {
+    "wikidata": "Q33466025",
+    "igdb": "iridium-studios"
+  },
   "logo": null,
   "classification": {
     "include": false,
@@ -41,9 +52,9 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 481,
-    "averagePositivePercentage": 90.9,
-    "weightedPositivePercentage": 90.9,
+    "totalSteamReviews": 503,
+    "averagePositivePercentage": 91.3,
+    "weightedPositivePercentage": 91.3,
     "mostReviewedGame": "people-of-note",
     "mostRecentRelease": "people-of-note",
     "firstRelease": "people-of-note",
@@ -51,6 +62,12 @@
     "engineCount": 0,
     "engines": []
   },
-  "sources": [],
-  "lastUpdated": "2026-09-30T09:34:48.857Z"
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q33466025",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

@@ -25,7 +25,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q26966356"
+    "wikidata": "Q26966356",
+    "igdb": "variable-state"
   },
   "logo": null,
   "classification": {
@@ -43,7 +44,7 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 373,
+    "totalSteamReviews": 377,
     "averagePositivePercentage": 78.8,
     "weightedPositivePercentage": 78.8,
     "mostReviewedGame": "last-stop",
@@ -59,8 +60,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q26966356",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

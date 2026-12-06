@@ -27,8 +27,8 @@
       ],
       "engines": [],
       "steamAppId": "1371720",
-      "reviewCount": 3289,
-      "positivePercentage": 90
+      "reviewCount": 3321,
+      "positivePercentage": 89.9
     },
     {
       "id": "reigns",
@@ -58,8 +58,8 @@
         "unity"
       ],
       "steamAppId": "474750",
-      "reviewCount": 8157,
-      "positivePercentage": 86.7
+      "reviewCount": 8177,
+      "positivePercentage": 86.6
     },
     {
       "id": "reigns-beyond",
@@ -84,8 +84,8 @@
       ],
       "engines": [],
       "steamAppId": "1663400",
-      "reviewCount": 78,
-      "positivePercentage": 83.3
+      "reviewCount": 80,
+      "positivePercentage": 82.5
     },
     {
       "id": "reigns-game-of-thrones",
@@ -116,8 +116,8 @@
         "unity"
       ],
       "steamAppId": "897820",
-      "reviewCount": 1044,
-      "positivePercentage": 77.8
+      "reviewCount": 1049,
+      "positivePercentage": 77.7
     },
     {
       "id": "reigns-her-majesty",
@@ -148,8 +148,8 @@
         "unity"
       ],
       "steamAppId": "717640",
-      "reviewCount": 1310,
-      "positivePercentage": 82.2
+      "reviewCount": 1317,
+      "positivePercentage": 82
     },
     {
       "id": "reigns-kings-and-queens",
@@ -172,6 +172,33 @@
       "steamAppId": null,
       "reviewCount": null,
       "positivePercentage": null
+    },
+    {
+      "id": "reigns-the-witcher",
+      "title": "Reigns: The Witcher",
+      "type": "game",
+      "releaseDate": "2026-02-25",
+      "developers": [
+        "nerial"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "android",
+        "ios",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "adventure",
+        "adventure-video-game",
+        "casual"
+      ],
+      "engines": [],
+      "steamAppId": "1651600",
+      "reviewCount": 287,
+      "positivePercentage": 85
     },
     {
       "id": "reigns-three-kingdoms",
@@ -198,7 +225,7 @@
       ],
       "engines": [],
       "steamAppId": "2437040",
-      "reviewCount": 364,
+      "reviewCount": 366,
       "positivePercentage": 53.3
     },
     {
@@ -222,8 +249,8 @@
       ],
       "engines": [],
       "steamAppId": "2337820",
-      "reviewCount": 556,
-      "positivePercentage": 74.5
+      "reviewCount": 565,
+      "positivePercentage": 74.3
     }
   ],
   "published": []

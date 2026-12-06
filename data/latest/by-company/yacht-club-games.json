@@ -29,8 +29,8 @@
       ],
       "engines": [],
       "steamAppId": "1875580",
-      "reviewCount": 8908,
-      "positivePercentage": 88.1
+      "reviewCount": 10499,
+      "positivePercentage": 89.3
     },
     {
       "id": "shovel-knight-dig",
@@ -64,8 +64,8 @@
       ],
       "engines": [],
       "steamAppId": "1416050",
-      "reviewCount": 915,
-      "positivePercentage": 75.2
+      "reviewCount": 919,
+      "positivePercentage": 75.3
     },
     {
       "id": "shovel-knight-king-of-cards",
@@ -91,8 +91,26 @@
       ],
       "engines": [],
       "steamAppId": "1116780",
-      "reviewCount": 214,
-      "positivePercentage": 89.3
+      "reviewCount": 416,
+      "positivePercentage": 93.3
+    },
+    {
+      "id": "shovel-knight-plague-of-shadows",
+      "title": "Shovel Knight: Plague of Shadows",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "shovel-knight-pocket-dungeon",
@@ -124,8 +142,8 @@
         "gamemaker"
       ],
       "steamAppId": "1184760",
-      "reviewCount": 636,
-      "positivePercentage": 90.3
+      "reviewCount": 639,
+      "positivePercentage": 90.1
     },
     {
       "id": "shovel-knight-shovel-of-hope",
@@ -159,8 +177,35 @@
       ],
       "engines": [],
       "steamAppId": "589500",
-      "reviewCount": 1020,
+      "reviewCount": 1022,
       "positivePercentage": 93.9
+    },
+    {
+      "id": "shovel-knight-shovel-of-hope-dx",
+      "title": "Shovel Knight: Shovel of Hope DX",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "2661310",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "shovel-knight-showdown",
@@ -187,8 +232,8 @@
       ],
       "engines": [],
       "steamAppId": "1116770",
-      "reviewCount": 96,
-      "positivePercentage": 91.7
+      "reviewCount": 98,
+      "positivePercentage": 90.8
     },
     {
       "id": "shovel-knight-specter-of-torment",
@@ -218,7 +263,7 @@
       ],
       "engines": [],
       "steamAppId": "589510",
-      "reviewCount": 496,
+      "reviewCount": 497,
       "positivePercentage": 94.4
     },
     {
@@ -253,7 +298,7 @@
       ],
       "engines": [],
       "steamAppId": "250760",
-      "reviewCount": 16965,
+      "reviewCount": 17000,
       "positivePercentage": 95.5
     }
   ],
@@ -287,8 +332,8 @@
         "construct"
       ],
       "steamAppId": "861250",
-      "reviewCount": 1568,
-      "positivePercentage": 83.5
+      "reviewCount": 1571,
+      "positivePercentage": 83.6
     },
     {
       "id": "mina-the-hollower",
@@ -317,8 +362,8 @@
       ],
       "engines": [],
       "steamAppId": "1875580",
-      "reviewCount": 8908,
-      "positivePercentage": 88.1
+      "reviewCount": 10499,
+      "positivePercentage": 89.3
     },
     {
       "id": "shovel-knight-dig",
@@ -352,8 +397,8 @@
       ],
       "engines": [],
       "steamAppId": "1416050",
-      "reviewCount": 915,
-      "positivePercentage": 75.2
+      "reviewCount": 919,
+      "positivePercentage": 75.3
     },
     {
       "id": "shovel-knight-king-of-cards",
@@ -379,8 +424,26 @@
       ],
       "engines": [],
       "steamAppId": "1116780",
-      "reviewCount": 214,
-      "positivePercentage": 89.3
+      "reviewCount": 416,
+      "positivePercentage": 93.3
+    },
+    {
+      "id": "shovel-knight-plague-of-shadows",
+      "title": "Shovel Knight: Plague of Shadows",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "shovel-knight-pocket-dungeon",
@@ -412,8 +475,8 @@
         "gamemaker"
       ],
       "steamAppId": "1184760",
-      "reviewCount": 636,
-      "positivePercentage": 90.3
+      "reviewCount": 639,
+      "positivePercentage": 90.1
     },
     {
       "id": "shovel-knight-shovel-of-hope",
@@ -447,8 +510,35 @@
       ],
       "engines": [],
       "steamAppId": "589500",
-      "reviewCount": 1020,
+      "reviewCount": 1022,
       "positivePercentage": 93.9
+    },
+    {
+      "id": "shovel-knight-shovel-of-hope-dx",
+      "title": "Shovel Knight: Shovel of Hope DX",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "yacht-club-games"
+      ],
+      "publishers": [
+        "yacht-club-games"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure",
+        "adventure-video-game"
+      ],
+      "engines": [],
+      "steamAppId": "2661310",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "shovel-knight-showdown",
@@ -475,8 +565,8 @@
       ],
       "engines": [],
       "steamAppId": "1116770",
-      "reviewCount": 96,
-      "positivePercentage": 91.7
+      "reviewCount": 98,
+      "positivePercentage": 90.8
     },
     {
       "id": "shovel-knight-specter-of-torment",
@@ -506,7 +596,7 @@
       ],
       "engines": [],
       "steamAppId": "589510",
-      "reviewCount": 496,
+      "reviewCount": 497,
       "positivePercentage": 94.4
     },
     {
@@ -541,7 +631,7 @@
       ],
       "engines": [],
       "steamAppId": "250760",
-      "reviewCount": 16965,
+      "reviewCount": 17000,
       "positivePercentage": 95.5
     }
   ]

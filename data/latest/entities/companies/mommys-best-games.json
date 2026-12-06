@@ -1,30 +1,43 @@
 {
   "id": "mommys-best-games",
   "name": "Mommy's Best Games",
-  "aliases": [],
+  "aliases": [
+    "Mommy's Best Games, Inc."
+  ],
   "roles": [
     "developer"
   ],
   "description": {
-    "source": null,
+    "source": {
+      "text": "American video game developer",
+      "license": "cc0",
+      "source": {
+        "type": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q21481957",
+        "retrievedAt": "2026-12-06"
+      }
+    },
     "custom": null
   },
-  "website": null,
+  "website": "http://www.mommysbestgames.com/",
   "socialLinks": {},
   "location": {
     "headquarters": null,
-    "country": null,
-    "countryName": null
+    "country": "US",
+    "countryName": "United States"
   },
-  "founded": null,
-  "foundedDate": null,
+  "founded": 2007,
+  "foundedDate": "2007",
   "ownership": {
     "status": "unknown",
     "parentCompany": null,
     "parentCompanyName": null,
     "notes": null
   },
-  "externalIds": {},
+  "externalIds": {
+    "wikidata": "Q21481957",
+    "igdb": "mommys-best-games"
+  },
   "logo": null,
   "classification": {
     "include": false,
@@ -41,9 +54,9 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 889,
-    "averagePositivePercentage": 82.2,
-    "weightedPositivePercentage": 82.2,
+    "totalSteamReviews": 895,
+    "averagePositivePercentage": 82.1,
+    "weightedPositivePercentage": 82.1,
     "mostReviewedGame": "serious-sam-double-d-xxl",
     "mostRecentRelease": "serious-sam-double-d-xxl",
     "firstRelease": "serious-sam-double-d-xxl",
@@ -53,6 +66,12 @@
       "microsoft-xna"
     ]
   },
-  "sources": [],
-  "lastUpdated": "2026-09-30T09:34:48.857Z"
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q21481957",
+      "retrievedAt": "2026-12-06"
+    }
+  ],
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

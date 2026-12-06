@@ -20,10 +20,11 @@
   "games": [
     "minecraft-bedrock-edition",
     "minecraft-education",
-    "minecraft-new-nintendo-3ds-edition"
+    "minecraft-new-nintendo-3ds-edition",
+    "minecraft-nintendo-switch-edition"
   ],
   "statistics": {
-    "gameCount": 3,
+    "gameCount": 4,
     "companyCount": 3,
     "totalSteamReviews": 0,
     "mostReviewedGames": [],
@@ -31,7 +32,7 @@
     "gamesByReleaseYear": {
       "2011": 1,
       "2016": 1,
-      "2017": 1
+      "2017": 2
     }
   },
   "sources": [
@@ -39,5 +40,5 @@
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-09-30T09:34:48.857Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }

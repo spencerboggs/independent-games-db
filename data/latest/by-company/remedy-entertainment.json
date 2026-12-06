@@ -3,6 +3,26 @@
   "name": "Remedy Entertainment",
   "developed": [
     {
+      "id": "agents-of-storm",
+      "title": "Agents of Storm",
+      "type": "game",
+      "releaseDate": "2014",
+      "developers": [
+        "remedy-entertainment"
+      ],
+      "publishers": [],
+      "platforms": [
+        "ios"
+      ],
+      "genres": [
+        "strategy"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "alan-wake",
       "title": "Alan Wake",
       "type": "game",
@@ -26,7 +46,7 @@
         "havok"
       ],
       "steamAppId": "108710",
-      "reviewCount": 60792,
+      "reviewCount": 61301,
       "positivePercentage": 89.9
     },
     {
@@ -133,6 +153,39 @@
       "positivePercentage": null
     },
     {
+      "id": "alan-wake-the-signal",
+      "title": "Alan Wake: The Signal",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "nitro-games",
+        "remedy-entertainment"
+      ],
+      "publishers": [],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "alan-wake-the-writer",
+      "title": "Alan Wake: The Writer",
+      "type": "dlc",
+      "releaseDate": null,
+      "developers": [
+        "remedy-entertainment"
+      ],
+      "publishers": [],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "alan-wakes-american-nightmare",
       "title": "Alan Wake's American Nightmare",
       "type": "game",
@@ -156,8 +209,8 @@
       ],
       "engines": [],
       "steamAppId": "202750",
-      "reviewCount": 11019,
-      "positivePercentage": 74.6
+      "reviewCount": 11127,
+      "positivePercentage": 74.7
     },
     {
       "id": "control-awe",
@@ -213,8 +266,8 @@
         "northlight-engine"
       ],
       "steamAppId": "3669870",
-      "reviewCount": 20421,
-      "positivePercentage": 91.7
+      "reviewCount": 27690,
+      "positivePercentage": 92.6
     },
     {
       "id": "control-the-foundation",
@@ -274,7 +327,7 @@
         "northlight-engine"
       ],
       "steamAppId": "870780",
-      "reviewCount": 66814,
+      "reviewCount": 67715,
       "positivePercentage": 86.1
     },
     {
@@ -329,8 +382,8 @@
       ],
       "engines": [],
       "steamAppId": "108700",
-      "reviewCount": 914,
-      "positivePercentage": 70.8
+      "reviewCount": 917,
+      "positivePercentage": 70.9
     },
     {
       "id": "death-rally-classic",
@@ -357,7 +410,7 @@
       ],
       "engines": [],
       "steamAppId": "358270",
-      "reviewCount": 879,
+      "reviewCount": 886,
       "positivePercentage": 91.2
     },
     {
@@ -384,7 +437,7 @@
         "northlight-engine"
       ],
       "steamAppId": "2272540",
-      "reviewCount": 2374,
+      "reviewCount": 2398,
       "positivePercentage": 64.2
     },
     {
@@ -404,6 +457,7 @@
         "ios",
         "macos",
         "playstation-2",
+        "playstation-4",
         "windows",
         "xbox"
       ],
@@ -414,7 +468,7 @@
       ],
       "engines": [],
       "steamAppId": "12140",
-      "reviewCount": 15991,
+      "reviewCount": 16069,
       "positivePercentage": 88.7
     },
     {
@@ -440,8 +494,8 @@
       ],
       "engines": [],
       "steamAppId": "12150",
-      "reviewCount": 14980,
-      "positivePercentage": 94.4
+      "reviewCount": 15191,
+      "positivePercentage": 94.3
     },
     {
       "id": "quantum-break",
@@ -468,7 +522,7 @@
         "northlight-engine"
       ],
       "steamAppId": "474960",
-      "reviewCount": 31341,
+      "reviewCount": 31514,
       "positivePercentage": 85.7
     }
   ],
@@ -497,7 +551,7 @@
         "havok"
       ],
       "steamAppId": "108710",
-      "reviewCount": 60792,
+      "reviewCount": 61301,
       "positivePercentage": 89.9
     },
     {
@@ -524,8 +578,8 @@
       ],
       "engines": [],
       "steamAppId": "202750",
-      "reviewCount": 11019,
-      "positivePercentage": 74.6
+      "reviewCount": 11127,
+      "positivePercentage": 74.7
     },
     {
       "id": "control-resonant",
@@ -554,8 +608,8 @@
         "northlight-engine"
       ],
       "steamAppId": "3669870",
-      "reviewCount": 20421,
-      "positivePercentage": 91.7
+      "reviewCount": 27690,
+      "positivePercentage": 92.6
     },
     {
       "id": "control-ultimate-edition",
@@ -588,7 +642,7 @@
         "northlight-engine"
       ],
       "steamAppId": "870780",
-      "reviewCount": 66814,
+      "reviewCount": 67715,
       "positivePercentage": 86.1
     },
     {
@@ -616,8 +670,8 @@
       ],
       "engines": [],
       "steamAppId": "108700",
-      "reviewCount": 914,
-      "positivePercentage": 70.8
+      "reviewCount": 917,
+      "positivePercentage": 70.9
     },
     {
       "id": "fbc-firebreak",
@@ -643,7 +697,7 @@
         "northlight-engine"
       ],
       "steamAppId": "2272540",
-      "reviewCount": 2374,
+      "reviewCount": 2398,
       "positivePercentage": 64.2
     }
   ]

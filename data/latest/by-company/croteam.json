@@ -57,8 +57,8 @@
       ],
       "engines": [],
       "steamAppId": "41070",
-      "reviewCount": 28808,
-      "positivePercentage": 88.2
+      "reviewCount": 28872,
+      "positivePercentage": 88.1
     },
     {
       "id": "serious-sam-3-bonus-content-dlc",
@@ -86,6 +86,24 @@
       "positivePercentage": null
     },
     {
+      "id": "serious-sam-3-jewel-of-the-nile",
+      "title": "Serious Sam 3: Jewel of the Nile",
+      "type": "expansion",
+      "releaseDate": "2012-10-16",
+      "developers": [
+        "croteam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [],
+      "genres": [],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
       "id": "serious-sam-3-vr-bfe",
       "title": "Serious Sam 3 VR: BFE",
       "type": "game",
@@ -107,7 +125,7 @@
       ],
       "engines": [],
       "steamAppId": "567670",
-      "reviewCount": 627,
+      "reviewCount": 628,
       "positivePercentage": 85.5
     },
     {
@@ -135,7 +153,7 @@
       ],
       "engines": [],
       "steamAppId": "257420",
-      "reviewCount": 17905,
+      "reviewCount": 18020,
       "positivePercentage": 83.3
     },
     {
@@ -159,8 +177,8 @@
       ],
       "engines": [],
       "steamAppId": "41050",
-      "reviewCount": 3538,
-      "positivePercentage": 95.7
+      "reviewCount": 3565,
+      "positivePercentage": 95.6
     },
     {
       "id": "serious-sam-classics-revolution",
@@ -183,7 +201,7 @@
       ],
       "engines": [],
       "steamAppId": "227780",
-      "reviewCount": 3866,
+      "reviewCount": 3889,
       "positivePercentage": 89.8
     },
     {
@@ -210,12 +228,12 @@
         "microsoft-xna"
       ],
       "steamAppId": "111600",
-      "reviewCount": 889,
-      "positivePercentage": 82.2
+      "reviewCount": 895,
+      "positivePercentage": 82.1
     },
     {
       "id": "serious-sam-fusion-2017-beta",
-      "title": "Serious Sam Fusion 2017 (beta)",
+      "title": "Serious Sam Fusion",
       "type": "game",
       "releaseDate": "2017-03-20",
       "developers": [
@@ -236,8 +254,8 @@
       ],
       "engines": [],
       "steamAppId": "564310",
-      "reviewCount": 5666,
-      "positivePercentage": 92.7
+      "reviewCount": 5798,
+      "positivePercentage": 92.8
     },
     {
       "id": "serious-sam-hd-gold-edition",
@@ -284,7 +302,7 @@
       ],
       "engines": [],
       "steamAppId": "41000",
-      "reviewCount": 9086,
+      "reviewCount": 9179,
       "positivePercentage": 93
     },
     {
@@ -308,7 +326,7 @@
       ],
       "engines": [],
       "steamAppId": "41014",
-      "reviewCount": 987,
+      "reviewCount": 998,
       "positivePercentage": 91.4
     },
     {
@@ -354,8 +372,8 @@
       ],
       "engines": [],
       "steamAppId": "204340",
-      "reviewCount": 14422,
-      "positivePercentage": 90
+      "reviewCount": 14526,
+      "positivePercentage": 89.9
     },
     {
       "id": "serious-sam-siberian-mayhem",
@@ -380,7 +398,7 @@
       ],
       "engines": [],
       "steamAppId": "1792250",
-      "reviewCount": 5312,
+      "reviewCount": 5390,
       "positivePercentage": 92.1
     },
     {
@@ -408,7 +426,7 @@
         "gamemaker"
       ],
       "steamAppId": "201480",
-      "reviewCount": 826,
+      "reviewCount": 831,
       "positivePercentage": 48.5
     },
     {
@@ -459,8 +477,8 @@
         "unity"
       ],
       "steamAppId": "640340",
-      "reviewCount": 267,
-      "positivePercentage": 75.7
+      "reviewCount": 269,
+      "positivePercentage": 75.8
     },
     {
       "id": "serious-sam-vr-the-first-encounter",
@@ -484,8 +502,8 @@
       ],
       "engines": [],
       "steamAppId": "552450",
-      "reviewCount": 757,
-      "positivePercentage": 87.8
+      "reviewCount": 759,
+      "positivePercentage": 87.9
     },
     {
       "id": "serious-sam-vr-the-last-hope",
@@ -508,7 +526,7 @@
       ],
       "engines": [],
       "steamAppId": "465240",
-      "reviewCount": 1438,
+      "reviewCount": 1443,
       "positivePercentage": 84.8
     },
     {
@@ -533,8 +551,8 @@
       ],
       "engines": [],
       "steamAppId": "552460",
-      "reviewCount": 255,
-      "positivePercentage": 85.9
+      "reviewCount": 257,
+      "positivePercentage": 86
     },
     {
       "id": "serious-sams-bogus-detour",
@@ -558,8 +576,34 @@
       ],
       "engines": [],
       "steamAppId": "272620",
-      "reviewCount": 555,
-      "positivePercentage": 81.4
+      "reviewCount": 557,
+      "positivePercentage": 81.5
+    },
+    {
+      "id": "sigils-of-elohim",
+      "title": "Sigils of Elohim",
+      "type": "game",
+      "releaseDate": "2014-10-13",
+      "developers": [
+        "croteam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "casual",
+        "puzzle",
+        "strategy"
+      ],
+      "engines": [],
+      "steamAppId": "321480",
+      "reviewCount": 1211,
+      "positivePercentage": 91.1
     },
     {
       "id": "the-talos-principle",
@@ -591,7 +635,7 @@
       ],
       "engines": [],
       "steamAppId": "257510",
-      "reviewCount": 33213,
+      "reviewCount": 33294,
       "positivePercentage": 95.3
     },
     {
@@ -619,14 +663,37 @@
         "unreal-engine"
       ],
       "steamAppId": "835960",
-      "reviewCount": 13741,
-      "positivePercentage": 94.6
+      "reviewCount": 13955,
+      "positivePercentage": 94.5
+    },
+    {
+      "id": "the-talos-principle-2-road-to-elysium",
+      "title": "The Talos Principle 2 - Road to Elysium",
+      "type": "dlc",
+      "releaseDate": "2024-06-14",
+      "developers": [
+        "croteam"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "2981410",
+      "reviewCount": 850,
+      "positivePercentage": 94.2
     },
     {
       "id": "the-talos-principle-3",
       "title": "The Talos Principle 3",
       "type": "game",
-      "releaseDate": "2027",
+      "releaseDate": "2027-03-11",
       "developers": [
         "croteam"
       ],
@@ -669,8 +736,8 @@
       ],
       "engines": [],
       "steamAppId": "2806640",
-      "reviewCount": 1287,
-      "positivePercentage": 90.5
+      "reviewCount": 1322,
+      "positivePercentage": 90.3
     },
     {
       "id": "the-talos-principle-road-to-gehenna",
@@ -720,14 +787,14 @@
       ],
       "engines": [],
       "steamAppId": "552440",
-      "reviewCount": 860,
+      "reviewCount": 862,
       "positivePercentage": 83.5
     }
   ],
   "published": [
     {
       "id": "serious-sam-fusion-2017-beta",
-      "title": "Serious Sam Fusion 2017 (beta)",
+      "title": "Serious Sam Fusion",
       "type": "game",
       "releaseDate": "2017-03-20",
       "developers": [
@@ -748,8 +815,8 @@
       ],
       "engines": [],
       "steamAppId": "564310",
-      "reviewCount": 5666,
-      "positivePercentage": 92.7
+      "reviewCount": 5798,
+      "positivePercentage": 92.8
     },
     {
       "id": "serious-sam-vr-the-first-encounter",
@@ -773,8 +840,8 @@
       ],
       "engines": [],
       "steamAppId": "552450",
-      "reviewCount": 757,
-      "positivePercentage": 87.8
+      "reviewCount": 759,
+      "positivePercentage": 87.9
     },
     {
       "id": "serious-sam-vr-the-last-hope",
@@ -797,7 +864,7 @@
       ],
       "engines": [],
       "steamAppId": "465240",
-      "reviewCount": 1438,
+      "reviewCount": 1443,
       "positivePercentage": 84.8
     },
     {
@@ -822,8 +889,8 @@
       ],
       "engines": [],
       "steamAppId": "552460",
-      "reviewCount": 255,
-      "positivePercentage": 85.9
+      "reviewCount": 257,
+      "positivePercentage": 86
     },
     {
       "id": "the-talos-principle",
@@ -855,7 +922,7 @@
       ],
       "engines": [],
       "steamAppId": "257510",
-      "reviewCount": 33213,
+      "reviewCount": 33294,
       "positivePercentage": 95.3
     }
   ]

@@ -17,7 +17,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q5267669",
-        "retrievedAt": "2026-10-31"
+        "retrievedAt": "2026-12-06"
       }
     },
     "custom": null
@@ -42,7 +42,8 @@
     "notes": null
   },
   "externalIds": {
-    "wikidata": "Q5267669"
+    "wikidata": "Q5267669",
+    "igdb": "devolver-digital"
   },
   "logo": null,
   "classification": {
@@ -57,13 +58,17 @@
     "published": [
       "a-fistful-of-gun",
       "absolver",
+      "all-army-attack",
       "anger-foot",
       "ape-out",
       "baby-steps",
       "ball-x-pit",
       "bleak-sword-dx",
+      "blightbound",
       "blockhood",
       "boomerang-x",
+      "botsu",
+      "breach-and-clear-deadline-rebirth-2016",
       "broforce",
       "card-shark",
       "carrion",
@@ -76,24 +81,30 @@
       "dark-scrolls",
       "deaths-door",
       "devolver-bootleg",
+      "devolverland-expo",
       "disc-room",
       "downwell",
       "dropsy",
       "dungeon-hearts",
       "dungeon-hearts-blitz",
+      "eitr",
       "enter-the-gungeon",
       "enter-the-gungeon-2",
       "essays-on-empathy",
+      "exit-the-gungeon",
       "forestrike",
+      "fork-parkers-holiday-profit-hike",
       "game-of-thrones-tale-of-crows",
       "gato-roboto",
       "genital-jousting",
       "gods-will-be-watching",
+      "golf-for-workgroups",
       "gorn",
       "gorn-2",
       "gris",
       "gunbrella",
       "heave-ho",
+      "heave-ho-2",
       "heavy-bullets",
       "high-hell",
       "hotline-miami",
@@ -109,13 +120,16 @@
       "luftrausers",
       "marc-eckos-getting-up-contents-under-pressure",
       "mcpixel-3",
+      "metal-wolf-chaos-xd",
       "minit",
       "minit-fun-racer",
       "minos",
       "mother-russia-bleeds",
       "my-friend-pedro",
+      "my-friend-pedro-ripe-for-revenge",
       "mycopunk",
       "neva",
+      "neva-prologue",
       "noct",
       "not-a-hero",
       "observation",
@@ -129,6 +143,7 @@
       "phantom-abyss",
       "pikuniku",
       "pikuniku-2",
+      "poinpy",
       "possessor-s",
       "quarantine-zone-the-last-check",
       "ragnorium",
@@ -137,11 +152,13 @@
       "reigns-game-of-thrones",
       "reigns-her-majesty",
       "reigns-kings-and-queens",
+      "reigns-the-witcher",
       "reigns-three-kingdoms",
       "return-to-monkey-island",
       "ruiner",
       "serious-sam-3-bfe",
       "serious-sam-3-bonus-content-dlc",
+      "serious-sam-3-jewel-of-the-nile",
       "serious-sam-3-vr-bfe",
       "serious-sam-4",
       "serious-sam-classic-the-first-encounter",
@@ -166,9 +183,14 @@
       "serious-sams-bogus-detour",
       "shadow-warrior-2",
       "shadow-warrior-3-definitive-edition",
+      "shadow-warrior-classic-redux",
       "shotgun-cop-man",
+      "shroom-and-gloom",
+      "sigils-of-elohim",
       "skate-story",
       "sludge-life",
+      "sludge-life-2",
+      "sludge-life-the-big-mud-sessions",
       "spaceplan",
       "starseeker-astroneer-expeditions",
       "stick-it-to-the-stickman",
@@ -190,6 +212,7 @@
       "the-swords-of-ditto-mormos-curse",
       "the-talos-principle",
       "the-talos-principle-2",
+      "the-talos-principle-2-road-to-elysium",
       "the-talos-principle-3",
       "the-talos-principle-reawakened",
       "the-talos-principle-road-to-gehenna",
@@ -201,20 +224,21 @@
       "umiro",
       "virtue-and-a-sledgehammer",
       "viscera-cleanup-detail-shadow-warrior",
+      "volvys-adventure-reslimed",
       "weird-west-definitive-edition",
       "witcheye",
       "wizard-with-a-gun"
     ]
   },
   "statistics": {
-    "gameCount": 149,
+    "gameCount": 172,
     "developedCount": 1,
-    "publishedCount": 149,
-    "totalSteamReviews": 1502962,
+    "publishedCount": 172,
+    "totalSteamReviews": 1543223,
     "averagePositivePercentage": 85.6,
-    "weightedPositivePercentage": 93.2,
+    "weightedPositivePercentage": 93.1,
     "mostReviewedGame": "inscryption",
-    "mostRecentRelease": "virtue-and-a-sledgehammer",
+    "mostRecentRelease": "volvys-adventure-reslimed",
     "firstRelease": "serious-sam-hd-the-first-encounter",
     "technologyCount": 6,
     "engineCount": 6,
@@ -231,11 +255,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q5267669",
-      "retrievedAt": "2026-10-31"
+      "retrievedAt": "2026-12-06"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-10-31T10:57:14.138Z"
+  "lastUpdated": "2026-12-06T17:49:57.867Z"
 }
