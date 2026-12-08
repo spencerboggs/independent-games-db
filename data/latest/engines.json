@@ -175,7 +175,7 @@
         {
           "id": "cyber-shadow",
           "title": "Cyber Shadow",
-          "value": 1
+          "value": 5
         }
       ],
       "gamesByReleaseYear": {
@@ -403,12 +403,12 @@
     "statistics": {
       "gameCount": 18,
       "companyCount": 21,
-      "totalSteamReviews": 333495,
+      "totalSteamReviews": 333518,
       "mostReviewedGames": [
         {
           "id": "hotline-miami",
           "title": "Hotline Miami",
-          "value": 130628
+          "value": 130644
         },
         {
           "id": "katana-zero",
@@ -418,94 +418,94 @@
         {
           "id": "loop-hero",
           "title": "Loop Hero",
-          "value": 36727
+          "value": 36726
         },
         {
           "id": "risk-of-rain-2013",
           "title": "Risk of Rain (2013)",
-          "value": 29862
+          "value": 29863
         },
         {
           "id": "the-red-strings-club",
           "title": "The Red Strings Club",
-          "value": 14448
+          "value": 14449
         },
         {
           "id": "downwell",
           "title": "Downwell",
-          "value": 8698
+          "value": 8699
         },
         {
           "id": "sheltered",
           "title": "Sheltered",
-          "value": 6322
+          "value": 6323
         },
         {
           "id": "deadbolt",
           "title": "DEADBOLT",
-          "value": 5696
+          "value": 5697
         },
         {
           "id": "gato-roboto",
           "title": "Gato Roboto",
-          "value": 5360
+          "value": 5361
         },
         {
           "id": "luftrausers",
           "title": "LUFTRAUSERS",
-          "value": 4538
+          "value": 4537
         }
       ],
       "mostPlayedGames": [
         {
           "id": "hotline-miami",
           "title": "Hotline Miami",
-          "value": 275
+          "value": 294
         },
         {
           "id": "loop-hero",
           "title": "Loop Hero",
-          "value": 175
+          "value": 183
         },
         {
           "id": "katana-zero",
           "title": "Katana ZERO",
-          "value": 72
+          "value": 68
         },
         {
           "id": "conscript-directors-cut",
           "title": "CONSCRIPT: Director’s Cut",
-          "value": 38
+          "value": 35
         },
         {
-          "id": "honey-i-joined-a-cult",
-          "title": "Honey, I Joined a Cult",
+          "id": "risk-of-rain-2013",
+          "title": "Risk of Rain (2013)",
           "value": 28
         },
         {
           "id": "sheltered",
           "title": "Sheltered",
-          "value": 23
+          "value": 22
         },
         {
           "id": "downwell",
           "title": "Downwell",
-          "value": 19
+          "value": 18
         },
         {
-          "id": "risk-of-rain-2013",
-          "title": "Risk of Rain (2013)",
+          "id": "honey-i-joined-a-cult",
+          "title": "Honey, I Joined a Cult",
           "value": 16
+        },
+        {
+          "id": "the-red-strings-club",
+          "title": "The Red Strings Club",
+          "value": 10
         },
         {
           "id": "deadbolt",
           "title": "DEADBOLT",
-          "value": 6
-        },
-        {
-          "id": "minit",
-          "title": "Minit",
-          "value": 6
+          "value": 4
         }
       ],
       "gamesByReleaseYear": {
@@ -558,22 +558,22 @@
     "statistics": {
       "gameCount": 4,
       "companyCount": 3,
-      "totalSteamReviews": 261454,
+      "totalSteamReviews": 261595,
       "mostReviewedGames": [
         {
           "id": "slay-the-spire-2",
           "title": "Slay the Spire 2",
-          "value": 241914
+          "value": 242052
         },
         {
           "id": "the-case-of-the-golden-idol",
           "title": "The Case of the Golden Idol",
-          "value": 11260
+          "value": 11262
         },
         {
           "id": "the-rise-of-the-golden-idol",
           "title": "The Rise of the Golden Idol",
-          "value": 4264
+          "value": 4265
         },
         {
           "id": "megaloot",
@@ -585,22 +585,22 @@
         {
           "id": "slay-the-spire-2",
           "title": "Slay the Spire 2",
-          "value": 50318
+          "value": 51364
         },
         {
           "id": "the-rise-of-the-golden-idol",
           "title": "The Rise of the Golden Idol",
-          "value": 49
+          "value": 61
         },
         {
           "id": "the-case-of-the-golden-idol",
           "title": "The Case of the Golden Idol",
-          "value": 37
+          "value": 39
         },
         {
           "id": "megaloot",
           "title": "Megaloot",
-          "value": 19
+          "value": 17
         }
       ],
       "gamesByReleaseYear": {
@@ -713,19 +713,19 @@
     "statistics": {
       "gameCount": 1,
       "companyCount": 1,
-      "totalSteamReviews": 202546,
+      "totalSteamReviews": 202575,
       "mostReviewedGames": [
         {
           "id": "balatro",
           "title": "Balatro",
-          "value": 202546
+          "value": 202575
         }
       ],
       "mostPlayedGames": [
         {
           "id": "balatro",
           "title": "Balatro",
-          "value": 6406
+          "value": 6681
         }
       ],
       "gamesByReleaseYear": {
@@ -767,49 +767,49 @@
     "statistics": {
       "gameCount": 7,
       "companyCount": 1,
-      "totalSteamReviews": 129429,
+      "totalSteamReviews": 129503,
       "mostReviewedGames": [
         {
           "id": "control-ultimate-edition",
           "title": "CONTROL Ultimate Edition",
-          "value": 67737
+          "value": 67758
         },
         {
           "id": "quantum-break",
           "title": "Quantum Break",
-          "value": 31526
+          "value": 31530
         },
         {
           "id": "control-resonant",
           "title": "CONTROL Resonant",
-          "value": 27767
+          "value": 27815
         },
         {
           "id": "fbc-firebreak",
           "title": "FBC: Firebreak",
-          "value": 2399
+          "value": 2400
         }
       ],
       "mostPlayedGames": [
         {
           "id": "control-resonant",
           "title": "CONTROL Resonant",
-          "value": 1682
+          "value": 1751
         },
         {
           "id": "control-ultimate-edition",
           "title": "CONTROL Ultimate Edition",
-          "value": 815
+          "value": 847
         },
         {
           "id": "quantum-break",
           "title": "Quantum Break",
-          "value": 51
+          "value": 81
         },
         {
           "id": "fbc-firebreak",
           "title": "FBC: Firebreak",
-          "value": 22
+          "value": 19
         }
       ],
       "gamesByReleaseYear": {
@@ -958,19 +958,19 @@
     "statistics": {
       "gameCount": 1,
       "companyCount": 1,
-      "totalSteamReviews": 89755,
+      "totalSteamReviews": 89759,
       "mostReviewedGames": [
         {
           "id": "omori",
           "title": "OMORI",
-          "value": 89755
+          "value": 89759
         }
       ],
       "mostPlayedGames": [
         {
           "id": "omori",
           "title": "OMORI",
-          "value": 364
+          "value": 397
         }
       ],
       "gamesByReleaseYear": {
@@ -1210,52 +1210,52 @@
     "statistics": {
       "gameCount": 99,
       "companyCount": 100,
-      "totalSteamReviews": 4174985,
+      "totalSteamReviews": 4175939,
       "mostReviewedGames": [
         {
           "id": "valheim",
           "title": "Valheim",
-          "value": 598237
+          "value": 598309
         },
         {
           "id": "hollow-knight",
           "title": "Hollow Knight",
-          "value": 571563
+          "value": 571737
         },
         {
           "id": "hollow-knight-silksong",
           "title": "Hollow Knight: Silksong",
-          "value": 441181
+          "value": 441448
         },
         {
           "id": "peak",
           "title": "PEAK",
-          "value": 396013
+          "value": 396109
         },
         {
           "id": "cuphead",
           "title": "Cuphead",
-          "value": 225465
+          "value": 225511
         },
         {
           "id": "totally-accurate-battle-simulator",
           "title": "Totally Accurate Battle Simulator",
-          "value": 156228
+          "value": 156247
         },
         {
           "id": "inscryption",
           "title": "Inscryption",
-          "value": 150878
+          "value": 150888
         },
         {
           "id": "cult-of-the-lamb",
           "title": "Cult of the Lamb",
-          "value": 133539
+          "value": 133550
         },
         {
           "id": "outer-wilds",
           "title": "Outer Wilds",
-          "value": 111548
+          "value": 111599
         },
         {
           "id": "firewatch",
@@ -1267,52 +1267,52 @@
         {
           "id": "valheim",
           "title": "Valheim",
-          "value": 27184
+          "value": 32792
         },
         {
           "id": "hollow-knight-silksong",
           "title": "Hollow Knight: Silksong",
-          "value": 13993
-        },
-        {
-          "id": "peak",
-          "title": "PEAK",
-          "value": 7451
+          "value": 16110
         },
         {
           "id": "hollow-knight",
           "title": "Hollow Knight",
-          "value": 6452
+          "value": 8420
+        },
+        {
+          "id": "peak",
+          "title": "PEAK",
+          "value": 8409
         },
         {
           "id": "cuphead",
           "title": "Cuphead",
-          "value": 2288
+          "value": 2304
         },
         {
           "id": "cult-of-the-lamb",
           "title": "Cult of the Lamb",
-          "value": 1648
-        },
-        {
-          "id": "ball-x-pit",
-          "title": "BALL x PIT",
-          "value": 1260
+          "value": 1736
         },
         {
           "id": "golf-with-your-friends",
           "title": "Golf With Your Friends",
-          "value": 1218
+          "value": 1404
         },
         {
           "id": "outer-wilds",
           "title": "Outer Wilds",
-          "value": 1182
+          "value": 1312
         },
         {
-          "id": "totally-accurate-battle-simulator",
-          "title": "Totally Accurate Battle Simulator",
-          "value": 1100
+          "id": "ball-x-pit",
+          "title": "BALL x PIT",
+          "value": 1305
+        },
+        {
+          "id": "blasphemous",
+          "title": "Blasphemous",
+          "value": 1138
         }
       ],
       "gamesByReleaseYear": {
@@ -1362,19 +1362,19 @@
     "statistics": {
       "gameCount": 1,
       "companyCount": 1,
-      "totalSteamReviews": 358179,
+      "totalSteamReviews": 358220,
       "mostReviewedGames": [
         {
           "id": "risk-of-rain-2",
           "title": "Risk of Rain 2",
-          "value": 358179
+          "value": 358220
         }
       ],
       "mostPlayedGames": [
         {
           "id": "risk-of-rain-2",
           "title": "Risk of Rain 2",
-          "value": 6488
+          "value": 6451
         }
       ],
       "gamesByReleaseYear": {
@@ -1445,37 +1445,37 @@
     "statistics": {
       "gameCount": 31,
       "companyCount": 28,
-      "totalSteamReviews": 1293917,
+      "totalSteamReviews": 1294095,
       "mostReviewedGames": [
         {
           "id": "deep-rock-galactic",
           "title": "Deep Rock Galactic",
-          "value": 385832
+          "value": 385881
         },
         {
           "id": "satisfactory",
           "title": "Satisfactory",
-          "value": 286270
+          "value": 286311
         },
         {
           "id": "stray",
           "title": "Stray",
-          "value": 181418
+          "value": 181443
         },
         {
           "id": "hell-let-loose",
           "title": "Hell Let Loose",
-          "value": 150719
+          "value": 150733
         },
         {
           "id": "goat-simulator",
           "title": "Goat Simulator",
-          "value": 70496
+          "value": 70500
         },
         {
           "id": "what-remains-of-edith-finch",
           "title": "What Remains of Edith Finch",
-          "value": 54070
+          "value": 54084
         },
         {
           "id": "a-story-about-my-uncle",
@@ -1485,12 +1485,12 @@
         {
           "id": "minecraft-dungeons",
           "title": "Minecraft Dungeons",
-          "value": 20761
+          "value": 20766
         },
         {
           "id": "absolver",
           "title": "Absolver",
-          "value": 14864
+          "value": 14865
         },
         {
           "id": "sanctum-2",
@@ -1502,52 +1502,52 @@
         {
           "id": "satisfactory",
           "title": "Satisfactory",
-          "value": 15978
+          "value": 18811
         },
         {
           "id": "deep-rock-galactic",
           "title": "Deep Rock Galactic",
-          "value": 10313
+          "value": 11485
         },
         {
           "id": "hell-let-loose",
           "title": "Hell Let Loose",
-          "value": 2208
+          "value": 2949
         },
         {
           "id": "stray",
           "title": "Stray",
-          "value": 510
+          "value": 541
         },
         {
           "id": "minecraft-dungeons",
           "title": "Minecraft Dungeons",
-          "value": 260
+          "value": 293
         },
         {
           "id": "silent-hill-townfall",
           "title": "SILENT HILL: Townfall",
-          "value": 260
+          "value": 279
         },
         {
           "id": "the-talos-principle-2",
           "title": "The Talos Principle 2",
-          "value": 222
+          "value": 251
         },
         {
           "id": "goat-simulator",
           "title": "Goat Simulator",
-          "value": 76
+          "value": 64
         },
         {
           "id": "what-remains-of-edith-finch",
           "title": "What Remains of Edith Finch",
-          "value": 36
+          "value": 47
         },
         {
-          "id": "mortal-shell",
-          "title": "Mortal Shell",
-          "value": 33
+          "id": "absolver",
+          "title": "Absolver",
+          "value": 28
         }
       ],
       "gamesByReleaseYear": {
