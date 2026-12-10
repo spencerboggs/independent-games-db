@@ -1,25 +1,25 @@
-# Database update: 2026-12-08
+# Database update: 2026-12-10
 
 Dataset 0.1.0: 586 games, 373 companies, 93 technologies, 1,476 relationships.
 
-## Review counts (207)
+## Review counts (223)
 
-~ Hollow Knight: Silksong: 441,181 → 441,448 (+267)
-~ Hollow Knight: 571,563 → 571,737 (+174)
-~ WARDOGS: 222,601 → 222,773 (+172)
-~ Slay the Spire 2: 241,914 → 242,052 (+138)
-~ R.E.P.O.: 447,116 → 447,218 (+102)
-~ PEAK: 396,013 → 396,109 (+96)
-~ Baldur's Gate 3: 876,629 → 876,717 (+88)
-~ Valheim: 598,237 → 598,309 (+72)
-~ Silver Pines: 9,170 → 9,229 (+59)
-~ Big Walk: 62,831 → 62,885 (+54)
-~ Outer Wilds: 111,548 → 111,599 (+51)
-~ Deep Rock Galactic: 385,832 → 385,881 (+49)
-~ CONTROL Resonant: 27,767 → 27,815 (+48)
-~ Cuphead: 225,465 → 225,511 (+46)
-~ Risk of Rain 2: 358,179 → 358,220 (+41)
-… and 192 more
+~ Hollow Knight: Silksong: 441,448 → 441,773 (+325)
+~ Hollow Knight: 571,737 → 571,994 (+257)
+~ WARDOGS: 222,773 → 222,984 (+211)
+~ Slay the Spire 2: 242,052 → 242,217 (+165)
+~ R.E.P.O.: 447,218 → 447,334 (+116)
+~ Baldur's Gate 3: 876,717 → 876,824 (+107)
+~ PEAK: 396,109 → 396,198 (+89)
+~ Valheim: 598,309 → 598,384 (+75)
+~ Silver Pines: 9,229 → 9,287 (+58)
+~ Big Walk: 62,885 → 62,942 (+57)
+~ Satisfactory: 286,311 → 286,363 (+52)
+~ Cuphead: 225,511 → 225,562 (+51)
+~ Deep Rock Galactic: 385,881 → 385,930 (+49)
+~ CONTROL Resonant: 27,815 → 27,856 (+41)
+~ Balatro: 202,575 → 202,613 (+38)
+… and 208 more
 
 ## Manual review (65)
 

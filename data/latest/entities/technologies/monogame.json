@@ -23,34 +23,34 @@
   "statistics": {
     "gameCount": 4,
     "companyCount": 3,
-    "totalSteamReviews": 110240,
+    "totalSteamReviews": 110253,
     "mostReviewedGames": [
       {
         "id": "bastion",
         "title": "Bastion",
-        "value": 38278
+        "value": 38279
       },
       {
         "id": "carrion",
         "title": "CARRION",
-        "value": 36863
+        "value": 36875
       },
       {
         "id": "transistor",
         "title": "Transistor",
-        "value": 31359
+        "value": 31357
       },
       {
         "id": "rogue-heroes-ruins-of-tasos",
         "title": "Rogue Heroes: Ruins of Tasos",
-        "value": 3740
+        "value": 3742
       }
     ],
     "mostPlayedGames": [
       {
         "id": "carrion",
         "title": "CARRION",
-        "value": 73
+        "value": 62
       },
       {
         "id": "bastion",
@@ -58,14 +58,14 @@
         "value": 26
       },
       {
-        "id": "rogue-heroes-ruins-of-tasos",
-        "title": "Rogue Heroes: Ruins of Tasos",
-        "value": 21
-      },
-      {
         "id": "transistor",
         "title": "Transistor",
-        "value": 9
+        "value": 14
+      },
+      {
+        "id": "rogue-heroes-ruins-of-tasos",
+        "title": "Rogue Heroes: Ruins of Tasos",
+        "value": 8
       }
     ],
     "gamesByReleaseYear": {
