@@ -1,5 +1,30 @@
 [
   {
+    "id": "classification-change:xbox-game-studios:cf7573e0020b",
+    "related": [],
+    "category": "classification-change",
+    "subject": {
+      "type": "company",
+      "id": "xbox-game-studios"
+    },
+    "title": "Ownership changed: Xbox Game Studios",
+    "summary": "Parent company changed from \"Microsoft\" to \"Xbox\". Current classification: unclassified.",
+    "details": {
+      "from": "Microsoft",
+      "to": "Xbox",
+      "classification": {
+        "include": false,
+        "category": "unclassified",
+        "notes": ""
+      }
+    },
+    "actions": [
+      "approve",
+      "edit",
+      "ignore"
+    ]
+  },
+  {
     "id": "potential-duplicate:hyper-meteor:865a98b278a7",
     "related": [
       {
@@ -2805,8 +2830,8 @@
       "type": "game",
       "id": "yooka-laylee-and-the-impossible-lair"
     },
-    "title": "steam and wikidata disagree on publishers for \"Yooka-Laylee and the Impossible Lair\"",
-    "summary": "steam and wikidata disagree on publishers for \"Yooka-Laylee and the Impossible Lair\"",
+    "title": "steam and wikidata disagree on publishers for \"Yooka-Laylee and the Impossible Lair: Definitive Edition\"",
+    "summary": "steam and wikidata disagree on publishers for \"Yooka-Laylee and the Impossible Lair: Definitive Edition\"",
     "details": {
       "kind": "source-conflict",
       "field": "publishers",
