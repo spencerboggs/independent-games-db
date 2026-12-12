@@ -21,7 +21,7 @@
       "source": {
         "type": "steam",
         "url": "https://store.steampowered.com/app/1497430/",
-        "retrievedAt": "2026-12-11"
+        "retrievedAt": "2026-12-12"
       }
     },
     "custom": null
@@ -78,21 +78,21 @@
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/50b4bc68b43619de7d3e76fdae4081805def4ae1/header.jpg",
       "type": "header",
       "source": "steam",
-      "retrievedAt": "2026-12-11",
+      "retrievedAt": "2026-12-12",
       "rights": "reference-only"
     },
     "capsule": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/a61d73f03294e4667afbc729a41fa82320465825/capsule_231x87.jpg",
       "type": "capsule",
       "source": "steam",
-      "retrievedAt": "2026-12-11",
+      "retrievedAt": "2026-12-12",
       "rights": "reference-only"
     },
     "background": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/75bc8838ea4096544368299747366285bcaa6013/page_bg_raw.jpg",
       "type": "background",
       "source": "steam",
-      "retrievedAt": "2026-12-11",
+      "retrievedAt": "2026-12-12",
       "rights": "reference-only"
     },
     "screenshots": [
@@ -100,42 +100,42 @@
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/1762288c3097966e13b83a6b6b19b4dbe2ee4ccf/ss_1762288c3097966e13b83a6b6b19b4dbe2ee4ccf.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/0e30865bdab3f41f7195e2db4251f19017d7b66f/ss_0e30865bdab3f41f7195e2db4251f19017d7b66f.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/00d9c02adb25a3114f7558ffa2334b40ae47a261/ss_00d9c02adb25a3114f7558ffa2334b40ae47a261.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/f8c3d4d598cd637e66e364c0d0ff7737272ffc17/ss_f8c3d4d598cd637e66e364c0d0ff7737272ffc17.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/0338dc4005dadde7455776f21be726ae501daeda/ss_0338dc4005dadde7455776f21be726ae501daeda.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497430/bc2454f14f82f5f4a0746157a81c61800dc020c8/ss_bc2454f14f82f5f4a0746157a81c61800dc020c8.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "rights": "reference-only"
       }
     ]
@@ -163,28 +163,28 @@
       "negativePercentage": 38.2,
       "reviewScoreDescription": "Mixed",
       "currentPlayers": 0,
-      "retrievedAt": "2026-12-11"
+      "retrievedAt": "2026-12-12"
     },
     "reviewVelocity": {
       "method": "lifetime-average",
       "reviewsPerDay": 0.55,
-      "reviewsPerMonth": 16.8,
-      "windowDays": 414,
+      "reviewsPerMonth": 16.7,
+      "windowDays": 415,
       "recentReviewGrowth": null,
-      "observations": 5
+      "observations": 6
     }
   },
   "sources": [
     {
       "type": "steam",
       "url": "https://store.steampowered.com/app/1497430/",
-      "retrievedAt": "2026-12-11"
+      "retrievedAt": "2026-12-12"
     },
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q134990750",
-      "retrievedAt": "2026-12-11"
+      "retrievedAt": "2026-12-12"
     }
   ],
-  "lastUpdated": "2026-12-11T02:33:48.955Z"
+  "lastUpdated": "2026-12-12T02:24:46.816Z"
 }

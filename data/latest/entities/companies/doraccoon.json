@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q140517573",
-        "retrievedAt": "2026-12-11"
+        "retrievedAt": "2026-12-12"
       }
     },
     "custom": null
@@ -24,8 +24,8 @@
     "country": "CN",
     "countryName": "People's Republic of China"
   },
-  "founded": 2024,
-  "foundedDate": "2024-07",
+  "founded": null,
+  "foundedDate": null,
   "ownership": {
     "status": "unknown",
     "parentCompany": null,
@@ -51,7 +51,7 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 5988,
+    "totalSteamReviews": 5993,
     "averagePositivePercentage": 85.1,
     "weightedPositivePercentage": 85.1,
     "mostReviewedGame": "raccoin-coin-pusher-roguelike",
@@ -67,8 +67,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q140517573",
-      "retrievedAt": "2026-12-11"
+      "retrievedAt": "2026-12-12"
     }
   ],
-  "lastUpdated": "2026-12-11T02:33:48.955Z"
+  "lastUpdated": "2026-12-12T02:24:46.816Z"
 }
