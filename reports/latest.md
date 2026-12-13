@@ -1,44 +1,25 @@
-# Database update: 2026-12-12
+# Database update: 2026-12-13
 
 Dataset 0.1.0: 586 games, 373 companies, 93 technologies, 1,476 relationships.
 
-## Changed (8)
+## Review counts (203)
 
-~ About Fishing (`about-fishing`)
-  - releaseDate: 2026 → 2027
-~ Demi and the Fractured Dream (`demi-and-the-fractured-dream`)
-  - releaseDate: 2027-02 → 2027-02-11
-~ 2Awesome Studio (`2awesome-studio`)
-  - country: none → NL
-~ Doraccoon (`doraccoon`)
-  - founded: 2024 → none
-~ Good Shepherd Entertainment (`good-shepherd-entertainment`)
-  - country: none → NL
-~ Ronimo Games (`ronimo-games`)
-  - country: none → NL
-~ Vlambeer (`vlambeer`)
-  - country: none → NL
-~ Xbox Game Studios (`xbox-game-studios`)
-  - parentCompany: Microsoft → Xbox
-
-## Review counts (208)
-
-~ Hollow Knight: Silksong: 442,411 → 445,170 (+2,759)
-~ Big Walk: 63,234 → 64,738 (+1,504)
-~ Hollow Knight: 572,251 → 572,543 (+292)
-~ WARDOGS: 223,343 → 223,597 (+254)
-~ Slay the Spire 2: 242,392 → 242,543 (+151)
-~ Baldur's Gate 3: 877,004 → 877,134 (+130)
-~ R.E.P.O.: 447,456 → 447,584 (+128)
-~ PEAK: 396,275 → 396,388 (+113)
-~ Mina the Hollower: 10,531 → 10,623 (+92)
-~ Untitled Goose Game: 25,645 → 25,721 (+76)
-~ Cuphead: 225,615 → 225,679 (+64)
-~ Valheim: 598,451 → 598,513 (+62)
-~ Satisfactory: 286,434 → 286,493 (+59)
-~ CONTROL Resonant: 27,907 → 27,959 (+52)
-~ Inscryption: 150,949 → 151,001 (+52)
-… and 193 more
+~ Hollow Knight: Silksong: 445,170 → 446,501 (+1,331)
+~ Big Walk: 64,738 → 65,285 (+547)
+~ Hollow Knight: 572,543 → 572,804 (+261)
+~ WARDOGS: 223,597 → 223,851 (+254)
+~ R.E.P.O.: 447,584 → 447,740 (+156)
+~ PEAK: 396,388 → 396,532 (+144)
+~ Slay the Spire 2: 242,543 → 242,680 (+137)
+~ Baldur's Gate 3: 877,134 → 877,246 (+112)
+~ Inscryption: 151,001 → 151,078 (+77)
+~ Silver Pines: 9,395 → 9,461 (+66)
+~ Valheim: 598,513 → 598,577 (+64)
+~ RV There Yet?: 93,433 → 93,494 (+61)
+~ Satisfactory: 286,493 → 286,552 (+59)
+~ Hades: 312,029 → 312,086 (+57)
+~ Cuphead: 225,679 → 225,735 (+56)
+… and 188 more
 
 ## Manual review (65)
 
@@ -117,4 +98,4 @@ These listings use different company names. Pick the right company in `npm run r
 
 ## Review queue
 
-68 open candidate(s), 0 previously decided. Run `npm run review` to review locally.
+67 open candidate(s), 0 previously decided. Run `npm run review` to review locally.
