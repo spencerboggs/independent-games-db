@@ -1,25 +1,25 @@
-# Database update: 2026-12-13
+# Database update: 2026-12-14
 
 Dataset 0.1.0: 586 games, 373 companies, 93 technologies, 1,476 relationships.
 
-## Review counts (203)
+## Review counts (210)
 
-~ Hollow Knight: Silksong: 445,170 → 446,501 (+1,331)
-~ Big Walk: 64,738 → 65,285 (+547)
-~ Hollow Knight: 572,543 → 572,804 (+261)
-~ WARDOGS: 223,597 → 223,851 (+254)
-~ R.E.P.O.: 447,584 → 447,740 (+156)
-~ PEAK: 396,388 → 396,532 (+144)
-~ Slay the Spire 2: 242,543 → 242,680 (+137)
-~ Baldur's Gate 3: 877,134 → 877,246 (+112)
-~ Inscryption: 151,001 → 151,078 (+77)
-~ Silver Pines: 9,395 → 9,461 (+66)
-~ Valheim: 598,513 → 598,577 (+64)
-~ RV There Yet?: 93,433 → 93,494 (+61)
-~ Satisfactory: 286,493 → 286,552 (+59)
-~ Hades: 312,029 → 312,086 (+57)
-~ Cuphead: 225,679 → 225,735 (+56)
-… and 188 more
+~ Hollow Knight: Silksong: 446,501 → 447,558 (+1,057)
+~ Big Walk: 65,285 → 65,643 (+358)
+~ Hollow Knight: 572,804 → 573,115 (+311)
+~ WARDOGS: 223,851 → 224,099 (+248)
+~ R.E.P.O.: 447,740 → 447,919 (+179)
+~ Slay the Spire 2: 242,680 → 242,829 (+149)
+~ Baldur's Gate 3: 877,246 → 877,371 (+125)
+~ PEAK: 396,532 → 396,656 (+124)
+~ Silver Pines: 9,461 → 9,549 (+88)
+~ Inscryption: 151,078 → 151,164 (+86)
+~ Valheim: 598,577 → 598,655 (+78)
+~ Satisfactory: 286,552 → 286,623 (+71)
+~ Deep Rock Galactic: 386,076 → 386,142 (+66)
+~ Cuphead: 225,735 → 225,796 (+61)
+~ RV There Yet?: 93,494 → 93,551 (+57)
+… and 195 more
 
 ## Manual review (65)
 
