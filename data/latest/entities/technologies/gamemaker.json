@@ -43,17 +43,17 @@
   "statistics": {
     "gameCount": 18,
     "companyCount": 21,
-    "totalSteamReviews": 333728,
+    "totalSteamReviews": 333764,
     "mostReviewedGames": [
       {
         "id": "hotline-miami",
         "title": "Hotline Miami",
-        "value": 130776
+        "value": 130796
       },
       {
         "id": "katana-zero",
         "title": "Katana ZERO",
-        "value": 76800
+        "value": 76810
       },
       {
         "id": "loop-hero",
@@ -73,7 +73,7 @@
       {
         "id": "downwell",
         "title": "Downwell",
-        "value": 8704
+        "value": 8705
       },
       {
         "id": "sheltered",
@@ -88,7 +88,7 @@
       {
         "id": "gato-roboto",
         "title": "Gato Roboto",
-        "value": 5364
+        "value": 5366
       },
       {
         "id": "luftrausers",
@@ -100,42 +100,37 @@
       {
         "id": "hotline-miami",
         "title": "Hotline Miami",
-        "value": 236
+        "value": 395
       },
       {
         "id": "loop-hero",
         "title": "Loop Hero",
-        "value": 113
+        "value": 84
       },
       {
         "id": "katana-zero",
         "title": "Katana ZERO",
-        "value": 54
+        "value": 51
       },
       {
         "id": "conscript-directors-cut",
         "title": "CONSCRIPT: Director’s Cut",
-        "value": 39
-      },
-      {
-        "id": "risk-of-rain-2013",
-        "title": "Risk of Rain (2013)",
-        "value": 25
-      },
-      {
-        "id": "honey-i-joined-a-cult",
-        "title": "Honey, I Joined a Cult",
-        "value": 21
+        "value": 28
       },
       {
         "id": "sheltered",
         "title": "Sheltered",
-        "value": 16
+        "value": 19
+      },
+      {
+        "id": "honey-i-joined-a-cult",
+        "title": "Honey, I Joined a Cult",
+        "value": 10
       },
       {
         "id": "downwell",
         "title": "Downwell",
-        "value": 13
+        "value": 8
       },
       {
         "id": "the-red-strings-club",
@@ -143,9 +138,14 @@
         "value": 8
       },
       {
-        "id": "deadbolt",
-        "title": "DEADBOLT",
+        "id": "risk-of-rain-2013",
+        "title": "Risk of Rain (2013)",
         "value": 4
+      },
+      {
+        "id": "gods-will-be-watching",
+        "title": "Gods Will Be Watching",
+        "value": 2
       }
     ],
     "gamesByReleaseYear": {

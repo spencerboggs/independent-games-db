@@ -27,22 +27,22 @@
   "statistics": {
     "gameCount": 4,
     "companyCount": 3,
-    "totalSteamReviews": 262387,
+    "totalSteamReviews": 262563,
     "mostReviewedGames": [
       {
         "id": "slay-the-spire-2",
         "title": "Slay the Spire 2",
-        "value": 242829
+        "value": 243000
       },
       {
         "id": "the-case-of-the-golden-idol",
         "title": "The Case of the Golden Idol",
-        "value": 11270
+        "value": 11273
       },
       {
         "id": "the-rise-of-the-golden-idol",
         "title": "The Rise of the Golden Idol",
-        "value": 4272
+        "value": 4274
       },
       {
         "id": "megaloot",
@@ -54,22 +54,22 @@
       {
         "id": "slay-the-spire-2",
         "title": "Slay the Spire 2",
-        "value": 56050
-      },
-      {
-        "id": "the-rise-of-the-golden-idol",
-        "title": "The Rise of the Golden Idol",
-        "value": 41
+        "value": 61517
       },
       {
         "id": "the-case-of-the-golden-idol",
         "title": "The Case of the Golden Idol",
+        "value": 32
+      },
+      {
+        "id": "the-rise-of-the-golden-idol",
+        "title": "The Rise of the Golden Idol",
         "value": 31
       },
       {
         "id": "megaloot",
         "title": "Megaloot",
-        "value": 13
+        "value": 5
       }
     ],
     "gamesByReleaseYear": {
