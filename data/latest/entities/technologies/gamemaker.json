@@ -43,22 +43,22 @@
   "statistics": {
     "gameCount": 18,
     "companyCount": 21,
-    "totalSteamReviews": 333764,
+    "totalSteamReviews": 333785,
     "mostReviewedGames": [
       {
         "id": "hotline-miami",
         "title": "Hotline Miami",
-        "value": 130796
+        "value": 130809
       },
       {
         "id": "katana-zero",
         "title": "Katana ZERO",
-        "value": 76810
+        "value": 76811
       },
       {
         "id": "loop-hero",
         "title": "Loop Hero",
-        "value": 36729
+        "value": 36732
       },
       {
         "id": "risk-of-rain-2013",
@@ -68,17 +68,17 @@
       {
         "id": "the-red-strings-club",
         "title": "The Red Strings Club",
-        "value": 14457
+        "value": 14458
       },
       {
         "id": "downwell",
         "title": "Downwell",
-        "value": 8705
+        "value": 8704
       },
       {
         "id": "sheltered",
         "title": "Sheltered",
-        "value": 6323
+        "value": 6324
       },
       {
         "id": "deadbolt",
@@ -88,7 +88,7 @@
       {
         "id": "gato-roboto",
         "title": "Gato Roboto",
-        "value": 5366
+        "value": 5368
       },
       {
         "id": "luftrausers",
@@ -100,52 +100,52 @@
       {
         "id": "hotline-miami",
         "title": "Hotline Miami",
-        "value": 395
+        "value": 398
       },
       {
         "id": "loop-hero",
         "title": "Loop Hero",
-        "value": 84
+        "value": 89
       },
       {
         "id": "katana-zero",
         "title": "Katana ZERO",
-        "value": 51
+        "value": 57
       },
       {
         "id": "conscript-directors-cut",
         "title": "CONSCRIPT: Director’s Cut",
-        "value": 28
+        "value": 29
       },
       {
         "id": "sheltered",
         "title": "Sheltered",
-        "value": 19
+        "value": 25
       },
       {
         "id": "honey-i-joined-a-cult",
         "title": "Honey, I Joined a Cult",
-        "value": 10
+        "value": 14
       },
       {
         "id": "downwell",
         "title": "Downwell",
-        "value": 8
-      },
-      {
-        "id": "the-red-strings-club",
-        "title": "The Red Strings Club",
-        "value": 8
+        "value": 9
       },
       {
         "id": "risk-of-rain-2013",
         "title": "Risk of Rain (2013)",
-        "value": 4
+        "value": 6
       },
       {
-        "id": "gods-will-be-watching",
-        "title": "Gods Will Be Watching",
-        "value": 2
+        "id": "gato-roboto",
+        "title": "Gato Roboto",
+        "value": 5
+      },
+      {
+        "id": "minit",
+        "title": "Minit",
+        "value": 3
       }
     ],
     "gamesByReleaseYear": {

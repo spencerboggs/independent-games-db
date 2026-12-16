@@ -125,109 +125,109 @@
   "statistics": {
     "gameCount": 99,
     "companyCount": 100,
-    "totalSteamReviews": 4188807,
+    "totalSteamReviews": 4190069,
     "mostReviewedGames": [
       {
         "id": "valheim",
         "title": "Valheim",
-        "value": 598721
+        "value": 598749
       },
       {
         "id": "hollow-knight",
         "title": "Hollow Knight",
-        "value": 573430
+        "value": 573661
       },
       {
         "id": "hollow-knight-silksong",
         "title": "Hollow Knight: Silksong",
-        "value": 448476
+        "value": 448981
       },
       {
         "id": "peak",
         "title": "PEAK",
-        "value": 396786
+        "value": 396876
       },
       {
         "id": "cuphead",
         "title": "Cuphead",
-        "value": 225861
+        "value": 225916
       },
       {
         "id": "totally-accurate-battle-simulator",
         "title": "Totally Accurate Battle Simulator",
-        "value": 156378
+        "value": 156385
       },
       {
         "id": "inscryption",
         "title": "Inscryption",
-        "value": 151259
+        "value": 151324
       },
       {
         "id": "cult-of-the-lamb",
         "title": "Cult of the Lamb",
-        "value": 133672
+        "value": 133683
       },
       {
         "id": "outer-wilds",
         "title": "Outer Wilds",
-        "value": 111857
+        "value": 111881
       },
       {
         "id": "firewatch",
         "title": "Firewatch",
-        "value": 100483
+        "value": 100487
       }
     ],
     "mostPlayedGames": [
       {
         "id": "hollow-knight-silksong",
         "title": "Hollow Knight: Silksong",
-        "value": 40476
+        "value": 40354
       },
       {
         "id": "valheim",
         "title": "Valheim",
-        "value": 12659
+        "value": 18963
       },
       {
         "id": "hollow-knight",
         "title": "Hollow Knight",
-        "value": 9696
+        "value": 9756
       },
       {
         "id": "peak",
         "title": "PEAK",
-        "value": 6029
+        "value": 8295
       },
       {
         "id": "inscryption",
         "title": "Inscryption",
-        "value": 2913
-      },
-      {
-        "id": "overcooked-2",
-        "title": "Overcooked! 2",
-        "value": 1924
+        "value": 2757
       },
       {
         "id": "cuphead",
         "title": "Cuphead",
-        "value": 1145
-      },
-      {
-        "id": "cult-of-the-lamb",
-        "title": "Cult of the Lamb",
-        "value": 931
+        "value": 1524
       },
       {
         "id": "golf-with-your-friends",
         "title": "Golf With Your Friends",
-        "value": 836
+        "value": 1466
       },
       {
-        "id": "overcooked",
-        "title": "Overcooked",
-        "value": 810
+        "id": "overcooked-2",
+        "title": "Overcooked! 2",
+        "value": 1257
+      },
+      {
+        "id": "cult-of-the-lamb",
+        "title": "Cult of the Lamb",
+        "value": 1221
+      },
+      {
+        "id": "totally-accurate-battle-simulator",
+        "title": "Totally Accurate Battle Simulator",
+        "value": 920
       }
     ],
     "gamesByReleaseYear": {
