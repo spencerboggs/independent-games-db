@@ -2,25 +2,6 @@
 
 Dataset 0.1.0: 586 games, 373 companies, 93 technologies, 1,476 relationships.
 
-## Review counts (209)
-
-~ Hollow Knight: Silksong: 448,476 → 448,981 (+505)
-~ Hollow Knight: 573,430 → 573,661 (+231)
-~ WARDOGS: 224,363 → 224,551 (+188)
-~ Big Walk: 65,953 → 66,078 (+125)
-~ R.E.P.O.: 448,051 → 448,171 (+120)
-~ Slay the Spire 2: 243,000 → 243,113 (+113)
-~ Satisfactory: 286,684 → 286,779 (+95)
-~ PEAK: 396,786 → 396,876 (+90)
-~ Baldur's Gate 3: 877,490 → 877,563 (+73)
-~ Inscryption: 151,259 → 151,324 (+65)
-~ Cuphead: 225,861 → 225,916 (+55)
-~ CONTROL Resonant: 28,117 → 28,162 (+45)
-~ RV There Yet?: 93,603 → 93,647 (+44)
-~ Deep Rock Galactic: 386,191 → 386,233 (+42)
-~ Balatro: 202,868 → 202,907 (+39)
-… and 194 more
-
 ## Manual review (65)
 
 These listings use different company names. Pick the right company in `npm run review`, or leave them for later.
