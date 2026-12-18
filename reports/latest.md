@@ -1,6 +1,25 @@
-# Database update: 2026-12-16
+# Database update: 2026-12-18
 
 Dataset 0.1.0: 586 games, 373 companies, 93 technologies, 1,476 relationships.
+
+## Review counts (259)
+
+~ Hollow Knight: Silksong: 448,981 → 450,084 (+1,103)
+~ Hollow Knight: 573,661 → 574,265 (+604)
+~ WARDOGS: 224,551 → 224,965 (+414)
+~ R.E.P.O.: 448,171 → 448,557 (+386)
+~ Slay the Spire 2: 243,113 → 243,458 (+345)
+~ Big Walk: 66,078 → 66,385 (+307)
+~ PEAK: 396,876 → 397,183 (+307)
+~ Baldur's Gate 3: 877,563 → 877,837 (+274)
+~ Inscryption: 151,324 → 151,515 (+191)
+~ Valheim: 598,749 → 598,903 (+154)
+~ Satisfactory: 286,779 → 286,923 (+144)
+~ Silver Pines: 9,649 → 9,785 (+136)
+~ Deep Rock Galactic: 386,233 → 386,364 (+131)
+~ Cuphead: 225,916 → 226,038 (+122)
+~ Balatro: 202,907 → 203,022 (+115)
+… and 244 more
 
 ## Manual review (65)
 
