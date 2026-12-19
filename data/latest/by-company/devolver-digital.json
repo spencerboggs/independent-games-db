@@ -126,8 +126,8 @@
       ],
       "engines": [],
       "steamAppId": "1978590",
-      "reviewCount": 4319,
-      "positivePercentage": 92.7
+      "reviewCount": 4324,
+      "positivePercentage": 92.6
     },
     {
       "id": "ape-out",
@@ -155,8 +155,32 @@
         "unity"
       ],
       "steamAppId": "447150",
-      "reviewCount": 4192,
+      "reviewCount": 4193,
       "positivePercentage": 94.8
+    },
+    {
+      "id": "apomo-district",
+      "title": "Apomo District",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "apomo"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "2939100",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "baby-steps",
@@ -215,8 +239,32 @@
         "unity"
       ],
       "steamAppId": "2062430",
-      "reviewCount": 28773,
+      "reviewCount": 28794,
       "positivePercentage": 95.1
+    },
+    {
+      "id": "basalt-the-cursed-vein",
+      "title": "Basalt: The Cursed Vein",
+      "type": "game",
+      "releaseDate": "2027",
+      "developers": [
+        "games-people-play",
+        "rubarb"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "match-three-video-game",
+        "strategy"
+      ],
+      "engines": [],
+      "steamAppId": "3930130",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "bleak-sword-dx",
@@ -322,7 +370,7 @@
     },
     {
       "id": "botsu",
-      "title": "BOTSU",
+      "title": "ROBOBASH",
       "type": "game",
       "releaseDate": null,
       "developers": [],
@@ -433,7 +481,7 @@
       ],
       "engines": [],
       "steamAppId": "1371720",
-      "reviewCount": 3334,
+      "reviewCount": 3335,
       "positivePercentage": 89.8
     },
     {
@@ -466,7 +514,7 @@
         "monogame"
       ],
       "steamAppId": "953490",
-      "reviewCount": 36962,
+      "reviewCount": 36980,
       "positivePercentage": 94.4
     },
     {
@@ -491,7 +539,7 @@
       ],
       "engines": [],
       "steamAppId": "1309950",
-      "reviewCount": 2389,
+      "reviewCount": 2390,
       "positivePercentage": 92.8
     },
     {
@@ -515,7 +563,7 @@
       ],
       "engines": [],
       "steamAppId": "297110",
-      "reviewCount": 1055,
+      "reviewCount": 1054,
       "positivePercentage": 87.9
     },
     {
@@ -610,7 +658,7 @@
         "unity"
       ],
       "steamAppId": "1313140",
-      "reviewCount": 133730,
+      "reviewCount": 133765,
       "positivePercentage": 96
     },
     {
@@ -693,8 +741,8 @@
         "unity"
       ],
       "steamAppId": "894020",
-      "reviewCount": 24106,
-      "positivePercentage": 92.9
+      "reviewCount": 24117,
+      "positivePercentage": 92.8
     },
     {
       "id": "devolver-bootleg",
@@ -782,7 +830,7 @@
         "unity"
       ],
       "steamAppId": "1229580",
-      "reviewCount": 1211,
+      "reviewCount": 1213,
       "positivePercentage": 93
     },
     {
@@ -845,7 +893,7 @@
         "unity"
       ],
       "steamAppId": "274350",
-      "reviewCount": 2171,
+      "reviewCount": 2170,
       "positivePercentage": 92.8
     },
     {
@@ -942,7 +990,7 @@
         "unity"
       ],
       "steamAppId": "311690",
-      "reviewCount": 90425,
+      "reviewCount": 90435,
       "positivePercentage": 95
     },
     {
@@ -1019,7 +1067,7 @@
       ],
       "engines": [],
       "steamAppId": "1209490",
-      "reviewCount": 3795,
+      "reviewCount": 3796,
       "positivePercentage": 73.8
     },
     {
@@ -1119,8 +1167,8 @@
         "gamemaker"
       ],
       "steamAppId": "916730",
-      "reviewCount": 5371,
-      "positivePercentage": 94.3
+      "reviewCount": 5372,
+      "positivePercentage": 94.2
     },
     {
       "id": "genital-jousting",
@@ -1145,8 +1193,8 @@
         "unity"
       ],
       "steamAppId": "469820",
-      "reviewCount": 11365,
-      "positivePercentage": 92.1
+      "reviewCount": 11366,
+      "positivePercentage": 92.2
     },
     {
       "id": "gods-will-be-watching",
@@ -1250,7 +1298,7 @@
       ],
       "engines": [],
       "steamAppId": "3391450",
-      "reviewCount": 728,
+      "reviewCount": 727,
       "positivePercentage": 86.5
     },
     {
@@ -1283,7 +1331,7 @@
         "unity"
       ],
       "steamAppId": "683320",
-      "reviewCount": 97475,
+      "reviewCount": 97493,
       "positivePercentage": 96
     },
     {
@@ -1309,7 +1357,7 @@
       ],
       "engines": [],
       "steamAppId": "1580180",
-      "reviewCount": 1089,
+      "reviewCount": 1090,
       "positivePercentage": 85.3
     },
     {
@@ -1336,7 +1384,7 @@
         "unity"
       ],
       "steamAppId": "905340",
-      "reviewCount": 2613,
+      "reviewCount": 2614,
       "positivePercentage": 91.3
     },
     {
@@ -1447,7 +1495,7 @@
         "gamemaker"
       ],
       "steamAppId": "219150",
-      "reviewCount": 130853,
+      "reviewCount": 130885,
       "positivePercentage": 96.8
     },
     {
@@ -1475,8 +1523,31 @@
       ],
       "engines": [],
       "steamAppId": "274170",
-      "reviewCount": 81951,
+      "reviewCount": 81965,
       "positivePercentage": 94.1
+    },
+    {
+      "id": "huedini",
+      "title": "Huedini",
+      "type": "game",
+      "releaseDate": "2027",
+      "developers": [
+        "juicegoose"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-roguelike"
+      ],
+      "engines": [],
+      "steamAppId": "2746120",
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "human-fall-flat-2",
@@ -1591,7 +1662,7 @@
         "unity"
       ],
       "steamAppId": "1092790",
-      "reviewCount": 151515,
+      "reviewCount": 151618,
       "positivePercentage": 96.8
     },
     {
@@ -1646,7 +1717,7 @@
         "gamemaker"
       ],
       "steamAppId": "460950",
-      "reviewCount": 76820,
+      "reviewCount": 76832,
       "positivePercentage": 97.9
     },
     {
@@ -1675,7 +1746,7 @@
       ],
       "engines": [],
       "steamAppId": "3373660",
-      "reviewCount": 16022,
+      "reviewCount": 16038,
       "positivePercentage": 98.2
     },
     {
@@ -1709,7 +1780,7 @@
         "gamemaker"
       ],
       "steamAppId": "1282730",
-      "reviewCount": 36734,
+      "reviewCount": 36736,
       "positivePercentage": 92.7
     },
     {
@@ -1771,7 +1842,7 @@
       ],
       "engines": [],
       "steamAppId": "260190",
-      "reviewCount": 2565,
+      "reviewCount": 2566,
       "positivePercentage": 89.1
     },
     {
@@ -1828,7 +1899,7 @@
       ],
       "engines": [],
       "steamAppId": "820630",
-      "reviewCount": 932,
+      "reviewCount": 933,
       "positivePercentage": 83.9
     },
     {
@@ -1981,7 +2052,7 @@
         "unity"
       ],
       "steamAppId": "557340",
-      "reviewCount": 28640,
+      "reviewCount": 28639,
       "positivePercentage": 95.4
     },
     {
@@ -2024,7 +2095,7 @@
       ],
       "engines": [],
       "steamAppId": "3247750",
-      "reviewCount": 6477,
+      "reviewCount": 6483,
       "positivePercentage": 89.4
     },
     {
@@ -2056,7 +2127,7 @@
         "unity"
       ],
       "steamAppId": "2420660",
-      "reviewCount": 11252,
+      "reviewCount": 11256,
       "positivePercentage": 93.5
     },
     {
@@ -2104,6 +2175,32 @@
         "unity"
       ],
       "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
+    },
+    {
+      "id": "north-shore",
+      "title": "North Shore",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "ravine-studios"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "3810210",
       "reviewCount": null,
       "positivePercentage": null
     },
@@ -2161,7 +2258,7 @@
         "unity"
       ],
       "steamAppId": "906100",
-      "reviewCount": 5355,
+      "reviewCount": 5356,
       "positivePercentage": 78.1
     },
     {
@@ -2363,7 +2460,7 @@
       ],
       "engines": [],
       "steamAppId": "2076580",
-      "reviewCount": 1324,
+      "reviewCount": 1325,
       "positivePercentage": 85.9
     },
     {
@@ -2423,7 +2520,7 @@
         "unity"
       ],
       "steamAppId": "572890",
-      "reviewCount": 12109,
+      "reviewCount": 12117,
       "positivePercentage": 95.9
     },
     {
@@ -2500,7 +2597,7 @@
       ],
       "engines": [],
       "steamAppId": "2132890",
-      "reviewCount": 916,
+      "reviewCount": 919,
       "positivePercentage": 75.1
     },
     {
@@ -2524,7 +2621,7 @@
       ],
       "engines": [],
       "steamAppId": "3419520",
-      "reviewCount": 15653,
+      "reviewCount": 15661,
       "positivePercentage": 82.6
     },
     {
@@ -2777,7 +2874,7 @@
       ],
       "engines": [],
       "steamAppId": "2060130",
-      "reviewCount": 9174,
+      "reviewCount": 9175,
       "positivePercentage": 91
     },
     {
@@ -2806,7 +2903,7 @@
         "unreal-engine"
       ],
       "steamAppId": "464060",
-      "reviewCount": 12669,
+      "reviewCount": 12671,
       "positivePercentage": 88.8
     },
     {
@@ -2929,7 +3026,7 @@
       ],
       "engines": [],
       "steamAppId": "257420",
-      "reviewCount": 18054,
+      "reviewCount": 18056,
       "positivePercentage": 83.3
     },
     {
@@ -2953,7 +3050,7 @@
       ],
       "engines": [],
       "steamAppId": "41050",
-      "reviewCount": 3577,
+      "reviewCount": 3578,
       "positivePercentage": 95.6
     },
     {
@@ -2977,8 +3074,8 @@
       ],
       "engines": [],
       "steamAppId": "227780",
-      "reviewCount": 3899,
-      "positivePercentage": 89.8
+      "reviewCount": 3900,
+      "positivePercentage": 89.7
     },
     {
       "id": "serious-sam-double-d-xxl",
@@ -3030,7 +3127,7 @@
       ],
       "engines": [],
       "steamAppId": "564310",
-      "reviewCount": 5828,
+      "reviewCount": 5830,
       "positivePercentage": 92.8
     },
     {
@@ -3078,7 +3175,7 @@
       ],
       "engines": [],
       "steamAppId": "41000",
-      "reviewCount": 9192,
+      "reviewCount": 9195,
       "positivePercentage": 93
     },
     {
@@ -3148,7 +3245,7 @@
       ],
       "engines": [],
       "steamAppId": "204340",
-      "reviewCount": 14550,
+      "reviewCount": 14552,
       "positivePercentage": 89.9
     },
     {
@@ -3202,8 +3299,8 @@
       ],
       "engines": [],
       "steamAppId": "2067210",
-      "reviewCount": 923,
-      "positivePercentage": 53.3
+      "reviewCount": 926,
+      "positivePercentage": 53.1
     },
     {
       "id": "serious-sam-siberian-mayhem",
@@ -3228,7 +3325,7 @@
       ],
       "engines": [],
       "steamAppId": "1792250",
-      "reviewCount": 5410,
+      "reviewCount": 5411,
       "positivePercentage": 92.1
     },
     {
@@ -3378,7 +3475,7 @@
       ],
       "engines": [],
       "steamAppId": "465240",
-      "reviewCount": 1447,
+      "reviewCount": 1448,
       "positivePercentage": 84.7
     },
     {
@@ -3456,7 +3553,7 @@
       ],
       "engines": [],
       "steamAppId": "324800",
-      "reviewCount": 28336,
+      "reviewCount": 28339,
       "positivePercentage": 87
     },
     {
@@ -3485,7 +3582,7 @@
         "unreal-engine"
       ],
       "steamAppId": "1036890",
-      "reviewCount": 5763,
+      "reviewCount": 5764,
       "positivePercentage": 68.9
     },
     {
@@ -3511,7 +3608,7 @@
       ],
       "engines": [],
       "steamAppId": "225160",
-      "reviewCount": 3676,
+      "reviewCount": 3677,
       "positivePercentage": 89.4
     },
     {
@@ -3559,8 +3656,8 @@
       ],
       "engines": [],
       "steamAppId": "3271280",
-      "reviewCount": 2851,
-      "positivePercentage": 94.1
+      "reviewCount": 2873,
+      "positivePercentage": 93.9
     },
     {
       "id": "sigils-of-elohim",
@@ -3614,7 +3711,7 @@
       ],
       "engines": [],
       "steamAppId": "1263240",
-      "reviewCount": 3593,
+      "reviewCount": 3598,
       "positivePercentage": 96.7
     },
     {
@@ -3641,7 +3738,7 @@
         "unity"
       ],
       "steamAppId": "1144770",
-      "reviewCount": 5622,
+      "reviewCount": 5623,
       "positivePercentage": 91.1
     },
     {
@@ -3689,7 +3786,7 @@
       ],
       "engines": [],
       "steamAppId": "2494930",
-      "reviewCount": 461,
+      "reviewCount": 462,
       "positivePercentage": 97
     },
     {
@@ -3744,8 +3841,8 @@
       ],
       "engines": [],
       "steamAppId": "1454370",
-      "reviewCount": 960,
-      "positivePercentage": 56.6
+      "reviewCount": 964,
+      "positivePercentage": 56.3
     },
     {
       "id": "stick-it-to-the-stickman",
@@ -3769,7 +3866,7 @@
       ],
       "engines": [],
       "steamAppId": "2085540",
-      "reviewCount": 10290,
+      "reviewCount": 10296,
       "positivePercentage": 95.1
     },
     {
@@ -3853,8 +3950,8 @@
       ],
       "engines": [],
       "steamAppId": "272230",
-      "reviewCount": 3405,
-      "positivePercentage": 68.8
+      "reviewCount": 3406,
+      "positivePercentage": 68.7
     },
     {
       "id": "sumerian-six",
@@ -3962,7 +4059,7 @@
         "unity"
       ],
       "steamAppId": "1593030",
-      "reviewCount": 9114,
+      "reviewCount": 9115,
       "positivePercentage": 87.2
     },
     {
@@ -3986,7 +4083,7 @@
       ],
       "engines": [],
       "steamAppId": "1340480",
-      "reviewCount": 6584,
+      "reviewCount": 6585,
       "positivePercentage": 93.1
     },
     {
@@ -4064,7 +4161,7 @@
         "unity"
       ],
       "steamAppId": "312990",
-      "reviewCount": 18256,
+      "reviewCount": 18257,
       "positivePercentage": 97.2
     },
     {
@@ -4091,7 +4188,7 @@
         "unity"
       ],
       "steamAppId": "764790",
-      "reviewCount": 13466,
+      "reviewCount": 13469,
       "positivePercentage": 92.6
     },
     {
@@ -4144,7 +4241,7 @@
       ],
       "engines": [],
       "steamAppId": "1627570",
-      "reviewCount": 4370,
+      "reviewCount": 4373,
       "positivePercentage": 84.9
     },
     {
@@ -4240,7 +4337,7 @@
       ],
       "engines": [],
       "steamAppId": "257510",
-      "reviewCount": 33322,
+      "reviewCount": 33323,
       "positivePercentage": 95.3
     },
     {
@@ -4268,7 +4365,7 @@
         "unreal-engine"
       ],
       "steamAppId": "835960",
-      "reviewCount": 13998,
+      "reviewCount": 14002,
       "positivePercentage": 94.5
     },
     {
@@ -4307,7 +4404,8 @@
       ],
       "platforms": [
         "playstation-5",
-        "windows"
+        "windows",
+        "xbox-series"
       ],
       "genres": [
         "action",
@@ -4341,7 +4439,7 @@
       ],
       "engines": [],
       "steamAppId": "2806640",
-      "reviewCount": 1337,
+      "reviewCount": 1338,
       "positivePercentage": 90.3
     },
     {
@@ -4420,7 +4518,7 @@
       ],
       "engines": [],
       "steamAppId": "297130",
-      "reviewCount": 14019,
+      "reviewCount": 14022,
       "positivePercentage": 78.6
     },
     {
@@ -4498,7 +4596,7 @@
       ],
       "engines": [],
       "steamAppId": "1370050",
-      "reviewCount": 3164,
+      "reviewCount": 3165,
       "positivePercentage": 71.2
     },
     {
@@ -4552,7 +4650,7 @@
       ],
       "engines": [],
       "steamAppId": "3743260",
-      "reviewCount": 617,
+      "reviewCount": 620,
       "positivePercentage": 98.2
     },
     {
@@ -4579,7 +4677,7 @@
         "unreal-engine"
       ],
       "steamAppId": "255520",
-      "reviewCount": 4691,
+      "reviewCount": 4690,
       "positivePercentage": 80.5
     },
     {
@@ -4602,7 +4700,7 @@
       ],
       "engines": [],
       "steamAppId": "4523120",
-      "reviewCount": 380,
+      "reviewCount": 381,
       "positivePercentage": 95.5
     },
     {
@@ -4688,7 +4786,7 @@
         "unity"
       ],
       "steamAppId": "1150530",
-      "reviewCount": 4113,
+      "reviewCount": 4114,
       "positivePercentage": 80
     }
   ]

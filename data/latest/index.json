@@ -175,6 +175,11 @@
     "name": "APE OUT"
   },
   {
+    "id": "apomo-district",
+    "type": "game",
+    "name": "Apomo District"
+  },
+  {
     "id": "arcade-pool",
     "type": "game",
     "name": "Arcade Pool"
@@ -258,6 +263,11 @@
     "id": "ball-x-pit",
     "type": "game",
     "name": "BALL x PIT"
+  },
+  {
+    "id": "basalt-the-cursed-vein",
+    "type": "game",
+    "name": "Basalt: The Cursed Vein"
   },
   {
     "id": "bastion",
@@ -357,7 +367,7 @@
   {
     "id": "botsu",
     "type": "game",
-    "name": "BOTSU"
+    "name": "ROBOBASH"
   },
   {
     "id": "bounty-star",
@@ -1120,6 +1130,11 @@
     "name": "Hotline Miami 2: Wrong Number"
   },
   {
+    "id": "huedini",
+    "type": "game",
+    "name": "Huedini"
+  },
+  {
     "id": "human-fall-flat-2",
     "type": "game",
     "name": "Human Fall Flat 2"
@@ -1583,6 +1598,11 @@
     "id": "noct",
     "type": "game",
     "name": "Noct"
+  },
+  {
+    "id": "north-shore",
+    "type": "game",
+    "name": "North Shore"
   },
   {
     "id": "not-a-hero",
@@ -3035,6 +3055,11 @@
     "name": "Annapurna Interactive"
   },
   {
+    "id": "apomo",
+    "type": "company",
+    "name": "Apomo"
+  },
+  {
     "id": "arnaud-de-bock",
     "type": "company",
     "name": "Arnaud De Bock"
@@ -3207,7 +3232,7 @@
   {
     "id": "bulkhead",
     "type": "company",
-    "name": "Bulkhead (company)"
+    "name": "Bulkhead"
   },
   {
     "id": "bulkypix",
@@ -3630,6 +3655,11 @@
     "name": "Gamersky Games"
   },
   {
+    "id": "games-people-play",
+    "type": "company",
+    "name": "Games People Play"
+  },
+  {
     "id": "gearbox-publishing",
     "type": "company",
     "name": "Gearbox Publishing"
@@ -3813,6 +3843,11 @@
     "id": "jordan-mochi",
     "type": "company",
     "name": "Jordan Mochi"
+  },
+  {
+    "id": "juicegoose",
+    "type": "company",
+    "name": "JuiceGoose"
   },
   {
     "id": "jukio",
@@ -4245,6 +4280,11 @@
     "name": "Ravenage Games"
   },
   {
+    "id": "ravine-studios",
+    "type": "company",
+    "name": "Ravine Studios"
+  },
+  {
     "id": "red-candle-games",
     "type": "company",
     "name": "Red Candle Games"
@@ -4315,6 +4355,11 @@
     "name": "Ronimo Games"
   },
   {
+    "id": "rubarb",
+    "type": "company",
+    "name": "Rubarb"
+  },
+  {
     "id": "runestorm",
     "type": "company",
     "name": "RuneStorm"
@@ -4328,6 +4373,11 @@
     "id": "sad-socket",
     "type": "company",
     "name": "Sad Socket"
+  },
+  {
+    "id": "saltitude",
+    "type": "company",
+    "name": "Saltitude"
   },
   {
     "id": "sam-barlow",
