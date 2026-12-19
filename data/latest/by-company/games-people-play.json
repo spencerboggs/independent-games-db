@@ -1,0 +1,31 @@
+{
+  "id": "games-people-play",
+  "name": "Games People Play",
+  "developed": [
+    {
+      "id": "basalt-the-cursed-vein",
+      "title": "Basalt: The Cursed Vein",
+      "type": "game",
+      "releaseDate": "2027",
+      "developers": [
+        "games-people-play",
+        "rubarb"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "genres": [
+        "match-three-video-game",
+        "strategy"
+      ],
+      "engines": [],
+      "steamAppId": "3930130",
+      "reviewCount": null,
+      "positivePercentage": null
+    }
+  ],
+  "published": []
+}

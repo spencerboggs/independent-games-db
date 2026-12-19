@@ -2,9 +2,12 @@
   "id": "king",
   "name": "King",
   "aliases": [
+    "King Digital Entertainment",
     "King Digital Entertainment plc",
     "King.com",
-    "King.com Ltd."
+    "King.com Limited",
+    "King.com Ltd.",
+    "Midasplayer.com"
   ],
   "roles": [
     "developer"
@@ -16,7 +19,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q2680856",
-        "retrievedAt": "2026-12-18"
+        "retrievedAt": "2026-12-19"
       }
     },
     "custom": null
@@ -28,8 +31,8 @@
   },
   "location": {
     "headquarters": "London",
-    "country": "MT",
-    "countryName": "Malta"
+    "country": "SE",
+    "countryName": "Sweden"
   },
   "founded": 2002,
   "foundedDate": "2002-09",
@@ -73,8 +76,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q2680856",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     }
   ],
-  "lastUpdated": "2026-12-18T15:43:33.782Z"
+  "lastUpdated": "2026-12-19T14:57:31.079Z"
 }

@@ -1,0 +1,33 @@
+{
+  "id": "ravine-studios",
+  "name": "Ravine Studios",
+  "developed": [
+    {
+      "id": "north-shore",
+      "title": "North Shore",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "ravine-studios"
+      ],
+      "publishers": [
+        "devolver-digital"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "genres": [
+        "action",
+        "action-adventure",
+        "adventure"
+      ],
+      "engines": [],
+      "steamAppId": "3810210",
+      "reviewCount": null,
+      "positivePercentage": null
+    }
+  ],
+  "published": []
+}

@@ -14,7 +14,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q110645087",
-        "retrievedAt": "2026-12-18"
+        "retrievedAt": "2026-12-19"
       }
     },
     "custom": null
@@ -25,7 +25,7 @@
   },
   "location": {
     "headquarters": null,
-    "country": "NL",
+    "country": null,
     "countryName": "Netherlands"
   },
   "founded": 2014,
@@ -56,9 +56,9 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 1551,
-    "averagePositivePercentage": 74.7,
-    "weightedPositivePercentage": 74.7,
+    "totalSteamReviews": 1550,
+    "averagePositivePercentage": 74.8,
+    "weightedPositivePercentage": 74.8,
     "mostReviewedGame": "ak-xolotl-together",
     "mostRecentRelease": "ak-xolotl-together",
     "firstRelease": "ak-xolotl-together",
@@ -70,8 +70,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q110645087",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     }
   ],
-  "lastUpdated": "2026-12-18T15:43:33.782Z"
+  "lastUpdated": "2026-12-19T14:57:31.079Z"
 }

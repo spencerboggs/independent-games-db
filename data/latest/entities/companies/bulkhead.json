@@ -1,8 +1,9 @@
 {
   "id": "bulkhead",
-  "name": "Bulkhead (company)",
+  "name": "Bulkhead",
   "aliases": [
     "BULKHEAD",
+    "Bulkhead (company)",
     "Bulkhead Interactive"
   ],
   "roles": [
@@ -15,7 +16,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q141493974",
-        "retrievedAt": "2026-12-18"
+        "retrievedAt": "2026-12-19"
       }
     },
     "custom": null
@@ -56,7 +57,7 @@
     "gameCount": 1,
     "developedCount": 1,
     "publishedCount": 0,
-    "totalSteamReviews": 224965,
+    "totalSteamReviews": 225160,
     "averagePositivePercentage": 70.1,
     "weightedPositivePercentage": 70.1,
     "mostReviewedGame": "wardogs",
@@ -70,8 +71,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q141493974",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     }
   ],
-  "lastUpdated": "2026-12-18T15:43:33.782Z"
+  "lastUpdated": "2026-12-19T14:57:31.079Z"
 }
