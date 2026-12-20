@@ -1,63 +1,24 @@
-# Database update: 2026-12-19
+# Database update: 2026-12-20
 
 Dataset 0.1.0: 590 games, 379 companies, 93 technologies, 1,486 relationships.
 
-## New games (4)
-
-+ Apomo District (`apomo-district`), no date, by apomo
-+ Basalt: The Cursed Vein (`basalt-the-cursed-vein`), 2027, by games-people-play, rubarb
-+ Huedini (`huedini`), 2027, by juicegoose
-+ North Shore (`north-shore`), no date, by ravine-studios
-
-## New companies (6)
-
-+ Apomo (`apomo`), unclassified, not in curated set
-+ Games People Play (`games-people-play`), unclassified, not in curated set
-+ JuiceGoose (`juicegoose`), unclassified, not in curated set
-+ Ravine Studios (`ravine-studios`), unclassified, not in curated set
-+ Rubarb (`rubarb`), unclassified, not in curated set
-+ Saltitude (`saltitude`), unclassified, not in curated set
-
-## Changed (10)
-
-~ ROBOBASH (`botsu`)
-  - title: BOTSU → ROBOBASH
-~ Holstin (`holstin`)
-  - platforms: [nintendo-switch, playstation-5, windows, xbox-series] → [nintendo-switch, nintendo-switch-2, playstation-5, windows, xbox-series]
-~ Little Prince Tyger (`little-prince-tyger`)
-  - developers: [] → [saltitude]
-~ The Talos Principle 3 (`the-talos-principle-3`)
-  - platforms: [playstation-5, windows] → [playstation-5, windows, xbox-series]
-~ 2Awesome Studio (`2awesome-studio`)
-  - country: NL → none
-~ Bulkhead (`bulkhead`)
-  - name: Bulkhead (company) → Bulkhead
-~ Good Shepherd Entertainment (`good-shepherd-entertainment`)
-  - country: NL → none
-~ King (`king`)
-  - country: MT → SE
-~ Ronimo Games (`ronimo-games`)
-  - country: NL → none
-~ Vlambeer (`vlambeer`)
-  - country: NL → none
-
 ## Review counts (236)
 
-~ Hollow Knight: Silksong: 450,084 → 450,563 (+479)
-~ PEAK: 397,183 → 397,447 (+264)
-~ Hollow Knight: 574,265 → 574,516 (+251)
-~ R.E.P.O.: 448,557 → 448,771 (+214)
-~ WARDOGS: 224,965 → 225,160 (+195)
-~ Slay the Spire 2: 243,458 → 243,604 (+146)
-~ Baldur's Gate 3: 877,837 → 877,979 (+142)
-~ Big Walk: 66,385 → 66,492 (+107)
-~ Inscryption: 151,515 → 151,618 (+103)
-~ Valheim: 598,903 → 598,975 (+72)
-~ RV There Yet?: 93,744 → 93,810 (+66)
-~ Balatro: 203,022 → 203,087 (+65)
-~ Cuphead: 226,038 → 226,102 (+64)
-~ Silver Pines: 9,785 → 9,839 (+54)
-~ CONTROL Resonant: 28,260 → 28,313 (+53)
+~ Hollow Knight: Silksong: 450,563 → 451,053 (+490)
+~ Hollow Knight: 574,516 → 574,855 (+339)
+~ PEAK: 397,447 → 397,674 (+227)
+~ R.E.P.O.: 448,771 → 448,984 (+213)
+~ Baldur's Gate 3: 877,979 → 878,172 (+193)
+~ WARDOGS: 225,160 → 225,353 (+193)
+~ Big Walk: 66,492 → 66,669 (+177)
+~ Slay the Spire 2: 243,604 → 243,772 (+168)
+~ Inscryption: 151,618 → 151,718 (+100)
+~ Valheim: 598,975 → 599,070 (+95)
+~ Cuphead: 226,102 → 226,180 (+78)
+~ Silver Pines: 9,839 → 9,916 (+77)
+~ RV There Yet?: 93,810 → 93,880 (+70)
+~ Balatro: 203,087 → 203,153 (+66)
+~ CONTROL Resonant: 28,313 → 28,378 (+65)
 … and 221 more
 
 ## Manual review (65)
@@ -137,4 +98,4 @@ These listings use different company names. Pick the right company in `npm run r
 
 ## Review queue
 
-78 open candidate(s), 0 previously decided. Run `npm run review` to review locally.
+67 open candidate(s), 0 previously decided. Run `npm run review` to review locally.
