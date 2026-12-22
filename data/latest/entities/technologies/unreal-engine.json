@@ -59,27 +59,27 @@
   "statistics": {
     "gameCount": 31,
     "companyCount": 28,
-    "totalSteamReviews": 1296791,
+    "totalSteamReviews": 1297021,
     "mostReviewedGames": [
       {
         "id": "deep-rock-galactic",
         "title": "Deep Rock Galactic",
-        "value": 386528
+        "value": 386572
       },
       {
         "id": "satisfactory",
         "title": "Satisfactory",
-        "value": 287099
+        "value": 287156
       },
       {
         "id": "stray",
         "title": "Stray",
-        "value": 181922
+        "value": 181979
       },
       {
         "id": "hell-let-loose",
         "title": "Hell Let Loose",
-        "value": 150903
+        "value": 150911
       },
       {
         "id": "goat-simulator",
@@ -89,7 +89,7 @@
       {
         "id": "what-remains-of-edith-finch",
         "title": "What Remains of Edith Finch",
-        "value": 54260
+        "value": 54280
       },
       {
         "id": "a-story-about-my-uncle",
@@ -99,12 +99,12 @@
       {
         "id": "minecraft-dungeons",
         "title": "Minecraft Dungeons",
-        "value": 20840
+        "value": 20858
       },
       {
         "id": "absolver",
         "title": "Absolver",
-        "value": 14868
+        "value": 14873
       },
       {
         "id": "sanctum-2",
@@ -116,42 +116,42 @@
       {
         "id": "satisfactory",
         "title": "Satisfactory",
-        "value": 21674
+        "value": 19964
       },
       {
         "id": "deep-rock-galactic",
         "title": "Deep Rock Galactic",
-        "value": 10833
+        "value": 10600
       },
       {
         "id": "hell-let-loose",
         "title": "Hell Let Loose",
-        "value": 3689
+        "value": 2658
       },
       {
         "id": "stray",
         "title": "Stray",
-        "value": 892
+        "value": 797
       },
       {
         "id": "minecraft-dungeons",
         "title": "Minecraft Dungeons",
-        "value": 614
-      },
-      {
-        "id": "silent-hill-townfall",
-        "title": "SILENT HILL: Townfall",
-        "value": 287
+        "value": 695
       },
       {
         "id": "the-talos-principle-2",
         "title": "The Talos Principle 2",
-        "value": 286
+        "value": 267
+      },
+      {
+        "id": "silent-hill-townfall",
+        "title": "SILENT HILL: Townfall",
+        "value": 263
       },
       {
         "id": "goat-simulator",
         "title": "Goat Simulator",
-        "value": 135
+        "value": 133
       },
       {
         "id": "what-remains-of-edith-finch",
@@ -159,9 +159,9 @@
         "value": 84
       },
       {
-        "id": "absolver",
-        "title": "Absolver",
-        "value": 47
+        "id": "mortal-shell",
+        "title": "Mortal Shell",
+        "value": 30
       }
     ],
     "gamesByReleaseYear": {
