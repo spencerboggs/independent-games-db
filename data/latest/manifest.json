@@ -3,8 +3,8 @@
   "description": "Public dataset of independent and non-AAA games, the companies that make and publish them, and the technologies they use.",
   "datasetVersion": "0.1.0",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T16:32:51.360Z",
-  "contentHash": "918017f011edc656f4a189c60d5494d6be2c9d4c8f3d29855afa9b210db13017",
+  "generatedAt": "2026-12-24T16:26:13.096Z",
+  "contentHash": "7fb45af14a2af69092fdff64c9bc2031e192d16adcb7f6c15e54b764e4e466cd",
   "repository": "https://github.com/spencerboggs/independent-games-db",
   "license": {
     "code": "MIT",
@@ -91,8 +91,8 @@
     },
     {
       "path": "compact/games.json",
-      "bytes": 201994,
-      "sha256": "7202969053c5f251d562fe7196bd7ccda5d862d59fe683cd10d30dd354df145e",
+      "bytes": 202000,
+      "sha256": "8869ea8d1a5ab6d8f70a8ce9c02a39a00fbef9bf3bc89500df01b2cdabbf8005",
       "records": 590
     },
     {
@@ -115,32 +115,32 @@
     },
     {
       "path": "companies.json",
-      "bytes": 617316,
-      "sha256": "ed816427099961adafd82670c4d7cd18f220e1bf9a82a735553f4d799e9a0f13",
+      "bytes": 617322,
+      "sha256": "99634f1fe7ba59b191386841164bb74c6af0e55a53a05ea4a1b5923dd60a18bb",
       "records": 379
     },
     {
       "path": "developers.json",
-      "bytes": 548789,
-      "sha256": "49205c0db3d3396aac789ed18b273bfc5b9af5c736c3dfce0254162108a4f0b5",
+      "bytes": 548795,
+      "sha256": "4f5dce75f360f26e6e985ceb4c82a99bbe6c34d762c42cfcb07f38c3a1d207c8",
       "records": 340
     },
     {
       "path": "engines.json",
-      "bytes": 35794,
-      "sha256": "3b8146703d7bf40fb02096e8d9bfd57769a937bcf954bf1b9a340e63d4d5173f",
+      "bytes": 35787,
+      "sha256": "41348f053852a2cbf82abe821567f0f814a2d6ea7cc155898366f889a6e63a8d",
       "records": 29
     },
     {
       "path": "full/companies.json",
-      "bytes": 831137,
-      "sha256": "f373b5227a19c93455f8cc05a00c9ce40b2cafc4af7fedf4db31f52b30e442b7",
+      "bytes": 831143,
+      "sha256": "be005e564b149ac63ff91a72f3c6afc0d86d7b0e61695cb66a411fbbe1f760d0",
       "records": 379
     },
     {
       "path": "full/games.json",
-      "bytes": 4976273,
-      "sha256": "e7e1e2d32b89510765d8efff17a905975abcb0a798b1c8d790599ba110a78c19",
+      "bytes": 4976299,
+      "sha256": "a4a0c903b9ee0f9bb9584eacbe3269800acf48c70afbb199193d266c4355b007",
       "records": 590
     },
     {
@@ -152,31 +152,31 @@
     {
       "path": "full/relationships.json",
       "bytes": 569506,
-      "sha256": "4a10c7ca4f91f3629387159157dfeb0746ea5dca8231332078277f378aeb9b73",
+      "sha256": "54256e9d69df3f96b6293b541c38979adad1cd9260deed508aaf8bb747e1e1fb",
       "records": 1486
     },
     {
       "path": "full/statistics-history.json",
-      "bytes": 998043,
-      "sha256": "7c7a43e34825af94727a8211dfafd77bcc1aa79293b1dfa00bc1e08dfc264ad2",
+      "bytes": 1025844,
+      "sha256": "be67c2957dc7b5d85ed126b823d9e6e224e0425fb275e89a0af16b23c191a0f3",
       "records": null
     },
     {
       "path": "full/statistics.json",
-      "bytes": 270460,
-      "sha256": "97e7fbeec8ded8417e62805646c1efe1a6fc58b5109d30e45cac47adedb293ef",
+      "bytes": 270459,
+      "sha256": "2cb3596d2f6dd27b6fc5125e381cfa683bed49e9d0736142c2de66f6b6acdefa",
       "records": null
     },
     {
       "path": "full/technologies.json",
-      "bytes": 82655,
-      "sha256": "6122b5f72f3295500775c1cc9efb3070f843dee7115b482de4d41d67d43eba04",
+      "bytes": 82509,
+      "sha256": "2875fb141cc9782b728a9e70e5502d23bf74e2e35cf7d3e7c3caa3c7f00fdc6a",
       "records": 93
     },
     {
       "path": "games.json",
-      "bytes": 3606492,
-      "sha256": "3e1be638c514f2d2e348d332ee06bb29163e50aa34a8a0fc5044f079b1fe5e87",
+      "bytes": 3606518,
+      "sha256": "db376f047f79c7d31a29e9c0d0cf3aec49934429de786aaa757d4dea1c2c945b",
       "records": 590
     },
     {
@@ -194,13 +194,13 @@
     {
       "path": "publishers.json",
       "bytes": 145275,
-      "sha256": "d4854770a8f6bd2640ce7c6f363bd49e1a9418e9f0208556e66790cbc5b11b66",
+      "sha256": "1e1f0e2c7db0c7f42c72897bc25b013e26a3e43a6a93e5ca9b7a2194e17aff30",
       "records": 69
     },
     {
       "path": "relationships.json",
       "bytes": 569506,
-      "sha256": "4a10c7ca4f91f3629387159157dfeb0746ea5dca8231332078277f378aeb9b73",
+      "sha256": "54256e9d69df3f96b6293b541c38979adad1cd9260deed508aaf8bb747e1e1fb",
       "records": 1486
     },
     {
@@ -295,14 +295,14 @@
     },
     {
       "path": "statistics.json",
-      "bytes": 270460,
-      "sha256": "97e7fbeec8ded8417e62805646c1efe1a6fc58b5109d30e45cac47adedb293ef",
+      "bytes": 270459,
+      "sha256": "2cb3596d2f6dd27b6fc5125e381cfa683bed49e9d0736142c2de66f6b6acdefa",
       "records": null
     },
     {
       "path": "technologies.json",
-      "bytes": 82655,
-      "sha256": "6122b5f72f3295500775c1cc9efb3070f843dee7115b482de4d41d67d43eba04",
+      "bytes": 82509,
+      "sha256": "2875fb141cc9782b728a9e70e5502d23bf74e2e35cf7d3e7c3caa3c7f00fdc6a",
       "records": 93
     }
   ],
