@@ -17,7 +17,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q830947",
-        "retrievedAt": "2026-12-25"
+        "retrievedAt": "2026-12-26"
       }
     },
     "custom": null
@@ -70,6 +70,7 @@
       "death-rally-classic",
       "fbc-firebreak",
       "max-payne",
+      "max-payne-1-and-2-remake",
       "max-payne-2-the-fall-of-max-payne",
       "quantum-break"
     ],
@@ -83,10 +84,10 @@
     ]
   },
   "statistics": {
-    "gameCount": 20,
-    "developedCount": 20,
+    "gameCount": 21,
+    "developedCount": 21,
     "publishedCount": 6,
-    "totalSteamReviews": 237146,
+    "totalSteamReviews": 237291,
     "averagePositivePercentage": 83.8,
     "weightedPositivePercentage": 87.7,
     "mostReviewedGame": "control-ultimate-edition",
@@ -104,11 +105,11 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q830947",
-      "retrievedAt": "2026-12-25"
+      "retrievedAt": "2026-12-26"
     },
     {
       "type": "manual"
     }
   ],
-  "lastUpdated": "2026-12-25T16:30:53.465Z"
+  "lastUpdated": "2026-12-26T15:39:56.964Z"
 }

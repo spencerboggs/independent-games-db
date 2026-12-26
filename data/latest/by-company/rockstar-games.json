@@ -31,8 +31,32 @@
       ],
       "engines": [],
       "steamAppId": "12140",
-      "reviewCount": 16140,
+      "reviewCount": 16144,
       "positivePercentage": 88.7
+    },
+    {
+      "id": "max-payne-1-and-2-remake",
+      "title": "Max Payne 1&2 Remake",
+      "type": "game",
+      "releaseDate": null,
+      "developers": [
+        "remedy-entertainment"
+      ],
+      "publishers": [
+        "rockstar-games"
+      ],
+      "platforms": [
+        "playstation-5",
+        "windows",
+        "xbox-series"
+      ],
+      "genres": [
+        "third-person-shooter"
+      ],
+      "engines": [],
+      "steamAppId": null,
+      "reviewCount": null,
+      "positivePercentage": null
     },
     {
       "id": "max-payne-2-the-fall-of-max-payne",
@@ -57,7 +81,7 @@
       ],
       "engines": [],
       "steamAppId": "12150",
-      "reviewCount": 15313,
+      "reviewCount": 15319,
       "positivePercentage": 94.3
     }
   ]

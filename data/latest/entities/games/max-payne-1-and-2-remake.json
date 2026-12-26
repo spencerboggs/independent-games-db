@@ -1,0 +1,73 @@
+{
+  "id": "max-payne-1-and-2-remake",
+  "title": "Max Payne 1&2 Remake",
+  "alternateTitles": [],
+  "type": "game",
+  "releaseDate": null,
+  "releaseDatePrecision": null,
+  "releaseStatus": "unknown",
+  "developers": [
+    "remedy-entertainment"
+  ],
+  "publishers": [
+    "rockstar-games"
+  ],
+  "descriptions": {
+    "source": null,
+    "custom": null
+  },
+  "genres": [
+    "third-person-shooter"
+  ],
+  "tags": [],
+  "features": [],
+  "platforms": [
+    "playstation-5",
+    "windows",
+    "xbox-series"
+  ],
+  "supportedLanguages": [],
+  "externalIds": {
+    "wikidata": "Q142864740",
+    "igdb": "max-payne-1-and-2-remake--1"
+  },
+  "links": {
+    "official": "https://www.remedygames.com/games/max-payne-1-2-remake",
+    "wikidata": "https://www.wikidata.org/wiki/Q142864740"
+  },
+  "media": {
+    "header": null,
+    "capsule": null,
+    "background": null,
+    "screenshots": []
+  },
+  "technology": {
+    "engines": [],
+    "middleware": [],
+    "languages": [],
+    "tools": []
+  },
+  "franchise": null,
+  "series": {
+    "id": "max-payne",
+    "name": "Max Payne"
+  },
+  "relations": {
+    "parentGame": null,
+    "dlc": [],
+    "remasterOf": null,
+    "portOf": null
+  },
+  "statistics": {
+    "steam": null,
+    "reviewVelocity": null
+  },
+  "sources": [
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q142864740",
+      "retrievedAt": "2026-12-26"
+    }
+  ],
+  "lastUpdated": "2026-12-26T15:39:56.964Z"
+}
