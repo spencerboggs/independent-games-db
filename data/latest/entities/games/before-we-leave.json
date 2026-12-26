@@ -19,7 +19,7 @@
       "source": {
         "type": "steam",
         "url": "https://store.steampowered.com/app/1073910/",
-        "retrievedAt": "2026-12-25"
+        "retrievedAt": "2026-12-26"
       }
     },
     "custom": null
@@ -71,21 +71,21 @@
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/header.jpg",
       "type": "header",
       "source": "steam",
-      "retrievedAt": "2026-12-25",
+      "retrievedAt": "2026-12-26",
       "rights": "reference-only"
     },
     "capsule": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/capsule_231x87.jpg",
       "type": "capsule",
       "source": "steam",
-      "retrievedAt": "2026-12-25",
+      "retrievedAt": "2026-12-26",
       "rights": "reference-only"
     },
     "background": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/page_bg_raw.jpg",
       "type": "background",
       "source": "steam",
-      "retrievedAt": "2026-12-25",
+      "retrievedAt": "2026-12-26",
       "rights": "reference-only"
     },
     "screenshots": [
@@ -93,49 +93,49 @@
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_6de57193d5f037e8e1f11ef3566d1806a6af2122.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-25",
+        "retrievedAt": "2026-12-26",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_48cf3bc5d9bc9788d061948857b740334a773653.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-25",
+        "retrievedAt": "2026-12-26",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_1cbc6e860d05e57e7c4883e81a8fefa0d808870d.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-25",
+        "retrievedAt": "2026-12-26",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_0df81f4ec14860beb2eff4106767895799e9fc05.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-25",
+        "retrievedAt": "2026-12-26",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_5112aa86cdd498c254dac4db640809d780d75723.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-25",
+        "retrievedAt": "2026-12-26",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_3ced35335ea7f55b5b575fe2adbed7e71baf2511.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-25",
+        "retrievedAt": "2026-12-26",
         "rights": "reference-only"
       },
       {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1073910/ss_0496a647cd4b1ae7bd4353e0cd53cc00049f2f32.1920x1080.jpg",
         "type": "screenshot",
         "source": "steam",
-        "retrievedAt": "2026-12-25",
+        "retrievedAt": "2026-12-26",
         "rights": "reference-only"
       }
     ]
@@ -148,7 +148,7 @@
         "source": {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q109929323",
-          "retrievedAt": "2026-12-25"
+          "retrievedAt": "2026-12-26"
         }
       }
     ],
@@ -166,39 +166,39 @@
   },
   "statistics": {
     "steam": {
-      "reviewCount": 1741,
-      "positiveCount": 1359,
+      "reviewCount": 1740,
+      "positiveCount": 1358,
       "negativeCount": 382,
-      "positivePercentage": 78.1,
-      "negativePercentage": 21.9,
+      "positivePercentage": 78,
+      "negativePercentage": 22,
       "reviewScoreDescription": "Mostly Positive",
-      "currentPlayers": 8,
-      "retrievedAt": "2026-12-25"
+      "currentPlayers": 10,
+      "retrievedAt": "2026-12-26"
     },
     "reviewVelocity": {
       "method": "history",
-      "reviewsPerDay": 0.13,
-      "reviewsPerMonth": 3.9,
-      "windowDays": 55,
+      "reviewsPerDay": 0.11,
+      "reviewsPerMonth": 3.3,
+      "windowDays": 56,
       "recentReviewGrowth": {
-        "reviews": 7,
-        "percent": 0.4,
-        "windowDays": 55
+        "reviews": 6,
+        "percent": 0.35,
+        "windowDays": 56
       },
-      "observations": 39
+      "observations": 40
     }
   },
   "sources": [
     {
       "type": "steam",
       "url": "https://store.steampowered.com/app/1073910/",
-      "retrievedAt": "2026-12-25"
+      "retrievedAt": "2026-12-26"
     },
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q109929323",
-      "retrievedAt": "2026-12-25"
+      "retrievedAt": "2026-12-26"
     }
   ],
-  "lastUpdated": "2026-12-25T16:30:53.465Z"
+  "lastUpdated": "2026-12-26T15:39:56.964Z"
 }

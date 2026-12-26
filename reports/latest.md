@@ -1,25 +1,34 @@
-# Database update: 2026-12-25
+# Database update: 2026-12-26
 
-Dataset 0.1.0: 590 games, 379 companies, 93 technologies, 1,486 relationships.
+Dataset 0.1.0: 591 games, 379 companies, 93 technologies, 1,488 relationships.
 
-## Review counts (231)
+## New games (1)
 
-~ Hollow Knight: Silksong: 452,704 → 453,077 (+373)
-~ Hollow Knight: 576,073 → 576,374 (+301)
-~ WARDOGS: 226,289 → 226,488 (+199)
-~ Slay the Spire 2: 244,476 → 244,652 (+176)
-~ Baldur's Gate 3: 878,783 → 878,932 (+149)
-~ R.E.P.O.: 449,607 → 449,739 (+132)
-~ PEAK: 398,334 → 398,429 (+95)
-~ Silver Pines: 10,182 → 10,258 (+76)
-~ Cuphead: 226,493 → 226,565 (+72)
-~ Big Walk: 67,159 → 67,222 (+63)
-~ Balatro: 203,397 → 203,459 (+62)
-~ Valheim: 599,380 → 599,440 (+60)
-~ Outer Wilds: 112,262 → 112,319 (+57)
-~ Inscryption: 152,021 → 152,075 (+54)
-~ Stray: 182,085 → 182,136 (+51)
-… and 216 more
++ Max Payne 1&2 Remake (`max-payne-1-and-2-remake`), no date, by remedy-entertainment
+
+## Changed (1)
+
+~ Stormind Games (`stormind-games`)
+  - founded: none → 2016
+
+## Review counts (234)
+
+~ Hollow Knight: Silksong: 453,077 → 453,494 (+417)
+~ Hollow Knight: 576,374 → 576,716 (+342)
+~ WARDOGS: 226,488 → 226,792 (+304)
+~ Slay the Spire 2: 244,652 → 244,856 (+204)
+~ R.E.P.O.: 449,739 → 449,937 (+198)
+~ Baldur's Gate 3: 878,932 → 879,092 (+160)
+~ PEAK: 398,429 → 398,584 (+155)
+~ Big Walk: 67,222 → 67,311 (+89)
+~ Valheim: 599,440 → 599,529 (+89)
+~ Inscryption: 152,075 → 152,141 (+66)
+~ Hades: 312,611 → 312,675 (+64)
+~ Risk of Rain 2: 358,874 → 358,936 (+62)
+~ Silver Pines: 10,258 → 10,320 (+62)
+~ Cuphead: 226,565 → 226,626 (+61)
+~ Satisfactory: 287,346 → 287,407 (+61)
+… and 219 more
 
 ## Manual review (65)
 
@@ -85,9 +94,9 @@ These listings use different company names. Pick the right company in `npm run r
 ! the-knight-witch developers: steam says [Super Mega Team]; wikidata says [Super Awesome Hyper Dimensional Mega Team]
 ! the-westport-independent publishers: steam says [Double Zero One Zero]; wikidata says [Coffee Stain Studios]
 ! valheim publishers: steam says [Coffee Stain Publishing]; wikidata says [Coffee Stain Studios]
-! worms-blast publishers: steam says [Team17 Digital Ltd]; wikidata says [Ubisoft]
+! worms-blast publishers: steam says [Team17]; wikidata says [Ubisoft]
 ! worms-galactic-tactics developers: steam says [Absolutely Games]; wikidata says [Team17]
-! worms publishers: steam says [Team17 Digital Ltd]; wikidata says [Ocean Software]
+! worms publishers: steam says [Team17]; wikidata says [Ocean Software]
 ! yooka-laylee-and-the-impossible-lair publishers: steam says [Playtonic Friends]; wikidata says [Team17]
 ! yooka-laylee publishers: steam says [Playtonic Friends]; wikidata says [Team17]
 
@@ -98,4 +107,4 @@ These listings use different company names. Pick the right company in `npm run r
 
 ## Review queue
 
-67 open candidate(s), 0 previously decided. Run `npm run review` to review locally.
+68 open candidate(s), 0 previously decided. Run `npm run review` to review locally.

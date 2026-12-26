@@ -12,7 +12,7 @@
       "source": {
         "type": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q94912",
-        "retrievedAt": "2026-12-25"
+        "retrievedAt": "2026-12-26"
       }
     },
     "custom": null
@@ -50,14 +50,15 @@
     "developed": [],
     "published": [
       "max-payne",
+      "max-payne-1-and-2-remake",
       "max-payne-2-the-fall-of-max-payne"
     ]
   },
   "statistics": {
-    "gameCount": 2,
+    "gameCount": 3,
     "developedCount": 0,
-    "publishedCount": 2,
-    "totalSteamReviews": 31453,
+    "publishedCount": 3,
+    "totalSteamReviews": 31463,
     "averagePositivePercentage": 91.5,
     "weightedPositivePercentage": 91.4,
     "mostReviewedGame": "max-payne",
@@ -71,8 +72,8 @@
     {
       "type": "wikidata",
       "url": "https://www.wikidata.org/wiki/Q94912",
-      "retrievedAt": "2026-12-25"
+      "retrievedAt": "2026-12-26"
     }
   ],
-  "lastUpdated": "2026-12-25T16:30:53.465Z"
+  "lastUpdated": "2026-12-26T15:39:56.964Z"
 }
