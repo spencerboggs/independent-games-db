@@ -1,34 +1,25 @@
-# Database update: 2026-12-26
+# Database update: 2026-12-27
 
 Dataset 0.1.0: 591 games, 379 companies, 93 technologies, 1,488 relationships.
 
-## New games (1)
+## Review counts (240)
 
-+ Max Payne 1&2 Remake (`max-payne-1-and-2-remake`), no date, by remedy-entertainment
-
-## Changed (1)
-
-~ Stormind Games (`stormind-games`)
-  - founded: none → 2016
-
-## Review counts (234)
-
-~ Hollow Knight: Silksong: 453,077 → 453,494 (+417)
-~ Hollow Knight: 576,374 → 576,716 (+342)
-~ WARDOGS: 226,488 → 226,792 (+304)
-~ Slay the Spire 2: 244,652 → 244,856 (+204)
-~ R.E.P.O.: 449,739 → 449,937 (+198)
-~ Baldur's Gate 3: 878,932 → 879,092 (+160)
-~ PEAK: 398,429 → 398,584 (+155)
-~ Big Walk: 67,222 → 67,311 (+89)
-~ Valheim: 599,440 → 599,529 (+89)
-~ Inscryption: 152,075 → 152,141 (+66)
-~ Hades: 312,611 → 312,675 (+64)
-~ Risk of Rain 2: 358,874 → 358,936 (+62)
-~ Silver Pines: 10,258 → 10,320 (+62)
-~ Cuphead: 226,565 → 226,626 (+61)
-~ Satisfactory: 287,346 → 287,407 (+61)
-… and 219 more
+~ WARDOGS: 226,792 → 227,236 (+444)
+~ Hollow Knight: Silksong: 453,494 → 453,935 (+441)
+~ Hollow Knight: 576,716 → 577,071 (+355)
+~ PEAK: 398,584 → 398,831 (+247)
+~ R.E.P.O.: 449,937 → 450,159 (+222)
+~ Baldur's Gate 3: 879,092 → 879,286 (+194)
+~ Slay the Spire 2: 244,856 → 245,025 (+169)
+~ Big Walk: 67,311 → 67,466 (+155)
+~ Cuphead: 226,626 → 226,715 (+89)
+~ Valheim: 599,529 → 599,613 (+84)
+~ Risk of Rain 2: 358,936 → 359,012 (+76)
+~ Silver Pines: 10,320 → 10,392 (+72)
+~ Inscryption: 152,141 → 152,212 (+71)
+~ RV There Yet?: 94,164 → 94,234 (+70)
+~ Balatro: 203,498 → 203,567 (+69)
+… and 225 more
 
 ## Manual review (65)
 
@@ -107,4 +98,4 @@ These listings use different company names. Pick the right company in `npm run r
 
 ## Review queue
 
-68 open candidate(s), 0 previously decided. Run `npm run review` to review locally.
+67 open candidate(s), 0 previously decided. Run `npm run review` to review locally.
