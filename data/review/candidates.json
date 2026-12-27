@@ -1,45 +1,5 @@
 [
   {
-    "id": "new-game:max-payne-1-and-2-remake:515d2be0a44f",
-    "related": [],
-    "category": "new-game",
-    "subject": {
-      "type": "game",
-      "id": "max-payne-1-and-2-remake"
-    },
-    "title": "New game: Max Payne 1&2 Remake",
-    "summary": "game, no release date; developers: Remedy Entertainment; publishers: Rockstar Games.",
-    "details": {
-      "title": "Max Payne 1&2 Remake",
-      "type": "game",
-      "releaseDate": null,
-      "developers": [
-        "remedy-entertainment"
-      ],
-      "publishers": [
-        "rockstar-games"
-      ],
-      "externalIds": {
-        "wikidata": "Q142864740",
-        "igdb": "max-payne-1-and-2-remake--1"
-      },
-      "sources": [
-        {
-          "type": "wikidata",
-          "url": "https://www.wikidata.org/wiki/Q142864740",
-          "retrievedAt": "2026-12-26"
-        }
-      ]
-    },
-    "actions": [
-      "approve",
-      "reject",
-      "merge",
-      "edit",
-      "ignore"
-    ]
-  },
-  {
     "id": "potential-duplicate:hyper-meteor:865a98b278a7",
     "related": [
       {
