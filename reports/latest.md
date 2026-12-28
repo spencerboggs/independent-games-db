@@ -1,25 +1,25 @@
-# Database update: 2026-12-27
+# Database update: 2026-12-28
 
 Dataset 0.1.0: 591 games, 379 companies, 93 technologies, 1,488 relationships.
 
-## Review counts (240)
+## Review counts (238)
 
-~ WARDOGS: 226,792 → 227,236 (+444)
-~ Hollow Knight: Silksong: 453,494 → 453,935 (+441)
-~ Hollow Knight: 576,716 → 577,071 (+355)
-~ PEAK: 398,584 → 398,831 (+247)
-~ R.E.P.O.: 449,937 → 450,159 (+222)
-~ Baldur's Gate 3: 879,092 → 879,286 (+194)
-~ Slay the Spire 2: 244,856 → 245,025 (+169)
-~ Big Walk: 67,311 → 67,466 (+155)
-~ Cuphead: 226,626 → 226,715 (+89)
-~ Valheim: 599,529 → 599,613 (+84)
-~ Risk of Rain 2: 358,936 → 359,012 (+76)
-~ Silver Pines: 10,320 → 10,392 (+72)
-~ Inscryption: 152,141 → 152,212 (+71)
-~ RV There Yet?: 94,164 → 94,234 (+70)
-~ Balatro: 203,498 → 203,567 (+69)
-… and 225 more
+~ Hollow Knight: Silksong: 453,935 → 454,354 (+419)
+~ Hollow Knight: 577,071 → 577,487 (+416)
+~ WARDOGS: 227,236 → 227,643 (+407)
+~ R.E.P.O.: 450,159 → 450,412 (+253)
+~ Slay the Spire 2: 245,025 → 245,264 (+239)
+~ PEAK: 398,831 → 399,069 (+238)
+~ Baldur's Gate 3: 879,286 → 879,501 (+215)
+~ Big Walk: 67,466 → 67,594 (+128)
+~ Valheim: 599,613 → 599,735 (+122)
+~ Cuphead: 226,715 → 226,833 (+118)
+~ Cult of the Lamb: 134,134 → 134,229 (+95)
+~ Silver Pines: 10,392 → 10,483 (+91)
+~ Outer Wilds: 112,426 → 112,516 (+90)
+~ Stray: 182,254 → 182,342 (+88)
+~ CONTROL Resonant: 28,740 → 28,826 (+86)
+… and 223 more
 
 ## Manual review (65)
 
