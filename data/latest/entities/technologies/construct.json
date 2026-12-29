@@ -24,21 +24,15 @@
   "statistics": {
     "gameCount": 1,
     "companyCount": 1,
-    "totalSteamReviews": 1573,
+    "totalSteamReviews": 1574,
     "mostReviewedGames": [
       {
         "id": "cyber-shadow",
         "title": "Cyber Shadow",
-        "value": 1573
+        "value": 1574
       }
     ],
-    "mostPlayedGames": [
-      {
-        "id": "cyber-shadow",
-        "title": "Cyber Shadow",
-        "value": 2
-      }
-    ],
+    "mostPlayedGames": [],
     "gamesByReleaseYear": {
       "2021": 1
     }
