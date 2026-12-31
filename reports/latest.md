@@ -1,25 +1,25 @@
-# Database update: 2026-12-30
+# Database update: 2026-12-31
 
 Dataset 0.1.0: 591 games, 379 companies, 93 technologies, 1,488 relationships.
 
-## Review counts (251)
+## Review counts (234)
 
-~ Hollow Knight: 577,790 → 578,113 (+323)
-~ Hollow Knight: Silksong: 454,657 → 454,968 (+311)
-~ WARDOGS: 227,898 → 228,167 (+269)
-~ R.E.P.O.: 450,595 → 450,804 (+209)
-~ Slay the Spire 2: 245,429 → 245,636 (+207)
-~ PEAK: 399,251 → 399,439 (+188)
-~ Baldur's Gate 3: 879,643 → 879,825 (+182)
-~ Big Walk: 67,708 → 67,820 (+112)
-~ Valheim: 599,825 → 599,907 (+82)
-~ Cuphead: 226,906 → 226,987 (+81)
-~ Satisfactory: 287,626 → 287,699 (+73)
-~ Balatro: 203,697 → 203,762 (+65)
-~ RV There Yet?: 94,373 → 94,437 (+64)
-~ Inscryption: 152,343 → 152,406 (+63)
-~ Risk of Rain 2: 359,133 → 359,195 (+62)
-… and 236 more
+~ Hollow Knight: 578,113 → 578,483 (+370)
+~ Hollow Knight: Silksong: 454,968 → 455,318 (+350)
+~ WARDOGS: 228,167 → 228,410 (+243)
+~ PEAK: 399,439 → 399,640 (+201)
+~ Slay the Spire 2: 245,636 → 245,834 (+198)
+~ R.E.P.O.: 450,804 → 450,980 (+176)
+~ Baldur's Gate 3: 879,825 → 879,984 (+159)
+~ Big Walk: 67,820 → 67,961 (+141)
+~ Cuphead: 226,987 → 227,085 (+98)
+~ Valheim: 599,907 → 599,998 (+91)
+~ Risk of Rain 2: 359,195 → 359,276 (+81)
+~ Hades: 312,918 → 312,988 (+70)
+~ Cult of the Lamb: 134,365 → 134,434 (+69)
+~ Silver Pines: 10,608 → 10,677 (+69)
+~ Stray: 182,457 → 182,525 (+68)
+… and 219 more
 
 ## Manual review (65)
 
