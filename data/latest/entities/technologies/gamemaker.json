@@ -43,22 +43,22 @@
   "statistics": {
     "gameCount": 18,
     "companyCount": 21,
-    "totalSteamReviews": 334634,
+    "totalSteamReviews": 334676,
     "mostReviewedGames": [
       {
         "id": "hotline-miami",
         "title": "Hotline Miami",
-        "value": 131327
+        "value": 131353
       },
       {
         "id": "katana-zero",
         "title": "Katana ZERO",
-        "value": 76954
+        "value": 76967
       },
       {
         "id": "loop-hero",
         "title": "Loop Hero",
-        "value": 36766
+        "value": 36767
       },
       {
         "id": "risk-of-rain-2013",
@@ -68,12 +68,12 @@
       {
         "id": "the-red-strings-club",
         "title": "The Red Strings Club",
-        "value": 14486
+        "value": 14487
       },
       {
         "id": "downwell",
         "title": "Downwell",
-        "value": 8710
+        "value": 8709
       },
       {
         "id": "sheltered",
@@ -88,7 +88,7 @@
       {
         "id": "gato-roboto",
         "title": "Gato Roboto",
-        "value": 5388
+        "value": 5387
       },
       {
         "id": "luftrausers",
@@ -100,52 +100,52 @@
       {
         "id": "hotline-miami",
         "title": "Hotline Miami",
-        "value": 629
+        "value": 661
       },
       {
         "id": "loop-hero",
         "title": "Loop Hero",
-        "value": 224
+        "value": 221
       },
       {
         "id": "katana-zero",
         "title": "Katana ZERO",
-        "value": 161
+        "value": 164
       },
       {
         "id": "conscript-directors-cut",
         "title": "CONSCRIPT: Director’s Cut",
-        "value": 40
+        "value": 43
       },
       {
         "id": "sheltered",
         "title": "Sheltered",
-        "value": 34
-      },
-      {
-        "id": "risk-of-rain-2013",
-        "title": "Risk of Rain (2013)",
-        "value": 21
-      },
-      {
-        "id": "downwell",
-        "title": "Downwell",
-        "value": 17
+        "value": 35
       },
       {
         "id": "honey-i-joined-a-cult",
         "title": "Honey, I Joined a Cult",
-        "value": 16
+        "value": 23
       },
       {
-        "id": "the-red-strings-club",
-        "title": "The Red Strings Club",
-        "value": 13
+        "id": "risk-of-rain-2013",
+        "title": "Risk of Rain (2013)",
+        "value": 20
       },
       {
         "id": "deadbolt",
         "title": "DEADBOLT",
-        "value": 9
+        "value": 19
+      },
+      {
+        "id": "the-red-strings-club",
+        "title": "The Red Strings Club",
+        "value": 17
+      },
+      {
+        "id": "downwell",
+        "title": "Downwell",
+        "value": 15
       }
     ],
     "gamesByReleaseYear": {
